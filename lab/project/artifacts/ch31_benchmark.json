@@ -1,0 +1,156 @@
+{
+  "chapter": 31,
+  "environment": {
+    "backend": "sdpa_math",
+    "clock": "perf_counter_ns",
+    "cpu": "AMD EPYC 9V45 96-Core Processor",
+    "device": "cpu",
+    "dtype": "float32",
+    "machine": "x86_64",
+    "python": "3.12.16",
+    "threads": 1,
+    "torch": "2.5.1+cpu"
+  },
+  "limitations": [
+    "Actual wall-clock measurements are machine-specific and not byte-reproducible.",
+    "Cache bytes count stored K/V tensor payload only, not transient concatenation, SDPA workspace, Python allocator, RSS or model weights.",
+    "No GPU, throughput, service concurrency or production latency claims."
+  ],
+  "model_sha256": "a6b0647be7ce7ef6c3bb426f076d626252180bcc3e5a4cfa0436eae4fd730ab5",
+  "model_updates": 0,
+  "protocol": {
+    "alternating_order": true,
+    "atol": 3e-05,
+    "forward_calls": 8,
+    "prompt_lengths": [
+      16,
+      64,
+      112
+    ],
+    "repeats_per_path": 9,
+    "rtol": 1e-05,
+    "warmups_per_path": 3
+  },
+  "rows": [
+    {
+      "cached_ms_max": 22.776671,
+      "cached_ms_median": 19.494978,
+      "cached_ms_min": 17.091282,
+      "cached_ms_samples": [
+        22.776671,
+        22.091661,
+        19.682788,
+        17.091282,
+        20.552011,
+        17.380663,
+        19.494978,
+        18.422693,
+        18.207072
+      ],
+      "cached_token_positions": 23,
+      "decode_calls_each": 7,
+      "final_cache_length": 23,
+      "forward_calls_each": 8,
+      "full_ms_max": 28.804185,
+      "full_ms_median": 23.719935,
+      "full_ms_min": 21.627992,
+      "full_ms_samples": [
+        28.804185,
+        26.110472,
+        25.330422,
+        22.36612,
+        23.719935,
+        23.44879,
+        24.302912,
+        22.328364,
+        21.627992
+      ],
+      "full_over_cached_median_ratio": 1.216720275344758,
+      "full_token_positions": 156,
+      "max_abs_logit_error": 1.9073486328125e-06,
+      "persistent_cache_tensor_bytes": 11776,
+      "prompt_tokens": 16
+    },
+    {
+      "cached_ms_max": 28.032382,
+      "cached_ms_median": 17.774368,
+      "cached_ms_min": 15.596176,
+      "cached_ms_samples": [
+        17.010201,
+        15.596176,
+        17.796962,
+        17.461182,
+        18.135996,
+        28.032382,
+        21.63373,
+        17.774368,
+        17.603083
+      ],
+      "cached_token_positions": 71,
+      "decode_calls_each": 7,
+      "final_cache_length": 71,
+      "forward_calls_each": 8,
+      "full_ms_max": 31.190831,
+      "full_ms_median": 29.799992,
+      "full_ms_min": 28.081996,
+      "full_ms_samples": [
+        31.190831,
+        28.081996,
+        28.852883,
+        29.799992,
+        30.650757,
+        30.23538,
+        28.464445,
+        30.021591,
+        28.654347
+      ],
+      "full_over_cached_median_ratio": 1.676571116340114,
+      "full_token_positions": 540,
+      "max_abs_logit_error": 2.384185791015625e-06,
+      "persistent_cache_tensor_bytes": 36352,
+      "prompt_tokens": 64
+    },
+    {
+      "cached_ms_max": 20.220068,
+      "cached_ms_median": 18.160372,
+      "cached_ms_min": 16.920507,
+      "cached_ms_samples": [
+        20.220068,
+        16.920507,
+        17.570104,
+        17.175446,
+        19.169894,
+        18.290125,
+        18.17276,
+        18.160372,
+        17.650593
+      ],
+      "cached_token_positions": 119,
+      "decode_calls_each": 7,
+      "final_cache_length": 119,
+      "forward_calls_each": 8,
+      "full_ms_max": 40.904515,
+      "full_ms_median": 37.259883,
+      "full_ms_min": 35.386625,
+      "full_ms_samples": [
+        38.17249,
+        37.259883,
+        37.852243,
+        40.128231,
+        35.386625,
+        35.922482,
+        37.123319,
+        40.904515,
+        37.199703
+      ],
+      "full_over_cached_median_ratio": 2.051713643310831,
+      "full_token_positions": 924,
+      "max_abs_logit_error": 2.86102294921875e-06,
+      "persistent_cache_tensor_bytes": 60928,
+      "prompt_tokens": 112
+    }
+  ],
+  "scope": "Synthetic fixed-token replay, CPU FP32, batch=1; forward-only total prefill+7 decode calls; includes KVCache creation and internal validation; not end-to-end generation, no sampler, no test evaluation or training.",
+  "status": "PASS",
+  "test_model_evaluations": 0
+}

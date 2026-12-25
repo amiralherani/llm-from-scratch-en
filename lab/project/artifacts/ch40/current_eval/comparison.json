@@ -1,0 +1,680 @@
+{
+  "by_stage": {
+    "base": {
+      "by_kind": {
+        "arithmetic": {
+          "accuracy": 0.0,
+          "attempts": 6,
+          "eos_count": 4,
+          "generated_token_count": 176,
+          "reason_counts": {
+            "correct": 0,
+            "incomplete": 2,
+            "incorrect": 0,
+            "invalid_utf8": 0,
+            "malformed": 4
+          },
+          "schema_denominator": 6,
+          "stop_counts": {
+            "context_limit": 0,
+            "eos": 4,
+            "max_new_tokens": 2
+          },
+          "successes": 0,
+          "teacher_forced_mean_nll": 7.567306711180471,
+          "teacher_forced_perplexity": 1933.9246434815625,
+          "teacher_forced_sum_nll": 105.9422939565266,
+          "teacher_forced_target_count": 14,
+          "tool_denominator": 0,
+          "valid_schema_count": 0,
+          "valid_tool_schema_count": 0,
+          "valid_utf8_count": 6
+        },
+        "context": {
+          "accuracy": 0.0,
+          "attempts": 6,
+          "eos_count": 6,
+          "generated_token_count": 19,
+          "reason_counts": {
+            "correct": 0,
+            "incomplete": 0,
+            "incorrect": 6,
+            "invalid_utf8": 0,
+            "malformed": 0
+          },
+          "schema_denominator": 0,
+          "stop_counts": {
+            "context_limit": 0,
+            "eos": 6,
+            "max_new_tokens": 0
+          },
+          "successes": 0,
+          "teacher_forced_mean_nll": 7.087440476989137,
+          "teacher_forced_perplexity": 1196.8405360259176,
+          "teacher_forced_sum_nll": 85.04928572386964,
+          "teacher_forced_target_count": 12,
+          "tool_denominator": 0,
+          "valid_schema_count": 0,
+          "valid_tool_schema_count": 0,
+          "valid_utf8_count": 6
+        },
+        "format": {
+          "accuracy": 0.0,
+          "attempts": 6,
+          "eos_count": 5,
+          "generated_token_count": 128,
+          "reason_counts": {
+            "correct": 0,
+            "incomplete": 1,
+            "incorrect": 5,
+            "invalid_utf8": 0,
+            "malformed": 0
+          },
+          "schema_denominator": 0,
+          "stop_counts": {
+            "context_limit": 0,
+            "eos": 5,
+            "max_new_tokens": 1
+          },
+          "successes": 0,
+          "teacher_forced_mean_nll": 7.405417783758462,
+          "teacher_forced_perplexity": 1644.871893308041,
+          "teacher_forced_sum_nll": 133.2975201076523,
+          "teacher_forced_target_count": 18,
+          "tool_denominator": 0,
+          "valid_schema_count": 0,
+          "valid_tool_schema_count": 0,
+          "valid_utf8_count": 6
+        },
+        "tool": {
+          "accuracy": 0.0,
+          "attempts": 6,
+          "eos_count": 5,
+          "generated_token_count": 131,
+          "reason_counts": {
+            "correct": 0,
+            "incomplete": 1,
+            "incorrect": 0,
+            "invalid_utf8": 0,
+            "malformed": 5
+          },
+          "schema_denominator": 6,
+          "stop_counts": {
+            "context_limit": 0,
+            "eos": 5,
+            "max_new_tokens": 1
+          },
+          "successes": 0,
+          "teacher_forced_mean_nll": 7.98134819187801,
+          "teacher_forced_perplexity": 2925.8730444860744,
+          "teacher_forced_sum_nll": 2426.329850330915,
+          "teacher_forced_target_count": 304,
+          "tool_denominator": 6,
+          "valid_schema_count": 0,
+          "valid_tool_schema_count": 0,
+          "valid_utf8_count": 6
+        }
+      },
+      "by_language": {
+        "ar": {
+          "accuracy": 0.0,
+          "attempts": 12,
+          "eos_count": 10,
+          "generated_token_count": 215,
+          "reason_counts": {
+            "correct": 0,
+            "incomplete": 2,
+            "incorrect": 5,
+            "invalid_utf8": 0,
+            "malformed": 5
+          },
+          "schema_denominator": 6,
+          "stop_counts": {
+            "context_limit": 0,
+            "eos": 10,
+            "max_new_tokens": 2
+          },
+          "successes": 0,
+          "teacher_forced_mean_nll": 7.754893550023498,
+          "teacher_forced_perplexity": 2332.9609879050054,
+          "teacher_forced_sum_nll": 1349.3514777040887,
+          "teacher_forced_target_count": 174,
+          "tool_denominator": 3,
+          "valid_schema_count": 0,
+          "valid_tool_schema_count": 0,
+          "valid_utf8_count": 12
+        },
+        "en": {
+          "accuracy": 0.0,
+          "attempts": 12,
+          "eos_count": 10,
+          "generated_token_count": 239,
+          "reason_counts": {
+            "correct": 0,
+            "incomplete": 2,
+            "incorrect": 6,
+            "invalid_utf8": 0,
+            "malformed": 4
+          },
+          "schema_denominator": 6,
+          "stop_counts": {
+            "context_limit": 0,
+            "eos": 10,
+            "max_new_tokens": 2
+          },
+          "successes": 0,
+          "teacher_forced_mean_nll": 8.053261335717675,
+          "teacher_forced_perplexity": 3144.032012900989,
+          "teacher_forced_sum_nll": 1401.2674724148753,
+          "teacher_forced_target_count": 174,
+          "tool_denominator": 3,
+          "valid_schema_count": 0,
+          "valid_tool_schema_count": 0,
+          "valid_utf8_count": 12
+        }
+      },
+      "ch38_reserved": {
+        "content_bits_per_byte": 2.71197479296295,
+        "content_bytes": 6544,
+        "document_count": 14,
+        "mean_nll": 5.698154668238392,
+        "perplexity": 298.3164000056919,
+        "sum_nll": 12308.014083394928,
+        "target_count": 2160
+      },
+      "checkpoint_sha256": "32c5643f9d0b965ec8e85c1750f2140887e9b67f1db750c0f810fee287104a02",
+      "model_sha256": "02785319faa3a3d2f5d65a3b2912e81f4f97f2caf373db4dae379efe6f13525d",
+      "oracle_greedy_decisions": 78,
+      "tasks": {
+        "accuracy": 0.0,
+        "attempts": 24,
+        "eos_count": 20,
+        "generated_token_count": 454,
+        "reason_counts": {
+          "correct": 0,
+          "incomplete": 4,
+          "incorrect": 11,
+          "invalid_utf8": 0,
+          "malformed": 9
+        },
+        "schema_denominator": 12,
+        "stop_counts": {
+          "context_limit": 0,
+          "eos": 20,
+          "max_new_tokens": 4
+        },
+        "successes": 0,
+        "teacher_forced_mean_nll": 7.904077442870586,
+        "teacher_forced_perplexity": 2708.302795261719,
+        "teacher_forced_sum_nll": 2750.6189501189638,
+        "teacher_forced_target_count": 348,
+        "tool_denominator": 6,
+        "valid_schema_count": 0,
+        "valid_tool_schema_count": 0,
+        "valid_utf8_count": 24
+      }
+    },
+    "dpo": {
+      "by_kind": {
+        "arithmetic": {
+          "accuracy": 0.0,
+          "attempts": 6,
+          "eos_count": 6,
+          "generated_token_count": 67,
+          "reason_counts": {
+            "correct": 0,
+            "incomplete": 0,
+            "incorrect": 0,
+            "invalid_utf8": 0,
+            "malformed": 6
+          },
+          "schema_denominator": 6,
+          "stop_counts": {
+            "context_limit": 0,
+            "eos": 6,
+            "max_new_tokens": 0
+          },
+          "successes": 0,
+          "teacher_forced_mean_nll": 6.755186954830094,
+          "teacher_forced_perplexity": 858.5002356518986,
+          "teacher_forced_sum_nll": 94.57261736762132,
+          "teacher_forced_target_count": 14,
+          "tool_denominator": 0,
+          "valid_schema_count": 0,
+          "valid_tool_schema_count": 0,
+          "valid_utf8_count": 6
+        },
+        "context": {
+          "accuracy": 0.0,
+          "attempts": 6,
+          "eos_count": 6,
+          "generated_token_count": 43,
+          "reason_counts": {
+            "correct": 0,
+            "incomplete": 0,
+            "incorrect": 6,
+            "invalid_utf8": 0,
+            "malformed": 0
+          },
+          "schema_denominator": 0,
+          "stop_counts": {
+            "context_limit": 0,
+            "eos": 6,
+            "max_new_tokens": 0
+          },
+          "successes": 0,
+          "teacher_forced_mean_nll": 5.1469920228456845,
+          "teacher_forced_perplexity": 171.91359962546701,
+          "teacher_forced_sum_nll": 61.76390427414822,
+          "teacher_forced_target_count": 12,
+          "tool_denominator": 0,
+          "valid_schema_count": 0,
+          "valid_tool_schema_count": 0,
+          "valid_utf8_count": 6
+        },
+        "format": {
+          "accuracy": 0.0,
+          "attempts": 6,
+          "eos_count": 6,
+          "generated_token_count": 41,
+          "reason_counts": {
+            "correct": 0,
+            "incomplete": 0,
+            "incorrect": 6,
+            "invalid_utf8": 0,
+            "malformed": 0
+          },
+          "schema_denominator": 0,
+          "stop_counts": {
+            "context_limit": 0,
+            "eos": 6,
+            "max_new_tokens": 0
+          },
+          "successes": 0,
+          "teacher_forced_mean_nll": 7.721381614557113,
+          "teacher_forced_perplexity": 2256.074453603302,
+          "teacher_forced_sum_nll": 138.98486906202803,
+          "teacher_forced_target_count": 18,
+          "tool_denominator": 0,
+          "valid_schema_count": 0,
+          "valid_tool_schema_count": 0,
+          "valid_utf8_count": 6
+        },
+        "tool": {
+          "accuracy": 0.0,
+          "attempts": 6,
+          "eos_count": 3,
+          "generated_token_count": 377,
+          "reason_counts": {
+            "correct": 0,
+            "incomplete": 3,
+            "incorrect": 0,
+            "invalid_utf8": 0,
+            "malformed": 3
+          },
+          "schema_denominator": 6,
+          "stop_counts": {
+            "context_limit": 0,
+            "eos": 3,
+            "max_new_tokens": 3
+          },
+          "successes": 0,
+          "teacher_forced_mean_nll": 1.786436444759175,
+          "teacher_forced_perplexity": 5.9681467063299944,
+          "teacher_forced_sum_nll": 543.0766792067892,
+          "teacher_forced_target_count": 304,
+          "tool_denominator": 6,
+          "valid_schema_count": 0,
+          "valid_tool_schema_count": 0,
+          "valid_utf8_count": 6
+        }
+      },
+      "by_language": {
+        "ar": {
+          "accuracy": 0.0,
+          "attempts": 12,
+          "eos_count": 9,
+          "generated_token_count": 284,
+          "reason_counts": {
+            "correct": 0,
+            "incomplete": 3,
+            "incorrect": 6,
+            "invalid_utf8": 0,
+            "malformed": 3
+          },
+          "schema_denominator": 6,
+          "stop_counts": {
+            "context_limit": 0,
+            "eos": 9,
+            "max_new_tokens": 3
+          },
+          "successes": 0,
+          "teacher_forced_mean_nll": 2.3197768368882388,
+          "teacher_forced_perplexity": 10.173403724295394,
+          "teacher_forced_sum_nll": 403.64116961855353,
+          "teacher_forced_target_count": 174,
+          "tool_denominator": 3,
+          "valid_schema_count": 0,
+          "valid_tool_schema_count": 0,
+          "valid_utf8_count": 12
+        },
+        "en": {
+          "accuracy": 0.0,
+          "attempts": 12,
+          "eos_count": 12,
+          "generated_token_count": 244,
+          "reason_counts": {
+            "correct": 0,
+            "incomplete": 0,
+            "incorrect": 6,
+            "invalid_utf8": 0,
+            "malformed": 6
+          },
+          "schema_denominator": 6,
+          "stop_counts": {
+            "context_limit": 0,
+            "eos": 12,
+            "max_new_tokens": 0
+          },
+          "successes": 0,
+          "teacher_forced_mean_nll": 2.4986028752415703,
+          "teacher_forced_perplexity": 12.165485381092063,
+          "teacher_forced_sum_nll": 434.75690029203327,
+          "teacher_forced_target_count": 174,
+          "tool_denominator": 3,
+          "valid_schema_count": 0,
+          "valid_tool_schema_count": 0,
+          "valid_utf8_count": 12
+        }
+      },
+      "ch38_reserved": {
+        "content_bits_per_byte": 3.3133034855757013,
+        "content_bytes": 6544,
+        "document_count": 14,
+        "mean_nll": 6.9606493262914615,
+        "perplexity": 1054.3179313796177,
+        "sum_nll": 15035.002544789557,
+        "target_count": 2160
+      },
+      "checkpoint_sha256": "776e9a9069ebe6a4c2025eed58be698a8460a995f12d31b989c1346523873061",
+      "model_sha256": "663c9f10e6cb704f1eb92c758986a96b6b45c8291fd9eba2300edc55868b2bb7",
+      "oracle_greedy_decisions": 96,
+      "tasks": {
+        "accuracy": 0.0,
+        "attempts": 24,
+        "eos_count": 21,
+        "generated_token_count": 528,
+        "reason_counts": {
+          "correct": 0,
+          "incomplete": 3,
+          "incorrect": 12,
+          "invalid_utf8": 0,
+          "malformed": 9
+        },
+        "schema_denominator": 12,
+        "stop_counts": {
+          "context_limit": 0,
+          "eos": 21,
+          "max_new_tokens": 3
+        },
+        "successes": 0,
+        "teacher_forced_mean_nll": 2.4091898560649043,
+        "teacher_forced_perplexity": 11.124944686777688,
+        "teacher_forced_sum_nll": 838.3980699105867,
+        "teacher_forced_target_count": 348,
+        "tool_denominator": 6,
+        "valid_schema_count": 0,
+        "valid_tool_schema_count": 0,
+        "valid_utf8_count": 24
+      }
+    },
+    "sft": {
+      "by_kind": {
+        "arithmetic": {
+          "accuracy": 0.0,
+          "attempts": 6,
+          "eos_count": 6,
+          "generated_token_count": 15,
+          "reason_counts": {
+            "correct": 0,
+            "incomplete": 0,
+            "incorrect": 1,
+            "invalid_utf8": 0,
+            "malformed": 5
+          },
+          "schema_denominator": 6,
+          "stop_counts": {
+            "context_limit": 0,
+            "eos": 6,
+            "max_new_tokens": 0
+          },
+          "successes": 0,
+          "teacher_forced_mean_nll": 3.9571931390838557,
+          "teacher_forced_perplexity": 52.310291979611755,
+          "teacher_forced_sum_nll": 55.40070394717398,
+          "teacher_forced_target_count": 14,
+          "tool_denominator": 0,
+          "valid_schema_count": 1,
+          "valid_tool_schema_count": 0,
+          "valid_utf8_count": 6
+        },
+        "context": {
+          "accuracy": 0.0,
+          "attempts": 6,
+          "eos_count": 6,
+          "generated_token_count": 13,
+          "reason_counts": {
+            "correct": 0,
+            "incomplete": 0,
+            "incorrect": 6,
+            "invalid_utf8": 0,
+            "malformed": 0
+          },
+          "schema_denominator": 0,
+          "stop_counts": {
+            "context_limit": 0,
+            "eos": 6,
+            "max_new_tokens": 0
+          },
+          "successes": 0,
+          "teacher_forced_mean_nll": 3.5666570577498184,
+          "teacher_forced_perplexity": 35.39806146447708,
+          "teacher_forced_sum_nll": 42.79988469299782,
+          "teacher_forced_target_count": 12,
+          "tool_denominator": 0,
+          "valid_schema_count": 0,
+          "valid_tool_schema_count": 0,
+          "valid_utf8_count": 6
+        },
+        "format": {
+          "accuracy": 0.0,
+          "attempts": 6,
+          "eos_count": 6,
+          "generated_token_count": 11,
+          "reason_counts": {
+            "correct": 0,
+            "incomplete": 0,
+            "incorrect": 5,
+            "invalid_utf8": 0,
+            "malformed": 1
+          },
+          "schema_denominator": 0,
+          "stop_counts": {
+            "context_limit": 0,
+            "eos": 6,
+            "max_new_tokens": 0
+          },
+          "successes": 0,
+          "teacher_forced_mean_nll": 5.5474256515215785,
+          "teacher_forced_perplexity": 256.5761884555355,
+          "teacher_forced_sum_nll": 99.85366172738841,
+          "teacher_forced_target_count": 18,
+          "tool_denominator": 0,
+          "valid_schema_count": 0,
+          "valid_tool_schema_count": 0,
+          "valid_utf8_count": 6
+        },
+        "tool": {
+          "accuracy": 0.0,
+          "attempts": 6,
+          "eos_count": 6,
+          "generated_token_count": 297,
+          "reason_counts": {
+            "correct": 0,
+            "incomplete": 0,
+            "incorrect": 0,
+            "invalid_utf8": 0,
+            "malformed": 6
+          },
+          "schema_denominator": 6,
+          "stop_counts": {
+            "context_limit": 0,
+            "eos": 6,
+            "max_new_tokens": 0
+          },
+          "successes": 0,
+          "teacher_forced_mean_nll": 1.3613368928471015,
+          "teacher_forced_perplexity": 3.9014055781024477,
+          "teacher_forced_sum_nll": 413.84641542551884,
+          "teacher_forced_target_count": 304,
+          "tool_denominator": 6,
+          "valid_schema_count": 0,
+          "valid_tool_schema_count": 0,
+          "valid_utf8_count": 6
+        }
+      },
+      "by_language": {
+        "ar": {
+          "accuracy": 0.0,
+          "attempts": 12,
+          "eos_count": 12,
+          "generated_token_count": 181,
+          "reason_counts": {
+            "correct": 0,
+            "incomplete": 0,
+            "incorrect": 6,
+            "invalid_utf8": 0,
+            "malformed": 6
+          },
+          "schema_denominator": 6,
+          "stop_counts": {
+            "context_limit": 0,
+            "eos": 12,
+            "max_new_tokens": 0
+          },
+          "successes": 0,
+          "teacher_forced_mean_nll": 1.6927734093121074,
+          "teacher_forced_perplexity": 5.4345320054462,
+          "teacher_forced_sum_nll": 294.5425732203067,
+          "teacher_forced_target_count": 174,
+          "tool_denominator": 3,
+          "valid_schema_count": 1,
+          "valid_tool_schema_count": 0,
+          "valid_utf8_count": 12
+        },
+        "en": {
+          "accuracy": 0.0,
+          "attempts": 12,
+          "eos_count": 12,
+          "generated_token_count": 155,
+          "reason_counts": {
+            "correct": 0,
+            "incomplete": 0,
+            "incorrect": 6,
+            "invalid_utf8": 0,
+            "malformed": 6
+          },
+          "schema_denominator": 6,
+          "stop_counts": {
+            "context_limit": 0,
+            "eos": 12,
+            "max_new_tokens": 0
+          },
+          "successes": 0,
+          "teacher_forced_mean_nll": 1.8238970837515656,
+          "teacher_forced_perplexity": 6.195957626921152,
+          "teacher_forced_sum_nll": 317.3580925727724,
+          "teacher_forced_target_count": 174,
+          "tool_denominator": 3,
+          "valid_schema_count": 0,
+          "valid_tool_schema_count": 0,
+          "valid_utf8_count": 12
+        }
+      },
+      "ch38_reserved": {
+        "content_bits_per_byte": 3.397372333348569,
+        "content_bytes": 6544,
+        "document_count": 14,
+        "mean_nll": 7.135811427953516,
+        "perplexity": 1256.1558553114025,
+        "sum_nll": 15413.352684379593,
+        "target_count": 2160
+      },
+      "checkpoint_sha256": "bf39df5858eaae76ac1dc72b5823ad03772d988e58a070ac4f132080dca63a04",
+      "model_sha256": "bc468a7200370c0cecd5fcae90da7f47543e76c5cd854967dacb843a7b702da8",
+      "oracle_greedy_decisions": 55,
+      "tasks": {
+        "accuracy": 0.0,
+        "attempts": 24,
+        "eos_count": 24,
+        "generated_token_count": 336,
+        "reason_counts": {
+          "correct": 0,
+          "incomplete": 0,
+          "incorrect": 12,
+          "invalid_utf8": 0,
+          "malformed": 12
+        },
+        "schema_denominator": 12,
+        "stop_counts": {
+          "context_limit": 0,
+          "eos": 24,
+          "max_new_tokens": 0
+        },
+        "successes": 0,
+        "teacher_forced_mean_nll": 1.7583352465318363,
+        "teacher_forced_perplexity": 5.802769168930595,
+        "teacher_forced_sum_nll": 611.900665793079,
+        "teacher_forced_target_count": 348,
+        "tool_denominator": 6,
+        "valid_schema_count": 1,
+        "valid_tool_schema_count": 0,
+        "valid_utf8_count": 24
+      }
+    }
+  },
+  "chapter": 39,
+  "data_manifest_sha256": "b5ec813050c98019eab537e2e8f8598d166ca13b0d07b4a9d9c68049395446fd",
+  "evaluation_plan_sha256": "de2256f96602f26a4aad288a52df4a89ec24f75b32f8c8e6d41bc405f5ad04de",
+  "fixed_terminal_selection": true,
+  "limitations": "Same 24 visible authored tasks; two languages in 12 groups are correlated. No confidence/generalization claim. Tool requests parsed only, no execution.",
+  "paired_success_counts": {
+    "base_to_dpo": {
+      "both_correct": 0,
+      "both_wrong": 24,
+      "improved": 0,
+      "regressed": 0
+    },
+    "base_to_sft": {
+      "both_correct": 0,
+      "both_wrong": 24,
+      "improved": 0,
+      "regressed": 0
+    },
+    "sft_to_dpo": {
+      "both_correct": 0,
+      "both_wrong": 24,
+      "improved": 0,
+      "regressed": 0
+    }
+  },
+  "same_tasks_and_targets": true,
+  "stages": [
+    "base",
+    "sft",
+    "dpo"
+  ],
+  "status": "PASS",
+  "tokenizer_sha256": "fa29e9afd886a669a9576c88a9c6cc5c82b1d93d2720b35f4f14318824b3df4c",
+  "training_config_sha256": "be2d36977d80921525af7f2b29cdd6f5494d858cb6a63803b54daa5c6c646138"
+}

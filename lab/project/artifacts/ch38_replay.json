@@ -1,0 +1,17 @@
+{
+  "byte_identical_files": 8,
+  "chapter": 38,
+  "excluded": "pilot and training timing; measured process RSS varies",
+  "scope": "CPU FP32 same locked runtime; full retraining from random init",
+  "sha256": {
+    "budget.json": "2cca0e3ae51a7dfdc963a2511905967ef5603db0f36cbbedd37f413d47684365",
+    "ch38_audit.json": "52f3e4b82fb39429e084ccc2250332eeeb67eb3f1c959dfb8f3877e6a559a12b",
+    "ch38_full_prefix_oracle.json": "4aadaba5494470046e22a1381c9d9abb4d2842a38d8b39717487ce164a29b891",
+    "data_manifest.json": "3dced07ab64e5e297fe50a90246438f0d8614ea770ddc91f7d1f903954b949d0",
+    "model_config.json": "70eb31554ef859f90671436335f4234e27a9742ff9c2d9a4959d9838a1783500",
+    "terminal.ckpt": "32c5643f9d0b965ec8e85c1750f2140887e9b67f1db750c0f810fee287104a02",
+    "tokenizer.json": "fa29e9afd886a669a9576c88a9c6cc5c82b1d93d2720b35f4f14318824b3df4c",
+    "training_report.json": "8b3f7281960c67f272c35c7e20f74c2215b9b5b6d008717fd22f06ebb80c52ea"
+  },
+  "status": "PASS"
+}

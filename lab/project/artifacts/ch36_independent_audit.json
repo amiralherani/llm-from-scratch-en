@@ -1,0 +1,25 @@
+{
+  "accepted": 8,
+  "chapter": 36,
+  "config_sha256": "07f6b36d60bad02615f416eff215fb11aa9a7323f441a76f39fb2ebcd078606d",
+  "context_rejections": 2,
+  "csv_rows": 10,
+  "limitations": "Checks ledger consistency, not process liveness or forward; see live replay and oracle.",
+  "peak_cache_bytes": 63488,
+  "real_rows": 10,
+  "repeat_identical": true,
+  "status": "PASS",
+  "synthetic_timeout_ledger_consistent": true,
+  "timing_records_checked": 13,
+  "totals": {
+    "decode_calls": 10,
+    "decode_token_positions": 10,
+    "forward_calls": 18,
+    "forward_token_positions": 319,
+    "generated_tokens": 18,
+    "prefill_calls": 8,
+    "prefill_token_positions": 309,
+    "prompt_tokens": 309
+  },
+  "verified_frozen_references": 6
+}

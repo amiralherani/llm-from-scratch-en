@@ -1,0 +1,78 @@
+{
+  "files": {
+    "test": {
+      "fingerprint": "fa9aed33a5855b19a6373aa76b47f92735d67bf056cfc4c54adc61b0c9c98b49",
+      "sha256": "d615e6bcfd8f3fe4aa5efb59aa6a3b8f344b8c912d08c2b2be6795e4ed5dbec1"
+    },
+    "train": {
+      "fingerprint": "377f54c4f563c736cb248ea0355dd66241ba8ed615f4b0e268df06bccfba7f2a",
+      "sha256": "6ee3e518a4b3383b5917bfb908b0813b51466e81f0c057c723aadb672d21a4f9"
+    },
+    "val": {
+      "fingerprint": "94d2523922c71fed295742a0918f005e464bc535c642a0b53060cb1e22a168bc",
+      "sha256": "e412b7bd80a0cfd2debf2b13d87d933ecc952f2a817143242344489fed822af2"
+    }
+  },
+  "format": "arabic_llm.preference_data",
+  "validation": {
+    "ch24_dataset_fingerprint": "77f0e4850edd503545e911ff3a32b5640178fa9bd9b89cb95bf14587b6205c19",
+    "ch24_exact_user_prompt_overlap": 0,
+    "cross_split_group_overlap": 0,
+    "group_assignments": {
+      "ch26-g01-sum": "train",
+      "ch26-g02-subtract": "train",
+      "ch26-g03-multiply": "train",
+      "ch26-g04-parity": "train",
+      "ch26-g05-sort": "train",
+      "ch26-g06-opposite": "train",
+      "ch26-g07-reverse": "train",
+      "ch26-g08-count": "train",
+      "ch26-g09-translation": "train",
+      "ch26-g10-minutes": "train",
+      "ch26-g11-geometry": "train",
+      "ch26-g12-comparison": "train",
+      "ch26-g13-half": "val",
+      "ch26-g14-unit": "val",
+      "ch26-g15-category": "val",
+      "ch26-g16-calendar": "val",
+      "ch26-g17-double": "test",
+      "ch26-g18-months": "test",
+      "ch26-g19-shape": "test",
+      "ch26-g20-ordering": "test"
+    },
+    "groups": 20,
+    "normalized_pair_overlap": 0,
+    "normalized_user_prompt_overlap": 0,
+    "records": 40,
+    "semantic_independence_proven": false,
+    "splits": {
+      "test": {
+        "groups": 4,
+        "languages": {
+          "ar": 4,
+          "en": 4
+        },
+        "records": 8
+      },
+      "train": {
+        "groups": 12,
+        "languages": {
+          "ar": 12,
+          "en": 12
+        },
+        "records": 24
+      },
+      "val": {
+        "groups": 4,
+        "languages": {
+          "ar": 4,
+          "en": 4
+        },
+        "records": 8
+      }
+    },
+    "unique_normalized_pairs": 40,
+    "unique_normalized_user_prompts": 40
+  },
+  "version": 1
+}

@@ -1,0 +1,60 @@
+{
+  "cached_positions": 172,
+  "chapter": 37,
+  "final_nll_oracle": {
+    "train": {
+      "abs_difference": 1.792509252140917e-09,
+      "logged_mean_nll": 6.037127284488331,
+      "segments": 56,
+      "standalone_fp64_mean_nll": 6.037127282695821,
+      "targets": 3072
+    },
+    "val": {
+      "abs_difference": 1.2413440941827503e-08,
+      "logged_mean_nll": 6.095073482250345,
+      "segments": 13,
+      "standalone_fp64_mean_nll": 6.095073469836904,
+      "targets": 725
+    }
+  },
+  "full_prefix_positions": 403,
+  "greedy_decisions": 25,
+  "limitations": "Shared restored model/tokenizer; independent full-prefix argmax and standalone FP64 NLL for train/val; no quality claim.",
+  "minimum_logit_margin": 0.00951230525970459,
+  "model_sha256": "af3cdfd0699d3118d3e2e10fd06193f85d2443cfd071a6682ad5f06da0911c2f",
+  "records": [
+    {
+      "cached_positions": 14,
+      "decisions": 8,
+      "full_positions": 84,
+      "id": "smoke-ar",
+      "min_margin": 0.030786573886871338
+    },
+    {
+      "cached_positions": 17,
+      "decisions": 8,
+      "full_positions": 108,
+      "id": "smoke-en",
+      "min_margin": 0.013901501893997192
+    },
+    {
+      "cached_positions": 127,
+      "decisions": 1,
+      "full_positions": 127,
+      "id": "boundary-exact",
+      "min_margin": 0.00951230525970459
+    },
+    {
+      "cached_positions": 14,
+      "decisions": 8,
+      "full_positions": 84,
+      "id": "repeat-ar",
+      "min_margin": 0.030786573886871338
+    }
+  ],
+  "rejected_ids": [
+    "reject-reserve",
+    "reject-length"
+  ],
+  "status": "PASS"
+}

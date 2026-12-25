@@ -1,0 +1,19 @@
+{
+  "profile": "tiny_planned",
+  "vocab_size": 512,
+  "context_length": 128,
+  "d_model": 64,
+  "n_layers": 2,
+  "n_q_heads": 4,
+  "n_kv_heads": 2,
+  "head_dim": 16,
+  "ffn_hidden_dim": 192,
+  "binding_mode": "design_only",
+  "norm": "pre_rmsnorm_with_final_rmsnorm",
+  "position": "rope",
+  "attention": "causal_gqa",
+  "activation": "swiglu",
+  "tie_embeddings": true,
+  "linear_bias": false,
+  "tokenizer_sha256": null
+}

@@ -1,0 +1,49 @@
+{
+  "actual_model_sessions": 8,
+  "actual_model_tool_calls": 0,
+  "artifact_sha256": {
+    "ch35_fixture_runs.jsonl": "3872352adfc41e08804294a1aaae6b377454484659123248a6124e00dfb73563",
+    "ch35_full_prefix_oracle.json": "8d16796ad0cc2f04297ba6c4f071bca172a70c831ffd58a8f21edf33a8a82a70",
+    "ch35_independent_audit.json": "1b3cfe00f5fbed1883d40ab764ded59dc1ebb88f40609ebd3e182acf7c4f24e9",
+    "ch35_model_runs.jsonl": "6a6694e05d84177b824b17078e9c86bef18743b5eb9b758b4d3bf28fbe9ff1fc",
+    "ch35_report.json": "213d28967b98d0ca32d5b13615859ecc266fa8a731941d1c012a834c9f0a1ab5",
+    "ch35_summary.csv": "58079093e56ab94b756f8cf074aeb9decd7259e586411936a4aec21e6b76aac9"
+  },
+  "book_sanity_examples": "3/3 PASS",
+  "cached_positions": 575,
+  "chapter": 35,
+  "compatibility_correction": {
+    "change": "mkdir(exist_ok=True) for new actual CH35 directory; same assertion; historical CH34 package untouched",
+    "file": "tests/test_ch34_data.py",
+    "final_suite": "1685 tests, 1684 pass and 1 skipped",
+    "first_suite": "1685 tests, 1 FileExistsError and 1 skipped"
+  },
+  "data_freeze_before_predictions": true,
+  "date": "2026-12-23",
+  "engineering_status": "PASS",
+  "external_calls": 0,
+  "fixture_cases_passed": 31,
+  "full_prefix_oracle": "PASS",
+  "full_prefix_positions": 1071,
+  "historical_test_forwards": 0,
+  "independent_audit": "PASS",
+  "limitations": "Application-layer controls; local pure tools only; no OS sandbox/wall-clock timeout. Tiny weak model; no general tool competence claim.",
+  "local_fixture_tool_calls": 11,
+  "model_updates": 0,
+  "oracle_greedy_decisions": 15,
+  "previous_manifest_verified": 830,
+  "quality_status": "0_of_8_joint_no_model_selection",
+  "replay_byte_identical": [
+    "ch35_report.json",
+    "ch35_fixture_runs.jsonl",
+    "ch35_model_runs.jsonl",
+    "ch35_summary.csv"
+  ],
+  "unit_tests": {
+    "new": 103,
+    "passed": 1684,
+    "skip_reason": "CUDA unavailable",
+    "skipped": 1,
+    "total": 1685
+  }
+}

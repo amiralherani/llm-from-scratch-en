@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# Data and weights are made by the reader by running the chapters
+lab/data/
+lab/project/logs/
+*.pt
+*.ckpt
+*.bin
+*.npy
+
+# The convenience weights are uploaded on purpose
+!weights/**

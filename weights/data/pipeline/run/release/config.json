@@ -1,0 +1,12 @@
+{
+ "L": 4,
+ "T_max": 128,
+ "V": 2051,
+ "d": 128,
+ "f": 344,
+ "ffn": "swiglu",
+ "n_heads": 4,
+ "n_kv": 2,
+ "norm": "rms",
+ "pos": "rope"
+}

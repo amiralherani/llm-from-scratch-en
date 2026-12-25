@@ -1,0 +1,16 @@
+{
+  "format": "arabic_llm.frozen_data",
+  "version": 1,
+  "split_policy": "group_stratified_hash_rank",
+  "seed": 2026,
+  "ratios": [80, 10, 10],
+  "counts": {"train": 116, "val": 14, "test": 14},
+  "sha256": {
+    "artifacts/tokenizer_ch02.json": "0da3c56f7b1f6990a00a3b5a0eb016caaca6052ccf47f273b4f6a087be7308a1",
+    "data/ch02/corpus.jsonl": "1a40039e1a063ccf1f7004a06e668cfb1def90c87551f24c2d5c14368024fccb",
+    "data/ch02/prepared/manifest.json": "ef02978d8668f2e988bf76cb0816730594377a7bde6e2f1c3ad8ae0c9d095f22",
+    "data/ch02/prepared/train.jsonl": "1c13ae907d5fddf900b63cc1eec81563329bb20108e20aebb9968e0917733f31",
+    "data/ch02/prepared/val.jsonl": "e9b80d955e7d387aaad4ff95f0dc167f7a44d8b44266bcfd657ce4a0ee6c7d3b",
+    "data/ch02/prepared/test.jsonl": "9d46ed17212f8502582576a8a882f2b18f73de9dddf6697d125abe51414eda88"
+  }
+}

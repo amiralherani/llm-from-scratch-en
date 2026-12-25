@@ -1,0 +1,184 @@
+{
+  "base": 10000.0,
+  "checks": [
+    {
+      "abs_error": 3.532246717341536e-10,
+      "autograd": -0.586148336625229,
+      "finite_difference": -0.5861483369784537,
+      "index": [
+        0,
+        0
+      ]
+    },
+    {
+      "abs_error": 7.237032084717043e-10,
+      "autograd": 0.4862408122231999,
+      "finite_difference": 0.48624081294690313,
+      "index": [
+        0,
+        1
+      ]
+    },
+    {
+      "abs_error": 4.676814491233472e-12,
+      "autograd": -0.3432757473784548,
+      "finite_difference": -0.3432757473831316,
+      "index": [
+        0,
+        2
+      ]
+    },
+    {
+      "abs_error": 7.690470482657474e-10,
+      "autograd": 0.28663872952161107,
+      "finite_difference": 0.286638728752564,
+      "index": [
+        0,
+        3
+      ]
+    },
+    {
+      "abs_error": 8.227735159849203e-10,
+      "autograd": 0.7945676020014852,
+      "finite_difference": 0.7945676028242588,
+      "index": [
+        0,
+        4
+      ]
+    },
+    {
+      "abs_error": 8.191144429403607e-10,
+      "autograd": -0.508588562444742,
+      "finite_difference": -0.5085885632638565,
+      "index": [
+        0,
+        5
+      ]
+    },
+    {
+      "abs_error": 2.8792679351852257e-10,
+      "autograd": 0.8362117081654368,
+      "finite_difference": 0.83621170787751,
+      "index": [
+        1,
+        0
+      ]
+    },
+    {
+      "abs_error": 6.06244554557378e-10,
+      "autograd": 0.3474909770440699,
+      "finite_difference": 0.34749097643782534,
+      "index": [
+        1,
+        1
+      ]
+    },
+    {
+      "abs_error": 2.7846058792135864e-11,
+      "autograd": 0.4944093250637066,
+      "finite_difference": 0.49440932503586055,
+      "index": [
+        1,
+        2
+      ]
+    },
+    {
+      "abs_error": 5.271891811986507e-10,
+      "autograd": -0.45338661128230284,
+      "finite_difference": -0.453386611809492,
+      "index": [
+        1,
+        3
+      ]
+    },
+    {
+      "abs_error": 5.109273004677561e-10,
+      "autograd": 1.0050869518216627,
+      "finite_difference": 1.00508695233259,
+      "index": [
+        1,
+        4
+      ]
+    },
+    {
+      "abs_error": 6.544152442167217e-10,
+      "autograd": 0.3870403328825543,
+      "finite_difference": 0.38704033222813905,
+      "index": [
+        1,
+        5
+      ]
+    },
+    {
+      "abs_error": 2.3018265071783617e-10,
+      "autograd": 0.12925502067847583,
+      "finite_difference": 0.12925502090865848,
+      "index": [
+        2,
+        0
+      ]
+    },
+    {
+      "abs_error": 7.641827171056548e-10,
+      "autograd": 1.213792873446457,
+      "finite_difference": 1.2137928742106396,
+      "index": [
+        2,
+        1
+      ]
+    },
+    {
+      "abs_error": 6.941240915381286e-10,
+      "autograd": 0.6364503251368296,
+      "finite_difference": 0.6364503244427056,
+      "index": [
+        2,
+        2
+      ]
+    },
+    {
+      "abs_error": 5.998845864496616e-10,
+      "autograd": 1.26290576989466,
+      "finite_difference": 1.2629057692947754,
+      "index": [
+        2,
+        3
+      ]
+    },
+    {
+      "abs_error": 2.0588669658039294e-11,
+      "autograd": -0.19092897394374406,
+      "finite_difference": -0.19092897396433273,
+      "index": [
+        2,
+        4
+      ]
+    },
+    {
+      "abs_error": 9.013112478584162e-11,
+      "autograd": 0.6029478641713469,
+      "finite_difference": 0.6029478640812158,
+      "index": [
+        2,
+        5
+      ]
+    }
+  ],
+  "common_shift_dot_abs_error": 4.440892098500626e-15,
+  "dtype": "float64",
+  "finite_difference_elements": 18,
+  "finite_difference_step": 1e-06,
+  "max_adjoint_gradient_abs_error": 2.220446049250313e-16,
+  "max_finite_difference_abs_error": 8.227735159849203e-10,
+  "max_forward_abs_error": 8.881784197001252e-16,
+  "offset": 5,
+  "relative_dot_abs_error": 8.881784197001252e-16,
+  "shape": [
+    1,
+    1,
+    3,
+    6
+  ],
+  "squared_norm_max_abs_error": 1.4210854715202004e-14,
+  "status": "PASS"
+}

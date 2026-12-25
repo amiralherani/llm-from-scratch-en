@@ -1,0 +1,52 @@
+{
+  "chapter": 20,
+  "format": "arabic_llm.ch20_experiment",
+  "version": 1,
+  "profile": "configs/model/tiny_frozen.json",
+  "device": "cpu",
+  "threads": 1,
+  "seed": 2026,
+  "epochs": 2,
+  "batching": {
+    "context_length": 128,
+    "chunk_length": 64,
+    "pack": true,
+    "max_slots": 512,
+    "max_batch_size": 8,
+    "num_workers": 0
+  },
+  "accumulation_steps": 4,
+  "max_grad_norm": 0.5,
+  "optimizer": {
+    "peak_lr": 0.001,
+    "min_lr": 0.0001,
+    "warmup_steps": 3,
+    "betas": [0.9, 0.999],
+    "eps": 1e-08,
+    "weight_decay": 0.01
+  },
+  "fp64_probe": {
+    "seed": 2028,
+    "micro_batches": 3,
+    "max_grad_norm": 0.5,
+    "gradient_atol": 1e-10,
+    "gradient_rtol": 1e-08,
+    "parameter_atol": 1e-09,
+    "parameter_rtol": 1e-08
+  },
+  "overflow_probe": {
+    "seed": 2029,
+    "micro_batches": 2,
+    "initial_scale": 8.0,
+    "growth_interval": 1,
+    "backoff_factor": 0.5,
+    "growth_factor": 2.0
+  },
+  "policies": {
+    "comparison": "One FP32 and one CPU BF16 autocast arm share exact initial FP32 weights, data order, target-weighted accumulation windows, clipping and successful-update schedule. FP32 validation for both arms.",
+    "fp64": "Compare unequal micro-batch accumulated loss and gradient with one independently collated batch of the same rows; independently clip and update the latter, compare resulting weights and optimizer moments. Logical full batch can exceed per-microbatch slot budget only in this diagnostic.",
+    "overflow": "Artificial gradient infinity injected by hook in CPU diagnostic only. Inspect loss scale, state, LR clock and recovery; not CUDA FP16 evidence.",
+    "test": "Frozen test hash and metadata only; never tokenize or score test.",
+    "scope": "Diagnostic training only: no selected model, saved weights, quality claim or benchmark. BF16 results are not required to equal FP32 numerically."
+  }
+}

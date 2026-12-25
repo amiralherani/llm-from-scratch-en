@@ -1,0 +1,50 @@
+{
+  "chapter": 23,
+  "format": "arabic_llm.ch23_pretrain_closure",
+  "version": 1,
+  "profile": "configs/model/tiny_frozen.json",
+  "device": "cpu",
+  "backend": "sdpa_math",
+  "precision": "fp32",
+  "threads": 1,
+  "seed": 2028,
+  "data_order_seed": 2026,
+  "epochs": 12,
+  "batching": {
+    "context_length": 128,
+    "chunk_length": 64,
+    "pack": true,
+    "max_slots": 512,
+    "max_batch_size": 8,
+    "num_workers": 0
+  },
+  "accumulation_steps": 4,
+  "max_grad_norm": 0.5,
+  "optimizer": {
+    "warmup_steps": 4,
+    "betas": [0.9, 0.999],
+    "eps": 1e-08,
+    "weight_decay": 0.01
+  },
+  "lr": {"peak_lr": 0.003, "min_lr": 0.0003},
+  "diagnosis": {"min_delta": 0.01, "patience": 2},
+  "selection": {
+    "metric": "val_mean_nll",
+    "direction": "min",
+    "eligible_epochs": "1..12",
+    "ties": "earliest",
+    "early_stopping": false
+  },
+  "generation": {
+    "prompts": {"ar": "الذكاء الاصطناعي", "en": "Machine learning"},
+    "max_new_tokens": 16,
+    "sampling": {"temperature": 0.8, "top_k": 32, "seed": 202623}
+  },
+  "policies": {
+    "budget": "Scratch training with model seed 2028 (new), data-order seed 2026, fixed 12 complete epochs; all windows including tails consumed; skips consumed not retried. LR .003 is the more promising CH22 setting on its two seeds, not a universal optimum.",
+    "evaluation": "Fixed-order train and val evaluated at epoch zero and every completed epoch. Test is not encoded or scored by this script. Test access belongs to a separate, explicitly invoked final held-out evaluation after validation selection.",
+    "checkpoint": "Select the minimum fixed-weight val mean NLL among completed training epochs 1..12; exact ties favor earliest. Epoch zero is diagnostic only. No early stopping. Full CH21 checkpoint at the selected epoch boundary; terminal checkpoint kept separately only if selection differs.",
+    "generation": "Fixed prompts with greedy and locally seeded top-k sampling, at initialization and selected weights; confirm loaded and live selected-weight outputs identical. No language-quality claim.",
+    "scope": "Tiny Frozen educational 147776-parameter bilingual model, small frozen authored corpus. No large-model performance or deployment claim. Runtime profiling is a separate non-deterministic measurement."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "chapter_count": 40,
+  "model_tensors_rehashed": 114,
+  "model_values_per_stage": 918656,
+  "parent_archive_verified": true,
+  "parent_immutable_verified_files": 1020,
+  "parent_inventory_files": 1022,
+  "promoted_stage": null,
+  "quality_gate": "not_demonstrated",
+  "release_manifest_sha256": "4de1618c2f69d72520de13e2917e19c834da51856b44806906f083baf74229dc",
+  "scope": "stdlib identity/structure and reported metrics, not numerical forward/retraining",
+  "sealed_files_verified": null,
+  "status": "PASS_ENGINEERING"
+}

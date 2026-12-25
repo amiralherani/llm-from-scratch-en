@@ -1,0 +1,31 @@
+{
+  "chapter": 38,
+  "data": {
+    "datacard_path": "data/ch38/DATACARD_AR.md",
+    "datacard_sha256": "dd6a8bba51ed96a04b00a9b39788c8acf7275f3b265eca48b96b1712f4246e0a",
+    "min_frequency": 2,
+    "path": "data/ch38/corpus.jsonl",
+    "ratios": [
+      70,
+      15,
+      15
+    ],
+    "sha256": "166d5696df6078ca69cfd612e47bebea3e8d5ac10a6547320ed415d634c80905",
+    "split_policy": "group_stratified_hash_rank",
+    "split_seed": 202638,
+    "vocab_target": 1024
+  },
+  "format": "arabic_llm.ch38_data",
+  "model": {
+    "context_length": 256,
+    "d_model": 128,
+    "ffn_hidden_dim": 384,
+    "head_dim": 32,
+    "n_kv_heads": 2,
+    "n_layers": 4,
+    "n_q_heads": 4,
+    "profile": "ch38_practical_cpu"
+  },
+  "scope": "original authored educational bilingual corpus; grouped disjoint splits, train-only BPE, test withheld from encoding and scoring",
+  "version": 1
+}

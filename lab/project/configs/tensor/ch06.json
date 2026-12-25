@@ -1,0 +1,27 @@
+{
+  "format": "arabic_llm.layernorm_experiment",
+  "version": 1,
+  "chapter": "CH06",
+  "purpose": "educational_layernorm_forward_backward_parity_and_frozen_train_embedding_integration",
+  "seed": 2026,
+  "device": "cpu",
+  "torch_threads": 1,
+  "eps": 1e-5,
+  "embedding_dim": 64,
+  "actual_vocab_size": 768,
+  "max_context": 128,
+  "batch_size": 4,
+  "embedding_init_std": 0.02,
+  "tokenizer_sha256": "0da3c56f7b1f6990a00a3b5a0eb016caaca6052ccf47f273b4f6a087be7308a1",
+  "data_contract_sha256": "c2ec6bf14083aa42b80bb01e0a058d51bc1cd44249d4617506fb09e5ce2953a7",
+  "train_split_sha256": "1c13ae907d5fddf900b63cc1eec81563329bb20108e20aebb9968e0917733f31",
+  "parity_shape": [2, 5, 64],
+  "parity_tolerances": {
+    "float64": {"atol": 1e-10, "rtol": 1e-9},
+    "float32": {"atol": 1e-5, "rtol": 1e-4},
+    "float16": {"atol": 0.005, "rtol": 0.005},
+    "bfloat16": {"atol": 0.05, "rtol": 0.03}
+  },
+  "embedding_formula_tolerances": {"atol": 1e-6, "rtol": 1e-5},
+  "evaluation_policy": "train_first_batch_only; validation_and_test_not_encoded_or_evaluated_in_CH06"
+}

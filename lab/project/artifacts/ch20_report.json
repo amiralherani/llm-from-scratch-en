@@ -1,0 +1,384 @@
+{
+  "chapter": 20,
+  "config": {
+    "accumulation_steps": 4,
+    "batching": {
+      "chunk_length": 64,
+      "context_length": 128,
+      "max_batch_size": 8,
+      "max_slots": 512,
+      "num_workers": 0,
+      "pack": true
+    },
+    "chapter": 20,
+    "device": "cpu",
+    "epochs": 2,
+    "format": "arabic_llm.ch20_experiment",
+    "fp64_probe": {
+      "gradient_atol": 1e-10,
+      "gradient_rtol": 1e-08,
+      "max_grad_norm": 0.5,
+      "micro_batches": 3,
+      "parameter_atol": 1e-09,
+      "parameter_rtol": 1e-08,
+      "seed": 2028
+    },
+    "max_grad_norm": 0.5,
+    "optimizer": {
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "eps": 1e-08,
+      "min_lr": 0.0001,
+      "peak_lr": 0.001,
+      "warmup_steps": 3,
+      "weight_decay": 0.01
+    },
+    "overflow_probe": {
+      "backoff_factor": 0.5,
+      "growth_factor": 2.0,
+      "growth_interval": 1,
+      "initial_scale": 8.0,
+      "micro_batches": 2,
+      "seed": 2029
+    },
+    "policies": {
+      "comparison": "One FP32 and one CPU BF16 autocast arm share exact initial FP32 weights, data order, target-weighted accumulation windows, clipping and successful-update schedule. FP32 validation for both arms.",
+      "fp64": "Compare unequal micro-batch accumulated loss and gradient with one independently collated batch of the same rows; independently clip and update the latter, compare resulting weights and optimizer moments. Logical full batch can exceed per-microbatch slot budget only in this diagnostic.",
+      "overflow": "Artificial gradient infinity injected by hook in CPU diagnostic only. Inspect loss scale, state, LR clock and recovery; not CUDA FP16 evidence.",
+      "scope": "Diagnostic training only: no selected model, saved weights, quality claim or benchmark. BF16 results are not required to equal FP32 numerically.",
+      "test": "Frozen test hash and metadata only; never tokenize or score test."
+    },
+    "profile": "configs/model/tiny_frozen.json",
+    "seed": 2026,
+    "threads": 1,
+    "version": 1
+  },
+  "config_sha256": "0c8a797dcc2af5a34a4b125fef16cd50eab1bf8df4bcd98c7efc17f830928be3",
+  "environment": {
+    "backend": "sdpa_math",
+    "device": "cpu",
+    "inter_op_threads": 1,
+    "python": "3.12.16",
+    "threads": 1,
+    "torch": "2.5.1+cpu"
+  },
+  "fp64_equivalence": {
+    "accumulated_mean_nll": 6.654093049523941,
+    "clip_coefficient": 0.7586397891473229,
+    "clipped_grad_norm": 0.49999999999999994,
+    "clipped_gradient_max_abs_error": 2.5153490401663703e-17,
+    "combined_mean_nll": 6.65409304952394,
+    "dtype": "torch.float64",
+    "full_batch_shape": [
+      12,
+      115
+    ],
+    "incorrect_equal_micro_mean_gradient_max_abs_error": 0.0012024820517926617,
+    "micro_batch_shapes": [
+      [
+        4,
+        103
+      ],
+      [
+        4,
+        104
+      ],
+      [
+        4,
+        115
+      ]
+    ],
+    "micro_batch_targets": [
+      381,
+      405,
+      388
+    ],
+    "moment1_max_abs_error": 2.4936649967166602e-18,
+    "moment2_max_abs_error": 5.293955920339377e-22,
+    "reference_grad_norm": 0.6590743158383211,
+    "seed": 2028,
+    "status": "PASS",
+    "target_count": 1174,
+    "unclipped_grad_norm": 0.6590743158383212,
+    "unclipped_gradient_max_abs_error": 3.2959746043559335e-17,
+    "updated_parameter_max_abs_error": 1.6167622796103842e-14
+  },
+  "frozen_data": {
+    "artifact_hashes": {
+      "artifacts/tokenizer_ch02.json": "0da3c56f7b1f6990a00a3b5a0eb016caaca6052ccf47f273b4f6a087be7308a1",
+      "data/ch02/corpus.jsonl": "1a40039e1a063ccf1f7004a06e668cfb1def90c87551f24c2d5c14368024fccb",
+      "data/ch02/prepared/manifest.json": "ef02978d8668f2e988bf76cb0816730594377a7bde6e2f1c3ad8ae0c9d095f22",
+      "data/ch02/prepared/test.jsonl": "9d46ed17212f8502582576a8a882f2b18f73de9dddf6697d125abe51414eda88",
+      "data/ch02/prepared/train.jsonl": "1c13ae907d5fddf900b63cc1eec81563329bb20108e20aebb9968e0917733f31",
+      "data/ch02/prepared/val.jsonl": "e9b80d955e7d387aaad4ff95f0dc167f7a44d8b44266bcfd657ce4a0ee6c7d3b"
+    },
+    "contract_sha256": "c2ec6bf14083aa42b80bb01e0a058d51bc1cd44249d4617506fb09e5ce2953a7",
+    "disjoint_document_and_group_ids": true,
+    "split_document_counts": {
+      "test": 14,
+      "train": 116,
+      "val": 14
+    },
+    "split_id_sha256": {
+      "test": "6e50cd1a1014b0077bb8eee08b9ad67428dcc1d4502ff6961339ab2edf18254e",
+      "train": "2da81cde4a08e06aa8d8e83cf1d8070a6d95a4999c71b973aecd0c20e5816bb5",
+      "val": "98b4ac5161aa68bc6b2b1bffe1028f627824e2cf29669d8049b887c3d0cbc874"
+    },
+    "test_model_evaluations": 0,
+    "test_policy": "Frozen test hash and metadata only; never tokenize or score test.",
+    "train_rows": 116,
+    "train_targets_per_epoch": 11522,
+    "val_rows": 14,
+    "val_targets_per_pass": 1452
+  },
+  "history": {
+    "filename": "ch20_history.csv",
+    "rows": 16,
+    "sha256": "49a6b53ffa891ed9be2a879389a36a012ef9c1cffda987f109f483b24427ec51"
+  },
+  "model": {
+    "activation": "swiglu",
+    "attention": "causal_gqa",
+    "binding_mode": "frozen",
+    "context_length": 128,
+    "d_model": 64,
+    "ffn_hidden_dim": 192,
+    "head_dim": 16,
+    "linear_bias": false,
+    "n_kv_heads": 2,
+    "n_layers": 2,
+    "n_q_heads": 4,
+    "norm": "pre_rmsnorm_with_final_rmsnorm",
+    "position": "rope",
+    "profile": "tiny_frozen",
+    "tie_embeddings": true,
+    "tokenizer_sha256": "0da3c56f7b1f6990a00a3b5a0eb016caaca6052ccf47f273b4f6a087be7308a1",
+    "vocab_size": 768
+  },
+  "model_profile_sha256": "6cf47ef05c427b2a49ad6734b1f523b30ae035d49e818bfae6d977903a93597c",
+  "notes": [
+    "One row in CSV corresponds to one paired accumulation-window update, not a micro-batch.",
+    "Both arms evaluated in FP32 at identical points; no validation-driven selection.",
+    "The full batch FP64 diagnostic retains packed row/segment identities; it may exceed one microbatch budget.",
+    "CPU BF16 refers to active BF16 autocast of selected matmuls, retaining FP32 model/gradients/moments.",
+    "Loss scaling test emulates overflow with a hook on CPU FP32; no CUDA or actual FP16 experiment.",
+    "No test scoring, trained checkpoint, benchmark, or language-quality claim."
+  ],
+  "paired_precision": {
+    "bf16_active_logits_probe": {
+      "bf16_logits_dtype": "torch.bfloat16",
+      "fp32_logits_dtype": "torch.float32",
+      "fp32_master_weight_dtype": "torch.float32",
+      "initial_logits_max_abs_difference": 0.014032118022441864,
+      "same_initial_weights": true,
+      "shape": [
+        5,
+        102,
+        768
+      ]
+    },
+    "epochs": [
+      {
+        "bf16": {
+          "clipped_windows": 8,
+          "max_postclip_gradient_norm": 0.5000000009928824,
+          "max_preclip_gradient_norm": 1.942281276789126,
+          "online_mean_nll": 6.631661747338312
+        },
+        "epoch": 0,
+        "fp32": {
+          "clipped_windows": 8,
+          "max_postclip_gradient_norm": 0.500000000386219,
+          "max_preclip_gradient_norm": 1.940264265691819,
+          "online_mean_nll": 6.63161392357589
+        },
+        "micro_batches": 29,
+        "order_sha256": "0f55ffa59cb4770dd53f484ffb067f85cfe59b906e62d7029b45922f39993f3e",
+        "tail_micro_batches": 1,
+        "tail_targets": 100,
+        "targets_per_arm": 11522,
+        "updates": 8
+      },
+      {
+        "bf16": {
+          "clipped_windows": 2,
+          "max_postclip_gradient_norm": 0.5000000005846869,
+          "max_preclip_gradient_norm": 1.3115094110496273,
+          "online_mean_nll": 6.48913277571575
+        },
+        "epoch": 1,
+        "fp32": {
+          "clipped_windows": 3,
+          "max_postclip_gradient_norm": 0.5000000011846056,
+          "max_preclip_gradient_norm": 1.3130900115140496,
+          "online_mean_nll": 6.489025664896502
+        },
+        "micro_batches": 29,
+        "order_sha256": "1a01220c5e31ad6be3f3788fab463100f03c51a8ab7510844d41ce9b8a3571a7",
+        "tail_micro_batches": 1,
+        "tail_targets": 115,
+        "targets_per_arm": 11522,
+        "updates": 8
+      }
+    ],
+    "evaluations": [
+      {
+        "bf16": {
+          "batches": 4,
+          "mean_nll": 6.653668027935606,
+          "perplexity": 775.6241250774484,
+          "sum_nll": 9661.1259765625,
+          "target_count": 1452
+        },
+        "fp32": {
+          "batches": 4,
+          "mean_nll": 6.653668027935606,
+          "perplexity": 775.6241250774484,
+          "sum_nll": 9661.1259765625,
+          "target_count": 1452
+        },
+        "label": "before"
+      },
+      {
+        "bf16": {
+          "batches": 4,
+          "mean_nll": 6.558379538459883,
+          "perplexity": 705.1281352745892,
+          "sum_nll": 9522.76708984375,
+          "target_count": 1452
+        },
+        "fp32": {
+          "batches": 4,
+          "mean_nll": 6.558238636363637,
+          "perplexity": 705.0287882414735,
+          "sum_nll": 9522.5625,
+          "target_count": 1452
+        },
+        "label": "after_epoch_0"
+      },
+      {
+        "bf16": {
+          "batches": 4,
+          "mean_nll": 6.499068751479641,
+          "perplexity": 664.522509206582,
+          "sum_nll": 9436.647827148438,
+          "target_count": 1452
+        },
+        "fp32": {
+          "batches": 4,
+          "mean_nll": 6.498892119436553,
+          "perplexity": 664.4051436036713,
+          "sum_nll": 9436.391357421875,
+          "target_count": 1452
+        },
+        "label": "after_epoch_1"
+      }
+    ],
+    "final_parameter_delta": {
+      "l2": 0.028388921083646185,
+      "max_abs": 0.002605816349387169
+    },
+    "final_state_bit_equal": false,
+    "final_state_sha256": {
+      "bf16": "f1904721900a120814cfc5d66b91ab8850364122fe6769caf262df96829b086d",
+      "fp32": "c299f4285165c9f8020468aed20aafe0b5780dbac9f4f1aa40a45e391dfe14cb"
+    },
+    "initial_state_bit_equal": true,
+    "initial_state_sha256": "c0bcd90ad736f60357039b5c3c9133853b7d10cc49f7ce395478b75a6dffb5ff",
+    "lr_trace": [
+      0.0003333333333333333,
+      0.0006666666666666666,
+      0.001,
+      0.0009869238178417234,
+      0.0009484552115439444,
+      0.0008868298366769955,
+      0.0008056291360290201,
+      0.000709572199169141,
+      0.0006042415061148954,
+      0.0004957584938851047,
+      0.0003904278008308589,
+      0.00029437086397097995,
+      0.00021317016332300447,
+      0.00015154478845605558,
+      0.0001130761821582766,
+      0.0001
+    ],
+    "master_weights_gradients_moments_fp32": true,
+    "micro_batches_per_arm": 58,
+    "parameter_count": 147776,
+    "seed": 2026,
+    "skipped_windows": 0,
+    "steps_per_arm": 16,
+    "targets_per_arm": 23044,
+    "trainable_parameter_tensors": 20,
+    "weights_tied": true
+  },
+  "status": "PASS",
+  "synthetic_overflow": {
+    "attempted_windows": 3,
+    "completed_updates": 2,
+    "grads_cleared": true,
+    "hook_calls": 2,
+    "label": "Synthetic CPU FP32 scaling and injected gradient overflow; not CUDA/FP16",
+    "recovered": {
+      "attempt": 3,
+      "clipped_grad_norm": 0.5000000002487411,
+      "grad_norm": 0.7871035589856855,
+      "lr": 0.0001,
+      "mean_nll": 6.64021297501929,
+      "micro_batches": 2,
+      "processed_micro_batches": 2,
+      "scale_after": 16.0,
+      "scale_before": 8.0,
+      "skip_reason": null,
+      "skipped": false,
+      "sum_nll": 5378.572509765625,
+      "target_count": 810,
+      "update": 2
+    },
+    "recovered_vs_unscaled_exact_state_match": true,
+    "recovered_vs_unscaled_parameter_delta": {
+      "l2": 0.0,
+      "max_abs": 0.0
+    },
+    "seed": 2029,
+    "skipped": {
+      "attempt": 2,
+      "clipped_grad_norm": null,
+      "grad_norm": null,
+      "lr": 0.0001,
+      "mean_nll": 6.64021297501929,
+      "micro_batches": 2,
+      "processed_micro_batches": 2,
+      "scale_after": 8.0,
+      "scale_before": 16.0,
+      "skip_reason": "unscale/gradient validation: nonfinite scaled or unscaled gradient",
+      "skipped": true,
+      "sum_nll": 5378.572509765625,
+      "target_count": 810,
+      "update": null
+    },
+    "state_sha256_after_skip": "aa4ad582be5ebbedf289548898c6d728c4f0b46164c8310858eb1bb675702173",
+    "state_sha256_before_skip": "aa4ad582be5ebbedf289548898c6d728c4f0b46164c8310858eb1bb675702173",
+    "status": "PASS",
+    "warmup": {
+      "attempt": 1,
+      "clipped_grad_norm": 0.5000000002486975,
+      "grad_norm": 0.7429031884143229,
+      "lr": 0.001,
+      "mean_nll": 6.66108111564795,
+      "micro_batches": 2,
+      "processed_micro_batches": 2,
+      "scale_after": 16.0,
+      "scale_before": 8.0,
+      "skip_reason": null,
+      "skipped": false,
+      "sum_nll": 5442.103271484375,
+      "target_count": 817,
+      "update": 1
+    },
+    "weights_moments_lr_unchanged_on_skip": true
+  }
+}

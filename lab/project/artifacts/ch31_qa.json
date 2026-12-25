@@ -1,0 +1,30 @@
+{
+  "artifact_sha256": {
+    "ch31_benchmark.json": "06c2637aaf814b17391d6d916ac6863c3df4481425195eb7cc2bbabc92d23a6c",
+    "ch31_independent_audit.json": "cdc2cd814d82347f9eaa4efa2c8641f8a088ec9975df2b3505d07216d0de366f",
+    "ch31_report.json": "06c664abf0fee9459aeeb727f05c9cb32d3c72924f68ad860fe98fd0b5c9dd5b",
+    "ch31_rollouts.jsonl": "53cde11a3c520a5b6247e59ef1b5c9ef25bb9a0e75937f8f918e34da8e305f1f",
+    "ch31_summary.csv": "6ea57e3360d0c4e926a7e673ea687d7105ebce2076a387625e5fea0c5a4ece13"
+  },
+  "benchmark_note": "Wall-clock samples non-deterministic, excluded from replay.",
+  "chapter": 31,
+  "date": "2026-12-23",
+  "example_from_book": "PASS",
+  "independent_audit": "PASS",
+  "model_updates": 0,
+  "new_test_evaluations": 0,
+  "previous_manifest_verified": 737,
+  "replay_byte_identical": [
+    "ch31_report.json",
+    "ch31_rollouts.jsonl",
+    "ch31_summary.csv"
+  ],
+  "status": "PASS",
+  "unit_tests": {
+    "new": 50,
+    "passed": 1398,
+    "skip_reason": "CUDA unavailable",
+    "skipped": 1,
+    "total": 1399
+  }
+}

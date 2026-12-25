@@ -1,0 +1,1408 @@
+{
+  "chapter": 38,
+  "corpus_split_manifest": {
+    "duplicate_count": 0,
+    "duplicates": [],
+    "format": "arabic_llm.corpus_manifest",
+    "group_assignments": [
+      {
+        "canonical_group_id": "ch38-01-algorithm",
+        "diagnostic_bucket": 80,
+        "group_id": "ch38-01-algorithm",
+        "rank_in_stratum_zero_based": 16,
+        "rank_sha256": "4aaf0ca184a8037801d01fea55e34b82acd08353b975388d96a0097eca9958a9",
+        "split": "train",
+        "stratum_languages": [
+          "ar",
+          "en"
+        ]
+      },
+      {
+        "canonical_group_id": "ch38-02-binary-search",
+        "diagnostic_bucket": 56,
+        "group_id": "ch38-02-binary-search",
+        "rank_in_stratum_zero_based": 22,
+        "rank_sha256": "69457800ec58fc2474162ea81884a15d404556ba2183c7490ccc5ea937a1a550",
+        "split": "train",
+        "stratum_languages": [
+          "ar",
+          "en"
+        ]
+      },
+      {
+        "canonical_group_id": "ch38-03-stack",
+        "diagnostic_bucket": 3,
+        "group_id": "ch38-03-stack",
+        "rank_in_stratum_zero_based": 28,
+        "rank_sha256": "91d004943f020be36bbfe097531ea315345dae785961e50a84b0d14c344b455a",
+        "split": "train",
+        "stratum_languages": [
+          "ar",
+          "en"
+        ]
+      },
+      {
+        "canonical_group_id": "ch38-04-queue",
+        "diagnostic_bucket": 27,
+        "group_id": "ch38-04-queue",
+        "rank_in_stratum_zero_based": 36,
+        "rank_sha256": "c4b7eafed8dd7d2bd1c493bf2f3d1599f15a52fbf1b2dd0821a1da9b019d52ad",
+        "split": "val",
+        "stratum_languages": [
+          "ar",
+          "en"
+        ]
+      },
+      {
+        "canonical_group_id": "ch38-05-hashing",
+        "diagnostic_bucket": 42,
+        "group_id": "ch38-05-hashing",
+        "rank_in_stratum_zero_based": 32,
+        "rank_sha256": "b889d6a87888542257ff95a68f313b0cbf068f4a14309d988c3cd7e51e108971",
+        "split": "train",
+        "stratum_languages": [
+          "ar",
+          "en"
+        ]
+      },
+      {
+        "canonical_group_id": "ch38-06-recursion",
+        "diagnostic_bucket": 59,
+        "group_id": "ch38-06-recursion",
+        "rank_in_stratum_zero_based": 49,
+        "rank_sha256": "fe91cdf1c2ced0d307ed6b1a3387c2bc9fdcf13573f6da97dd0e5aa802e35b7f",
+        "split": "test",
+        "stratum_languages": [
+          "ar",
+          "en"
+        ]
+      },
+      {
+        "canonical_group_id": "ch38-07-sorting",
+        "diagnostic_bucket": 0,
+        "group_id": "ch38-07-sorting",
+        "rank_in_stratum_zero_based": 46,
+        "rank_sha256": "f171149b39e620d4e13c078c63dd50cb3e87bacfb0017a520835668bc997eaf8",
+        "split": "test",
+        "stratum_languages": [
+          "ar",
+          "en"
+        ]
+      },
+      {
+        "canonical_group_id": "ch38-08-graph",
+        "diagnostic_bucket": 15,
+        "group_id": "ch38-08-graph",
+        "rank_in_stratum_zero_based": 11,
+        "rank_sha256": "3264a0d74806f7d7a3e81e3d4def0b46034be01ee6736b7d6b2e378617e68523",
+        "split": "train",
+        "stratum_languages": [
+          "ar",
+          "en"
+        ]
+      },
+      {
+        "canonical_group_id": "ch38-09-matrix",
+        "diagnostic_bucket": 10,
+        "group_id": "ch38-09-matrix",
+        "rank_in_stratum_zero_based": 10,
+        "rank_sha256": "31b4ad4b09cbde22814753de93e16ac6f19c6c3781eb642ed371d56539883c2e",
+        "split": "train",
+        "stratum_languages": [
+          "ar",
+          "en"
+        ]
+      },
+      {
+        "canonical_group_id": "ch38-10-vector",
+        "diagnostic_bucket": 11,
+        "group_id": "ch38-10-vector",
+        "rank_in_stratum_zero_based": 6,
+        "rank_sha256": "1d183bbd47a5a80b56374e7e27ca950ded172ec5342e4162b85950c334971e13",
+        "split": "train",
+        "stratum_languages": [
+          "ar",
+          "en"
+        ]
+      },
+      {
+        "canonical_group_id": "ch38-11-probability",
+        "diagnostic_bucket": 67,
+        "group_id": "ch38-11-probability",
+        "rank_in_stratum_zero_based": 25,
+        "rank_sha256": "8b2f9cd7a895a3fff971371cf1a724eb0b1ec8e4b2a839a34e59beee9ead5a60",
+        "split": "train",
+        "stratum_languages": [
+          "ar",
+          "en"
+        ]
+      },
+      {
+        "canonical_group_id": "ch38-12-conditional",
+        "diagnostic_bucket": 33,
+        "group_id": "ch38-12-conditional",
+        "rank_in_stratum_zero_based": 37,
+        "rank_sha256": "d11ade3cc8e5abc9c68e9d4f522b43db54c232a9d146ebeb2334e83b8c9662ad",
+        "split": "val",
+        "stratum_languages": [
+          "ar",
+          "en"
+        ]
+      },
+      {
+        "canonical_group_id": "ch38-13-sampling",
+        "diagnostic_bucket": 53,
+        "group_id": "ch38-13-sampling",
+        "rank_in_stratum_zero_based": 18,
+        "rank_sha256": "51875de176e455fd8ef7c42db5518408c9e0a0f9cad5afbe0ce10c465d41dad5",
+        "split": "train",
+        "stratum_languages": [
+          "ar",
+          "en"
+        ]
+      },
+      {
+        "canonical_group_id": "ch38-14-histogram",
+        "diagnostic_bucket": 82,
+        "group_id": "ch38-14-histogram",
+        "rank_in_stratum_zero_based": 12,
+        "rank_sha256": "386fb44892d68546ad2628d227939b4ac32eb4994ac69238725630a11c9dba02",
+        "split": "train",
+        "stratum_languages": [
+          "ar",
+          "en"
+        ]
+      },
+      {
+        "canonical_group_id": "ch38-15-gradient",
+        "diagnostic_bucket": 11,
+        "group_id": "ch38-15-gradient",
+        "rank_in_stratum_zero_based": 31,
+        "rank_sha256": "b5eeecb844a33a3fd216e0da23e3621132f546f4290186000f1d9f6c40208003",
+        "split": "train",
+        "stratum_languages": [
+          "ar",
+          "en"
+        ]
+      },
+      {
+        "canonical_group_id": "ch38-16-logarithm",
+        "diagnostic_bucket": 15,
+        "group_id": "ch38-16-logarithm",
+        "rank_in_stratum_zero_based": 14,
+        "rank_sha256": "40910432a0645ddb6302e95038e4bdca00db0ca17c4f82c88916103466f8da39",
+        "split": "train",
+        "stratum_languages": [
+          "ar",
+          "en"
+        ]
+      },
+      {
+        "canonical_group_id": "ch38-17-precision",
+        "diagnostic_bucket": 60,
+        "group_id": "ch38-17-precision",
+        "rank_in_stratum_zero_based": 17,
+        "rank_sha256": "4d13c6a572ab84a40b2139ca494abfb1f9f69bec0e77c55853183ad416e9b578",
+        "split": "train",
+        "stratum_languages": [
+          "ar",
+          "en"
+        ]
+      },
+      {
+        "canonical_group_id": "ch38-18-normalization",
+        "diagnostic_bucket": 97,
+        "group_id": "ch38-18-normalization",
+        "rank_in_stratum_zero_based": 43,
+        "rank_sha256": "e48ea19f63b58f8123e98e8c32d4e2872f4ba326518c0b9ae9f92bd6615efeea",
+        "split": "test",
+        "stratum_languages": [
+          "ar",
+          "en"
+        ]
+      },
+      {
+        "canonical_group_id": "ch38-19-loss",
+        "diagnostic_bucket": 97,
+        "group_id": "ch38-19-loss",
+        "rank_in_stratum_zero_based": 27,
+        "rank_sha256": "8e016213cf900de97d7eb2b2659f530604aa0deb90cf549d04c37e67ede9db51",
+        "split": "train",
+        "stratum_languages": [
+          "ar",
+          "en"
+        ]
+      },
+      {
+        "canonical_group_id": "ch38-20-tokenizer",
+        "diagnostic_bucket": 21,
+        "group_id": "ch38-20-tokenizer",
+        "rank_in_stratum_zero_based": 0,
+        "rank_sha256": "04076f7214bfcde5d02974e3ea0a65021c4b104d2e07a85f9c618e402696dfef",
+        "split": "train",
+        "stratum_languages": [
+          "ar",
+          "en"
+        ]
+      },
+      {
+        "canonical_group_id": "ch38-21-river-sediment",
+        "diagnostic_bucket": 29,
+        "group_id": "ch38-21-river-sediment",
+        "rank_in_stratum_zero_based": 35,
+        "rank_sha256": "c2dab2741ff01ab592a8eedfa1814a8c98b3ca1793121068a529607ae898df60",
+        "split": "val",
+        "stratum_languages": [
+          "ar",
+          "en"
+        ]
+      },
+      {
+        "canonical_group_id": "ch38-22-cloud-condensation",
+        "diagnostic_bucket": 10,
+        "group_id": "ch38-22-cloud-condensation",
+        "rank_in_stratum_zero_based": 19,
+        "rank_sha256": "576059926a537fe25108304602c5951540f404b5e7797c42fbd868d7b9fc252f",
+        "split": "train",
+        "stratum_languages": [
+          "ar",
+          "en"
+        ]
+      },
+      {
+        "canonical_group_id": "ch38-23-seed-dormancy",
+        "diagnostic_bucket": 97,
+        "group_id": "ch38-23-seed-dormancy",
+        "rank_in_stratum_zero_based": 30,
+        "rank_sha256": "b581c32c202b6309684b63d973e3b6cbfc16f3a8802ebcb63b1c818d761b38af",
+        "split": "train",
+        "stratum_languages": [
+          "ar",
+          "en"
+        ]
+      },
+      {
+        "canonical_group_id": "ch38-24-ocean-density",
+        "diagnostic_bucket": 3,
+        "group_id": "ch38-24-ocean-density",
+        "rank_in_stratum_zero_based": 40,
+        "rank_sha256": "d75335292759edfb399d8bea113b260102876c9340a8ee0981861f7936f61332",
+        "split": "val",
+        "stratum_languages": [
+          "ar",
+          "en"
+        ]
+      },
+      {
+        "canonical_group_id": "ch38-25-mineral-cleavage",
+        "diagnostic_bucket": 81,
+        "group_id": "ch38-25-mineral-cleavage",
+        "rank_in_stratum_zero_based": 33,
+        "rank_sha256": "bc059ec609ec07b98c1b3a4f87fe8eed83fc013df1e11738f2f5c2a4f6ee97c7",
+        "split": "train",
+        "stratum_languages": [
+          "ar",
+          "en"
+        ]
+      },
+      {
+        "canonical_group_id": "ch38-26-light-refraction",
+        "diagnostic_bucket": 18,
+        "group_id": "ch38-26-light-refraction",
+        "rank_in_stratum_zero_based": 15,
+        "rank_sha256": "474385bcd312761698f69dc1472245c3aa851a51ca8972e143dae6b22881cd2a",
+        "split": "train",
+        "stratum_languages": [
+          "ar",
+          "en"
+        ]
+      },
+      {
+        "canonical_group_id": "ch38-27-sound-echo",
+        "diagnostic_bucket": 30,
+        "group_id": "ch38-27-sound-echo",
+        "rank_in_stratum_zero_based": 5,
+        "rank_sha256": "189cbdfa1981da72a58191729eaa97abc03966fce3813e8d547bb7d14db9899b",
+        "split": "train",
+        "stratum_languages": [
+          "ar",
+          "en"
+        ]
+      },
+      {
+        "canonical_group_id": "ch38-28-heat-conduction",
+        "diagnostic_bucket": 88,
+        "group_id": "ch38-28-heat-conduction",
+        "rank_in_stratum_zero_based": 4,
+        "rank_sha256": "129eb7d94fdc09a4512992c07990bd628cae0b56d1ce0a75861f5c7d3fdae188",
+        "split": "train",
+        "stratum_languages": [
+          "ar",
+          "en"
+        ]
+      },
+      {
+        "canonical_group_id": "ch38-29-magnet-compass",
+        "diagnostic_bucket": 85,
+        "group_id": "ch38-29-magnet-compass",
+        "rank_in_stratum_zero_based": 24,
+        "rank_sha256": "81cbd2a9345681ed02b2b0a7c9dc239a8d8ba5d66f814805888341704839751b",
+        "split": "train",
+        "stratum_languages": [
+          "ar",
+          "en"
+        ]
+      },
+      {
+        "canonical_group_id": "ch38-30-pendulum-motion",
+        "diagnostic_bucket": 67,
+        "group_id": "ch38-30-pendulum-motion",
+        "rank_in_stratum_zero_based": 47,
+        "rank_sha256": "f6ade4cc74ff288715c616ede623abca19801ec64ffe3143444b64c87e0872ca",
+        "split": "test",
+        "stratum_languages": [
+          "ar",
+          "en"
+        ]
+      },
+      {
+        "canonical_group_id": "ch38-31-plant-transpiration",
+        "diagnostic_bucket": 91,
+        "group_id": "ch38-31-plant-transpiration",
+        "rank_in_stratum_zero_based": 38,
+        "rank_sha256": "d227b9d04c3bca43f1257d4ea55c7d9c77a7f9f21922c81a6b51f072c47747c0",
+        "split": "val",
+        "stratum_languages": [
+          "ar",
+          "en"
+        ]
+      },
+      {
+        "canonical_group_id": "ch38-32-soil-porosity",
+        "diagnostic_bucket": 6,
+        "group_id": "ch38-32-soil-porosity",
+        "rank_in_stratum_zero_based": 3,
+        "rank_sha256": "0d1661e6fd148b02c0130d79fc05f6b3a88cb76b1937dfc2551a47c320d9c6b3",
+        "split": "train",
+        "stratum_languages": [
+          "ar",
+          "en"
+        ]
+      },
+      {
+        "canonical_group_id": "ch38-33-seasonal-daylight",
+        "diagnostic_bucket": 80,
+        "group_id": "ch38-33-seasonal-daylight",
+        "rank_in_stratum_zero_based": 42,
+        "rank_sha256": "d9be7faec74b26a084fe3f94e0ea97dd7da1549acf77e593374a992bc38c40cb",
+        "split": "val",
+        "stratum_languages": [
+          "ar",
+          "en"
+        ]
+      },
+      {
+        "canonical_group_id": "ch38-34-moon-phases",
+        "diagnostic_bucket": 6,
+        "group_id": "ch38-34-moon-phases",
+        "rank_in_stratum_zero_based": 9,
+        "rank_sha256": "3186a92bdc282fae1d25d3b0d52c6eea04fa04acd25cba54ea0522533eef53c6",
+        "split": "train",
+        "stratum_languages": [
+          "ar",
+          "en"
+        ]
+      },
+      {
+        "canonical_group_id": "ch38-35-bird-migration",
+        "diagnostic_bucket": 97,
+        "group_id": "ch38-35-bird-migration",
+        "rank_in_stratum_zero_based": 7,
+        "rank_sha256": "20e07f1f3ffff7fd3e160e70e3677922f5ebbe2433f70738e54a77d4999544af",
+        "split": "train",
+        "stratum_languages": [
+          "ar",
+          "en"
+        ]
+      },
+      {
+        "canonical_group_id": "ch38-36-language-meaning",
+        "diagnostic_bucket": 65,
+        "group_id": "ch38-36-language-meaning",
+        "rank_in_stratum_zero_based": 29,
+        "rank_sha256": "a9d27d4d301f91e19e18acb263d323d52d18dc469f962647b0ad69a2f7d1406a",
+        "split": "train",
+        "stratum_languages": [
+          "ar",
+          "en"
+        ]
+      },
+      {
+        "canonical_group_id": "ch38-37-speech-vowels",
+        "diagnostic_bucket": 74,
+        "group_id": "ch38-37-speech-vowels",
+        "rank_in_stratum_zero_based": 41,
+        "rank_sha256": "d884d50e60c1f35218d73da43125f7c60eefaa93abd6435d141a1428959fdb65",
+        "split": "val",
+        "stratum_languages": [
+          "ar",
+          "en"
+        ]
+      },
+      {
+        "canonical_group_id": "ch38-38-measurement-calibration",
+        "diagnostic_bucket": 17,
+        "group_id": "ch38-38-measurement-calibration",
+        "rank_in_stratum_zero_based": 21,
+        "rank_sha256": "66dbe2da42284b511d01e0191da3250c5f3da684ee2ac9aa49103e5853c1640b",
+        "split": "train",
+        "stratum_languages": [
+          "ar",
+          "en"
+        ]
+      },
+      {
+        "canonical_group_id": "ch38-39-electrical-resistance",
+        "diagnostic_bucket": 2,
+        "group_id": "ch38-39-electrical-resistance",
+        "rank_in_stratum_zero_based": 39,
+        "rank_sha256": "d6d777ca211d3232d6749e434319846831b22e8162bbcf9c3dc04bc1ce9cf750",
+        "split": "val",
+        "stratum_languages": [
+          "ar",
+          "en"
+        ]
+      },
+      {
+        "canonical_group_id": "ch38-40-water-surface-tension",
+        "diagnostic_bucket": 93,
+        "group_id": "ch38-40-water-surface-tension",
+        "rank_in_stratum_zero_based": 34,
+        "rank_sha256": "bc7e945771456e11e39efadad2c4fd151e038e49ac0b381f9cafa7b98d0fb9c6",
+        "split": "train",
+        "stratum_languages": [
+          "ar",
+          "en"
+        ]
+      },
+      {
+        "canonical_group_id": "ch38-41-instrument-calibration",
+        "diagnostic_bucket": 97,
+        "group_id": "ch38-41-instrument-calibration",
+        "rank_in_stratum_zero_based": 44,
+        "rank_sha256": "e9e947590571331104d0b58718d1a0c376ffb20b3983d018cb8c0f77b6513aa9",
+        "split": "test",
+        "stratum_languages": [
+          "ar",
+          "en"
+        ]
+      },
+      {
+        "canonical_group_id": "ch38-42-maintenance-log",
+        "diagnostic_bucket": 38,
+        "group_id": "ch38-42-maintenance-log",
+        "rank_in_stratum_zero_based": 8,
+        "rank_sha256": "2df1c90d6f99b22efe05d0fae31616805b6da6c198c60d2e0b418b10bcbc1c46",
+        "split": "train",
+        "stratum_languages": [
+          "ar",
+          "en"
+        ]
+      },
+      {
+        "canonical_group_id": "ch38-43-material-selection",
+        "diagnostic_bucket": 71,
+        "group_id": "ch38-43-material-selection",
+        "rank_in_stratum_zero_based": 48,
+        "rank_sha256": "fd2fa372100ed6ff94ea9290c1c058696548d7d97ac01b8cc37d9d636470d58f",
+        "split": "test",
+        "stratum_languages": [
+          "ar",
+          "en"
+        ]
+      },
+      {
+        "canonical_group_id": "ch38-44-assembly-tolerance",
+        "diagnostic_bucket": 74,
+        "group_id": "ch38-44-assembly-tolerance",
+        "rank_in_stratum_zero_based": 20,
+        "rank_sha256": "65cc68975f8fe70ad123e1183fdda86881df6d4d02b6dd697615f51c3d0f64bd",
+        "split": "train",
+        "stratum_languages": [
+          "ar",
+          "en"
+        ]
+      },
+      {
+        "canonical_group_id": "ch38-45-technical-handover",
+        "diagnostic_bucket": 40,
+        "group_id": "ch38-45-technical-handover",
+        "rank_in_stratum_zero_based": 26,
+        "rank_sha256": "8b9e839bc1065f1c5a23ead8bf5891b83ec0bd8effa1042e4265715f70b9bf27",
+        "split": "train",
+        "stratum_languages": [
+          "ar",
+          "en"
+        ]
+      },
+      {
+        "canonical_group_id": "ch38-46-design-review",
+        "diagnostic_bucket": 32,
+        "group_id": "ch38-46-design-review",
+        "rank_in_stratum_zero_based": 23,
+        "rank_sha256": "8129cd829635b4f4c8bebe1252c0bebd3b31e932db527a171f1fa579c5f85755",
+        "split": "train",
+        "stratum_languages": [
+          "ar",
+          "en"
+        ]
+      },
+      {
+        "canonical_group_id": "ch38-47-thermal-path",
+        "diagnostic_bucket": 27,
+        "group_id": "ch38-47-thermal-path",
+        "rank_in_stratum_zero_based": 1,
+        "rank_sha256": "06bb5dc581b8776b4a7c842ad89afd1e22a0d5d534006cc9b22993b7f1f02c68",
+        "split": "train",
+        "stratum_languages": [
+          "ar",
+          "en"
+        ]
+      },
+      {
+        "canonical_group_id": "ch38-48-packaging-prototype",
+        "diagnostic_bucket": 57,
+        "group_id": "ch38-48-packaging-prototype",
+        "rank_in_stratum_zero_based": 2,
+        "rank_sha256": "091bd30564ba6599efc057dc1e3042d5f0743562d5eae6249950683dc7b1e0dc",
+        "split": "train",
+        "stratum_languages": [
+          "ar",
+          "en"
+        ]
+      },
+      {
+        "canonical_group_id": "ch38-49-failure-boundaries",
+        "diagnostic_bucket": 95,
+        "group_id": "ch38-49-failure-boundaries",
+        "rank_in_stratum_zero_based": 13,
+        "rank_sha256": "387f16a9c773af93bd2adb2dcbf1e79dd351854d5f3e91014b2e6ef4ac109a30",
+        "split": "train",
+        "stratum_languages": [
+          "ar",
+          "en"
+        ]
+      },
+      {
+        "canonical_group_id": "ch38-50-field-observation",
+        "diagnostic_bucket": 17,
+        "group_id": "ch38-50-field-observation",
+        "rank_in_stratum_zero_based": 45,
+        "rank_sha256": "eca38427277624e5944a0c3da4b621a430901464d97dd4e4390694009f121ba2",
+        "split": "test",
+        "stratum_languages": [
+          "ar",
+          "en"
+        ]
+      }
+    ],
+    "input_canonical_sha256": "166d5696df6078ca69cfd612e47bebea3e8d5ac10a6547320ed415d634c80905",
+    "input_count": 100,
+    "ratios_percent": {
+      "test": 15,
+      "train": 70,
+      "val": 15
+    },
+    "seed": 202638,
+    "split_policy": "group_stratified_hash_rank",
+    "split_policy_description": "language-label strata of retained canonical groups; full SHA256 rank; largest remainders of group quotas, ties train,val,test; diagnostic_bucket not used for assignment",
+    "splits": {
+      "test": {
+        "canonical_group_count": 7,
+        "count": 14,
+        "declared_group_count": 7,
+        "language_counts": {
+          "ar": 7,
+          "en": 7
+        },
+        "sha256": "2cde19d949f4937e312b647a031d3e7815a7a08e4bcce06e55f59ebc449800d0",
+        "text_utf8_bytes": 6544
+      },
+      "train": {
+        "canonical_group_count": 35,
+        "count": 70,
+        "declared_group_count": 35,
+        "language_counts": {
+          "ar": 35,
+          "en": 35
+        },
+        "sha256": "2a447e5439f996849134b57136ce5f80182fa0cad70d2a3e837c24fa04756aac",
+        "text_utf8_bytes": 30569
+      },
+      "val": {
+        "canonical_group_count": 8,
+        "count": 16,
+        "declared_group_count": 8,
+        "language_counts": {
+          "ar": 8,
+          "en": 8
+        },
+        "sha256": "b7daab0e3dba043b20a883607e5faedf170ff369c81930c10bdbb2200a2e7c24",
+        "text_utf8_bytes": 6878
+      }
+    },
+    "strata": [
+      {
+        "canonical_group_count": 50,
+        "group_quotas": {
+          "test": 7,
+          "train": 35,
+          "val": 8
+        },
+        "languages": [
+          "ar",
+          "en"
+        ]
+      }
+    ],
+    "text_policy": "exact UTF-8 bytes; no normalization",
+    "unique_count": 100,
+    "version": 1
+  },
+  "encoding_stats": {
+    "train": {
+      "content_tokens": 9130,
+      "documents": 70,
+      "per_document": [
+        {
+          "content_tokens": 136,
+          "id": "ch38-01-algorithm-ar",
+          "target_tokens": 137
+        },
+        {
+          "content_tokens": 155,
+          "id": "ch38-01-algorithm-en",
+          "target_tokens": 156
+        },
+        {
+          "content_tokens": 126,
+          "id": "ch38-02-binary-search-ar",
+          "target_tokens": 127
+        },
+        {
+          "content_tokens": 149,
+          "id": "ch38-02-binary-search-en",
+          "target_tokens": 150
+        },
+        {
+          "content_tokens": 134,
+          "id": "ch38-03-stack-ar",
+          "target_tokens": 135
+        },
+        {
+          "content_tokens": 135,
+          "id": "ch38-03-stack-en",
+          "target_tokens": 136
+        },
+        {
+          "content_tokens": 125,
+          "id": "ch38-05-hashing-ar",
+          "target_tokens": 126
+        },
+        {
+          "content_tokens": 131,
+          "id": "ch38-05-hashing-en",
+          "target_tokens": 132
+        },
+        {
+          "content_tokens": 116,
+          "id": "ch38-08-graph-ar",
+          "target_tokens": 117
+        },
+        {
+          "content_tokens": 149,
+          "id": "ch38-08-graph-en",
+          "target_tokens": 150
+        },
+        {
+          "content_tokens": 111,
+          "id": "ch38-09-matrix-ar",
+          "target_tokens": 112
+        },
+        {
+          "content_tokens": 126,
+          "id": "ch38-09-matrix-en",
+          "target_tokens": 127
+        },
+        {
+          "content_tokens": 116,
+          "id": "ch38-10-vector-ar",
+          "target_tokens": 117
+        },
+        {
+          "content_tokens": 132,
+          "id": "ch38-10-vector-en",
+          "target_tokens": 133
+        },
+        {
+          "content_tokens": 129,
+          "id": "ch38-11-probability-ar",
+          "target_tokens": 130
+        },
+        {
+          "content_tokens": 139,
+          "id": "ch38-11-probability-en",
+          "target_tokens": 140
+        },
+        {
+          "content_tokens": 117,
+          "id": "ch38-13-sampling-ar",
+          "target_tokens": 118
+        },
+        {
+          "content_tokens": 141,
+          "id": "ch38-13-sampling-en",
+          "target_tokens": 142
+        },
+        {
+          "content_tokens": 113,
+          "id": "ch38-14-histogram-ar",
+          "target_tokens": 114
+        },
+        {
+          "content_tokens": 119,
+          "id": "ch38-14-histogram-en",
+          "target_tokens": 120
+        },
+        {
+          "content_tokens": 124,
+          "id": "ch38-15-gradient-ar",
+          "target_tokens": 125
+        },
+        {
+          "content_tokens": 150,
+          "id": "ch38-15-gradient-en",
+          "target_tokens": 151
+        },
+        {
+          "content_tokens": 138,
+          "id": "ch38-16-logarithm-ar",
+          "target_tokens": 139
+        },
+        {
+          "content_tokens": 151,
+          "id": "ch38-16-logarithm-en",
+          "target_tokens": 152
+        },
+        {
+          "content_tokens": 122,
+          "id": "ch38-17-precision-ar",
+          "target_tokens": 123
+        },
+        {
+          "content_tokens": 138,
+          "id": "ch38-17-precision-en",
+          "target_tokens": 139
+        },
+        {
+          "content_tokens": 112,
+          "id": "ch38-19-loss-ar",
+          "target_tokens": 113
+        },
+        {
+          "content_tokens": 133,
+          "id": "ch38-19-loss-en",
+          "target_tokens": 134
+        },
+        {
+          "content_tokens": 138,
+          "id": "ch38-20-tokenizer-ar",
+          "target_tokens": 139
+        },
+        {
+          "content_tokens": 143,
+          "id": "ch38-20-tokenizer-en",
+          "target_tokens": 144
+        },
+        {
+          "content_tokens": 118,
+          "id": "ch38-22-cloud-condensation-ar",
+          "target_tokens": 119
+        },
+        {
+          "content_tokens": 119,
+          "id": "ch38-22-cloud-condensation-en",
+          "target_tokens": 120
+        },
+        {
+          "content_tokens": 125,
+          "id": "ch38-23-seed-dormancy-ar",
+          "target_tokens": 126
+        },
+        {
+          "content_tokens": 134,
+          "id": "ch38-23-seed-dormancy-en",
+          "target_tokens": 135
+        },
+        {
+          "content_tokens": 114,
+          "id": "ch38-25-mineral-cleavage-ar",
+          "target_tokens": 115
+        },
+        {
+          "content_tokens": 132,
+          "id": "ch38-25-mineral-cleavage-en",
+          "target_tokens": 133
+        },
+        {
+          "content_tokens": 106,
+          "id": "ch38-26-light-refraction-ar",
+          "target_tokens": 107
+        },
+        {
+          "content_tokens": 134,
+          "id": "ch38-26-light-refraction-en",
+          "target_tokens": 135
+        },
+        {
+          "content_tokens": 106,
+          "id": "ch38-27-sound-echo-ar",
+          "target_tokens": 107
+        },
+        {
+          "content_tokens": 118,
+          "id": "ch38-27-sound-echo-en",
+          "target_tokens": 119
+        },
+        {
+          "content_tokens": 126,
+          "id": "ch38-28-heat-conduction-ar",
+          "target_tokens": 127
+        },
+        {
+          "content_tokens": 129,
+          "id": "ch38-28-heat-conduction-en",
+          "target_tokens": 130
+        },
+        {
+          "content_tokens": 122,
+          "id": "ch38-29-magnet-compass-ar",
+          "target_tokens": 123
+        },
+        {
+          "content_tokens": 125,
+          "id": "ch38-29-magnet-compass-en",
+          "target_tokens": 126
+        },
+        {
+          "content_tokens": 119,
+          "id": "ch38-32-soil-porosity-ar",
+          "target_tokens": 120
+        },
+        {
+          "content_tokens": 130,
+          "id": "ch38-32-soil-porosity-en",
+          "target_tokens": 131
+        },
+        {
+          "content_tokens": 117,
+          "id": "ch38-34-moon-phases-ar",
+          "target_tokens": 118
+        },
+        {
+          "content_tokens": 117,
+          "id": "ch38-34-moon-phases-en",
+          "target_tokens": 118
+        },
+        {
+          "content_tokens": 126,
+          "id": "ch38-35-bird-migration-ar",
+          "target_tokens": 127
+        },
+        {
+          "content_tokens": 123,
+          "id": "ch38-35-bird-migration-en",
+          "target_tokens": 124
+        },
+        {
+          "content_tokens": 130,
+          "id": "ch38-36-language-meaning-ar",
+          "target_tokens": 131
+        },
+        {
+          "content_tokens": 110,
+          "id": "ch38-36-language-meaning-en",
+          "target_tokens": 111
+        },
+        {
+          "content_tokens": 132,
+          "id": "ch38-38-measurement-calibration-ar",
+          "target_tokens": 133
+        },
+        {
+          "content_tokens": 132,
+          "id": "ch38-38-measurement-calibration-en",
+          "target_tokens": 133
+        },
+        {
+          "content_tokens": 129,
+          "id": "ch38-40-water-surface-tension-ar",
+          "target_tokens": 130
+        },
+        {
+          "content_tokens": 133,
+          "id": "ch38-40-water-surface-tension-en",
+          "target_tokens": 134
+        },
+        {
+          "content_tokens": 130,
+          "id": "ch38-42-maintenance-log-ar",
+          "target_tokens": 131
+        },
+        {
+          "content_tokens": 143,
+          "id": "ch38-42-maintenance-log-en",
+          "target_tokens": 144
+        },
+        {
+          "content_tokens": 133,
+          "id": "ch38-44-assembly-tolerance-ar",
+          "target_tokens": 134
+        },
+        {
+          "content_tokens": 145,
+          "id": "ch38-44-assembly-tolerance-en",
+          "target_tokens": 146
+        },
+        {
+          "content_tokens": 134,
+          "id": "ch38-45-technical-handover-ar",
+          "target_tokens": 135
+        },
+        {
+          "content_tokens": 150,
+          "id": "ch38-45-technical-handover-en",
+          "target_tokens": 151
+        },
+        {
+          "content_tokens": 150,
+          "id": "ch38-46-design-review-ar",
+          "target_tokens": 151
+        },
+        {
+          "content_tokens": 170,
+          "id": "ch38-46-design-review-en",
+          "target_tokens": 171
+        },
+        {
+          "content_tokens": 134,
+          "id": "ch38-47-thermal-path-ar",
+          "target_tokens": 135
+        },
+        {
+          "content_tokens": 142,
+          "id": "ch38-47-thermal-path-en",
+          "target_tokens": 143
+        },
+        {
+          "content_tokens": 119,
+          "id": "ch38-48-packaging-prototype-ar",
+          "target_tokens": 120
+        },
+        {
+          "content_tokens": 154,
+          "id": "ch38-48-packaging-prototype-en",
+          "target_tokens": 155
+        },
+        {
+          "content_tokens": 141,
+          "id": "ch38-49-failure-boundaries-ar",
+          "target_tokens": 142
+        },
+        {
+          "content_tokens": 131,
+          "id": "ch38-49-failure-boundaries-en",
+          "target_tokens": 132
+        }
+      ],
+      "roundtrip_documents": 70,
+      "target_tokens": 9200
+    },
+    "val": {
+      "content_tokens": 2219,
+      "documents": 16,
+      "per_document": [
+        {
+          "content_tokens": 143,
+          "id": "ch38-04-queue-ar",
+          "target_tokens": 144
+        },
+        {
+          "content_tokens": 159,
+          "id": "ch38-04-queue-en",
+          "target_tokens": 160
+        },
+        {
+          "content_tokens": 127,
+          "id": "ch38-12-conditional-ar",
+          "target_tokens": 128
+        },
+        {
+          "content_tokens": 148,
+          "id": "ch38-12-conditional-en",
+          "target_tokens": 149
+        },
+        {
+          "content_tokens": 130,
+          "id": "ch38-21-river-sediment-ar",
+          "target_tokens": 131
+        },
+        {
+          "content_tokens": 129,
+          "id": "ch38-21-river-sediment-en",
+          "target_tokens": 130
+        },
+        {
+          "content_tokens": 128,
+          "id": "ch38-24-ocean-density-ar",
+          "target_tokens": 129
+        },
+        {
+          "content_tokens": 149,
+          "id": "ch38-24-ocean-density-en",
+          "target_tokens": 150
+        },
+        {
+          "content_tokens": 131,
+          "id": "ch38-31-plant-transpiration-ar",
+          "target_tokens": 132
+        },
+        {
+          "content_tokens": 145,
+          "id": "ch38-31-plant-transpiration-en",
+          "target_tokens": 146
+        },
+        {
+          "content_tokens": 132,
+          "id": "ch38-33-seasonal-daylight-ar",
+          "target_tokens": 133
+        },
+        {
+          "content_tokens": 152,
+          "id": "ch38-33-seasonal-daylight-en",
+          "target_tokens": 153
+        },
+        {
+          "content_tokens": 136,
+          "id": "ch38-37-speech-vowels-ar",
+          "target_tokens": 137
+        },
+        {
+          "content_tokens": 147,
+          "id": "ch38-37-speech-vowels-en",
+          "target_tokens": 148
+        },
+        {
+          "content_tokens": 130,
+          "id": "ch38-39-electrical-resistance-ar",
+          "target_tokens": 131
+        },
+        {
+          "content_tokens": 133,
+          "id": "ch38-39-electrical-resistance-en",
+          "target_tokens": 134
+        }
+      ],
+      "roundtrip_documents": 16,
+      "target_tokens": 2235
+    }
+  },
+  "format": "arabic_llm.ch38_data_manifest",
+  "hashes": {
+    "configs/capstone/ch38_data.json": "0af16b2a3fada1d4d91a346076731cd2169815e9ab5679e7caff6c0bbd10b1e3",
+    "data/ch38/DATACARD_AR.md": "dd6a8bba51ed96a04b00a9b39788c8acf7275f3b265eca48b96b1712f4246e0a",
+    "data/ch38/corpus.jsonl": "166d5696df6078ca69cfd612e47bebea3e8d5ac10a6547320ed415d634c80905",
+    "model_config.json": "70eb31554ef859f90671436335f4234e27a9742ff9c2d9a4959d9838a1783500",
+    "tokenizer.json": "fa29e9afd886a669a9576c88a9c6cc5c82b1d93d2720b35f4f14318824b3df4c"
+  },
+  "license": "original teaching text for this educational project; no public license asserted",
+  "normalized_duplicate_count": 0,
+  "normalized_duplicate_policy": "reject NFKC-casefold-whitespace exact matches; raw text unchanged; not semantic dedup",
+  "parameter_budget": {
+    "all_blocks": 787456,
+    "attention_per_layer": 49152,
+    "block_per_layer": 196864,
+    "down_per_layer": 49152,
+    "embedding": 131072,
+    "ffn_per_layer": 147456,
+    "final_rmsnorm": 128,
+    "gate_per_layer": 49152,
+    "k_per_layer": 8192,
+    "lm_head": 0,
+    "o_per_layer": 16384,
+    "q_per_layer": 16384,
+    "rmsnorm_1_per_layer": 128,
+    "rmsnorm_2_per_layer": 128,
+    "rmsnorm_per_layer": 256,
+    "rope_trainable": 0,
+    "total": 918656,
+    "up_per_layer": 49152,
+    "v_per_layer": 8192
+  },
+  "reserved_test": {
+    "blind_benchmark": false,
+    "document_count": 14,
+    "encoded_documents": 0,
+    "encoded_tokens": 0,
+    "scored": false
+  },
+  "scope": "CH38 independent educational pretraining corpus; no historical model or test scoring",
+  "source": "original authored educational paragraphs for CH38; no external sources",
+  "split_document_ids": {
+    "test": [
+      "ch38-06-recursion-ar",
+      "ch38-06-recursion-en",
+      "ch38-07-sorting-ar",
+      "ch38-07-sorting-en",
+      "ch38-18-normalization-ar",
+      "ch38-18-normalization-en",
+      "ch38-30-pendulum-motion-ar",
+      "ch38-30-pendulum-motion-en",
+      "ch38-41-instrument-calibration-ar",
+      "ch38-41-instrument-calibration-en",
+      "ch38-43-material-selection-ar",
+      "ch38-43-material-selection-en",
+      "ch38-50-field-observation-ar",
+      "ch38-50-field-observation-en"
+    ],
+    "train": [
+      "ch38-01-algorithm-ar",
+      "ch38-01-algorithm-en",
+      "ch38-02-binary-search-ar",
+      "ch38-02-binary-search-en",
+      "ch38-03-stack-ar",
+      "ch38-03-stack-en",
+      "ch38-05-hashing-ar",
+      "ch38-05-hashing-en",
+      "ch38-08-graph-ar",
+      "ch38-08-graph-en",
+      "ch38-09-matrix-ar",
+      "ch38-09-matrix-en",
+      "ch38-10-vector-ar",
+      "ch38-10-vector-en",
+      "ch38-11-probability-ar",
+      "ch38-11-probability-en",
+      "ch38-13-sampling-ar",
+      "ch38-13-sampling-en",
+      "ch38-14-histogram-ar",
+      "ch38-14-histogram-en",
+      "ch38-15-gradient-ar",
+      "ch38-15-gradient-en",
+      "ch38-16-logarithm-ar",
+      "ch38-16-logarithm-en",
+      "ch38-17-precision-ar",
+      "ch38-17-precision-en",
+      "ch38-19-loss-ar",
+      "ch38-19-loss-en",
+      "ch38-20-tokenizer-ar",
+      "ch38-20-tokenizer-en",
+      "ch38-22-cloud-condensation-ar",
+      "ch38-22-cloud-condensation-en",
+      "ch38-23-seed-dormancy-ar",
+      "ch38-23-seed-dormancy-en",
+      "ch38-25-mineral-cleavage-ar",
+      "ch38-25-mineral-cleavage-en",
+      "ch38-26-light-refraction-ar",
+      "ch38-26-light-refraction-en",
+      "ch38-27-sound-echo-ar",
+      "ch38-27-sound-echo-en",
+      "ch38-28-heat-conduction-ar",
+      "ch38-28-heat-conduction-en",
+      "ch38-29-magnet-compass-ar",
+      "ch38-29-magnet-compass-en",
+      "ch38-32-soil-porosity-ar",
+      "ch38-32-soil-porosity-en",
+      "ch38-34-moon-phases-ar",
+      "ch38-34-moon-phases-en",
+      "ch38-35-bird-migration-ar",
+      "ch38-35-bird-migration-en",
+      "ch38-36-language-meaning-ar",
+      "ch38-36-language-meaning-en",
+      "ch38-38-measurement-calibration-ar",
+      "ch38-38-measurement-calibration-en",
+      "ch38-40-water-surface-tension-ar",
+      "ch38-40-water-surface-tension-en",
+      "ch38-42-maintenance-log-ar",
+      "ch38-42-maintenance-log-en",
+      "ch38-44-assembly-tolerance-ar",
+      "ch38-44-assembly-tolerance-en",
+      "ch38-45-technical-handover-ar",
+      "ch38-45-technical-handover-en",
+      "ch38-46-design-review-ar",
+      "ch38-46-design-review-en",
+      "ch38-47-thermal-path-ar",
+      "ch38-47-thermal-path-en",
+      "ch38-48-packaging-prototype-ar",
+      "ch38-48-packaging-prototype-en",
+      "ch38-49-failure-boundaries-ar",
+      "ch38-49-failure-boundaries-en"
+    ],
+    "val": [
+      "ch38-04-queue-ar",
+      "ch38-04-queue-en",
+      "ch38-12-conditional-ar",
+      "ch38-12-conditional-en",
+      "ch38-21-river-sediment-ar",
+      "ch38-21-river-sediment-en",
+      "ch38-24-ocean-density-ar",
+      "ch38-24-ocean-density-en",
+      "ch38-31-plant-transpiration-ar",
+      "ch38-31-plant-transpiration-en",
+      "ch38-33-seasonal-daylight-ar",
+      "ch38-33-seasonal-daylight-en",
+      "ch38-37-speech-vowels-ar",
+      "ch38-37-speech-vowels-en",
+      "ch38-39-electrical-resistance-ar",
+      "ch38-39-electrical-resistance-en"
+    ]
+  },
+  "split_group_ids": {
+    "test": [
+      "ch38-06-recursion",
+      "ch38-07-sorting",
+      "ch38-18-normalization",
+      "ch38-30-pendulum-motion",
+      "ch38-41-instrument-calibration",
+      "ch38-43-material-selection",
+      "ch38-50-field-observation"
+    ],
+    "train": [
+      "ch38-01-algorithm",
+      "ch38-02-binary-search",
+      "ch38-03-stack",
+      "ch38-05-hashing",
+      "ch38-08-graph",
+      "ch38-09-matrix",
+      "ch38-10-vector",
+      "ch38-11-probability",
+      "ch38-13-sampling",
+      "ch38-14-histogram",
+      "ch38-15-gradient",
+      "ch38-16-logarithm",
+      "ch38-17-precision",
+      "ch38-19-loss",
+      "ch38-20-tokenizer",
+      "ch38-22-cloud-condensation",
+      "ch38-23-seed-dormancy",
+      "ch38-25-mineral-cleavage",
+      "ch38-26-light-refraction",
+      "ch38-27-sound-echo",
+      "ch38-28-heat-conduction",
+      "ch38-29-magnet-compass",
+      "ch38-32-soil-porosity",
+      "ch38-34-moon-phases",
+      "ch38-35-bird-migration",
+      "ch38-36-language-meaning",
+      "ch38-38-measurement-calibration",
+      "ch38-40-water-surface-tension",
+      "ch38-42-maintenance-log",
+      "ch38-44-assembly-tolerance",
+      "ch38-45-technical-handover",
+      "ch38-46-design-review",
+      "ch38-47-thermal-path",
+      "ch38-48-packaging-prototype",
+      "ch38-49-failure-boundaries"
+    ],
+    "val": [
+      "ch38-04-queue",
+      "ch38-12-conditional",
+      "ch38-21-river-sediment",
+      "ch38-24-ocean-density",
+      "ch38-31-plant-transpiration",
+      "ch38-33-seasonal-daylight",
+      "ch38-37-speech-vowels",
+      "ch38-39-electrical-resistance"
+    ]
+  },
+  "tokenizer": {
+    "actual_vocab_size": 1024,
+    "fit_document_ids": [
+      "ch38-01-algorithm-ar",
+      "ch38-01-algorithm-en",
+      "ch38-02-binary-search-ar",
+      "ch38-02-binary-search-en",
+      "ch38-03-stack-ar",
+      "ch38-03-stack-en",
+      "ch38-05-hashing-ar",
+      "ch38-05-hashing-en",
+      "ch38-08-graph-ar",
+      "ch38-08-graph-en",
+      "ch38-09-matrix-ar",
+      "ch38-09-matrix-en",
+      "ch38-10-vector-ar",
+      "ch38-10-vector-en",
+      "ch38-11-probability-ar",
+      "ch38-11-probability-en",
+      "ch38-13-sampling-ar",
+      "ch38-13-sampling-en",
+      "ch38-14-histogram-ar",
+      "ch38-14-histogram-en",
+      "ch38-15-gradient-ar",
+      "ch38-15-gradient-en",
+      "ch38-16-logarithm-ar",
+      "ch38-16-logarithm-en",
+      "ch38-17-precision-ar",
+      "ch38-17-precision-en",
+      "ch38-19-loss-ar",
+      "ch38-19-loss-en",
+      "ch38-20-tokenizer-ar",
+      "ch38-20-tokenizer-en",
+      "ch38-22-cloud-condensation-ar",
+      "ch38-22-cloud-condensation-en",
+      "ch38-23-seed-dormancy-ar",
+      "ch38-23-seed-dormancy-en",
+      "ch38-25-mineral-cleavage-ar",
+      "ch38-25-mineral-cleavage-en",
+      "ch38-26-light-refraction-ar",
+      "ch38-26-light-refraction-en",
+      "ch38-27-sound-echo-ar",
+      "ch38-27-sound-echo-en",
+      "ch38-28-heat-conduction-ar",
+      "ch38-28-heat-conduction-en",
+      "ch38-29-magnet-compass-ar",
+      "ch38-29-magnet-compass-en",
+      "ch38-32-soil-porosity-ar",
+      "ch38-32-soil-porosity-en",
+      "ch38-34-moon-phases-ar",
+      "ch38-34-moon-phases-en",
+      "ch38-35-bird-migration-ar",
+      "ch38-35-bird-migration-en",
+      "ch38-36-language-meaning-ar",
+      "ch38-36-language-meaning-en",
+      "ch38-38-measurement-calibration-ar",
+      "ch38-38-measurement-calibration-en",
+      "ch38-40-water-surface-tension-ar",
+      "ch38-40-water-surface-tension-en",
+      "ch38-42-maintenance-log-ar",
+      "ch38-42-maintenance-log-en",
+      "ch38-44-assembly-tolerance-ar",
+      "ch38-44-assembly-tolerance-en",
+      "ch38-45-technical-handover-ar",
+      "ch38-45-technical-handover-en",
+      "ch38-46-design-review-ar",
+      "ch38-46-design-review-en",
+      "ch38-47-thermal-path-ar",
+      "ch38-47-thermal-path-en",
+      "ch38-48-packaging-prototype-ar",
+      "ch38-48-packaging-prototype-en",
+      "ch38-49-failure-boundaries-ar",
+      "ch38-49-failure-boundaries-en"
+    ],
+    "fit_documents": 70,
+    "fit_split": "train",
+    "merges": 765,
+    "minimum_frequency": 2,
+    "requested_vocab_size": 1024
+  },
+  "version": 1
+}

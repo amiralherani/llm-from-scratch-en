@@ -1,0 +1,29 @@
+{
+  "base_checkpoint": {
+    "path": "artifacts/ch23_pretrained.ckpt",
+    "sha256": "6ba366c843259fc90214cd70d19788e6af9e768edb67bd388f79dc9538fe13d5"
+  },
+  "base_training_report": {
+    "path": "artifacts/ch23_train_report.json",
+    "sha256": "3b48b38fdd2630a0176605162bffd352cff980af03481bb5617ea482d0c7fa3b"
+  },
+  "bos_id": 257,
+  "chapter": 24,
+  "eos_id": 258,
+  "format": "arabic_llm.ch24_chat_data",
+  "instruction_manifest": {
+    "path": "data/ch24/manifest.json",
+    "sha256": "16438c3b2a69c81f31f75aed3de6c1e7725e70cba5dd034f218911d477d1a30c"
+  },
+  "max_tokens": 128,
+  "model_probe": "two predetermined first train examples ar and en; eval and no grad; no val/test forward; no updates",
+  "pad_id": 256,
+  "protocol": "BOS once; independent role header and content encodings; actual EOS per completed message; assistant header open in prompt; no truncation; no new vocabulary",
+  "tokenizer": {
+    "path": "artifacts/tokenizer_ch02.json",
+    "sha256": "0da3c56f7b1f6990a00a3b5a0eb016caaca6052ccf47f273b4f6a087be7308a1"
+  },
+  "trainable_targets": "candidate only: assistant content and assistant EOS on shifted targets; no loss implementation in CH24",
+  "version": 1,
+  "vocab_size": 768
+}

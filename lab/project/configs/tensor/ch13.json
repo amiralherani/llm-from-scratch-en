@@ -1,0 +1,68 @@
+{
+  "format": "arabic_llm.rope_experiment",
+  "version": 1,
+  "chapter": "CH13",
+  "model": {
+    "vocab_size": 768,
+    "max_context": 128,
+    "embedding_dim": 64,
+    "num_heads": 4,
+    "hidden_dim": 256,
+    "num_layers": 2,
+    "pad_id": 256
+  },
+  "ch10_model_config_sha256": "d2e75cbe1a5a3ed51c53290bedd2c9b0ca17fb2867003c87a312bb370551a176",
+  "tokenizer_sha256": "0da3c56f7b1f6990a00a3b5a0eb016caaca6052ccf47f273b4f6a087be7308a1",
+  "data_contract_sha256": "c2ec6bf14083aa42b80bb01e0a058d51bc1cd44249d4617506fb09e5ce2953a7",
+  "train_documents": 116,
+  "val_documents": 14,
+  "train_targets_per_epoch": 11522,
+  "val_targets": 1452,
+  "batch_size": 8,
+  "optimizer": "AdamW",
+  "learning_rate": 0.001,
+  "betas": [
+    0.9,
+    0.999
+  ],
+  "eps": 1e-08,
+  "weight_decay": 0.01,
+  "gradient_clip": 1.0,
+  "device": "cpu",
+  "dtype": "float32",
+  "torch_threads": 1,
+  "test_policy": "integrity and structural verification only; no test encoding, scoring, optimization or selection",
+  "purpose": "rope_scalar_reference_frozen_data_and_paired_seeds_position_ablation",
+  "seeds": [
+    2026,
+    2027,
+    2028
+  ],
+  "epochs": 2,
+  "eval_epochs": [
+    0,
+    1,
+    2
+  ],
+  "norm_epsilon": 1e-05,
+  "probe_batch_size": 4,
+  "parity_shape": [
+    2,
+    3,
+    7,
+    8
+  ],
+  "parity_tolerances": {
+    "float64": {
+      "atol": 1e-10,
+      "rtol": 1e-09
+    },
+    "float32": {
+      "atol": 2e-06,
+      "rtol": 2e-05
+    }
+  },
+  "comparison_policy": "paired seeds, common initial parameters bit-identical, RMSNorm in both arms, absolute position table removed and Q/K rotated in RoPE arm; fixed final epoch; no model selection or checkpoint; descriptive only",
+  "rope_base": 10000.0,
+  "probe_offset": 5
+}

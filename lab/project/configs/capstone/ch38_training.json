@@ -1,0 +1,57 @@
+{
+  "architecture": {
+    "backend": "sdpa_math",
+    "base": 10000.0,
+    "eps": 1e-05
+  },
+  "batching": {
+    "chunk_length": 256,
+    "context_length": 256,
+    "pack": true
+  },
+  "budget": {
+    "planned_seen_targets": 110400,
+    "planned_updates": 168,
+    "train_rows": 53,
+    "train_targets_per_epoch": 9200,
+    "unique_train_target_positions": 9200,
+    "val_rows": 16,
+    "val_targets_per_pass": 2235
+  },
+  "budget_rule": "min(24,max(12,ceil(160/windows_per_epoch))); no loss inspected",
+  "chapter": 38,
+  "data_manifest_sha256": "3dced07ab64e5e297fe50a90246438f0d8614ea770ddc91f7d1f903954b949d0",
+  "device": "cpu",
+  "format": "arabic_llm.ch38_practical_pretrain.v1",
+  "optimizer": {
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "weight_decay": 0.01
+  },
+  "pilot_sha256": {
+    "pilot_practical_128.json": "fc9722215f4e772f989e8f19a2ad3bdaa07e3e791b32e9e82a77826d1ab4ca2f",
+    "pilot_practical_256.json": "7dff76f2b4814c311d50223299ff9ee8fd21f830f4f1d775559d7c3aafc22041",
+    "pilot_reference_128.json": "b5461b80dd52188a12e3c3f776a52743352244a2dcf9d86cfc194542309b7baf"
+  },
+  "prepared_config_sha256": "0af16b2a3fada1d4d91a346076731cd2169815e9ab5679e7caff6c0bbd10b1e3",
+  "scope": "bounded educational CPU pretraining; not training reference 15.7M profile",
+  "selection": "terminal epoch only; validation for description, not selection",
+  "threads": 1,
+  "training": {
+    "accumulation_steps": 2,
+    "batch_size": 2,
+    "data_order_seed": 3802,
+    "epochs": 12,
+    "max_grad_norm": 1.0,
+    "min_lr": 0.0001,
+    "peak_lr": 0.001,
+    "precision": "fp32",
+    "resume_after_epoch": 6,
+    "seed": 3801,
+    "warmup_steps": 9
+  },
+  "version": 1
+}

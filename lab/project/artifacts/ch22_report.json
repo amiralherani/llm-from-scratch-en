@@ -1,0 +1,2569 @@
+{
+  "chapter": 22,
+  "checkpoint": {
+    "binding": {
+      "config": {
+        "activation": "swiglu",
+        "attention": "causal_gqa",
+        "binding_mode": "frozen",
+        "context_length": 128,
+        "d_model": 64,
+        "ffn_hidden_dim": 192,
+        "head_dim": 16,
+        "linear_bias": false,
+        "n_kv_heads": 2,
+        "n_layers": 2,
+        "n_q_heads": 4,
+        "norm": "pre_rmsnorm_with_final_rmsnorm",
+        "position": "rope",
+        "profile": "tiny_frozen",
+        "tie_embeddings": true,
+        "tokenizer_sha256": "0da3c56f7b1f6990a00a3b5a0eb016caaca6052ccf47f273b4f6a087be7308a1",
+        "vocab_size": 768
+      },
+      "data_sha256": "c2ec6bf14083aa42b80bb01e0a058d51bc1cd44249d4617506fb09e5ce2953a7",
+      "order_sha256": "9f51dd281d7551d50f04fbd10965d2cc01ad1fa49d730db3603b9676d3b0b1cc",
+      "run_sha256": "89a595345e02891df325f0e2d232971d85f01b305142f452c0281b01fa7268dd",
+      "windows_per_epoch": [
+        8,
+        8,
+        8,
+        8,
+        8
+      ]
+    },
+    "bytes": 1808058,
+    "cursor": {
+      "epoch": 5,
+      "next_window": 0
+    },
+    "filename": "ch22_pretrained.ckpt",
+    "model_sha256": "76c0f5305b7cabd967c52fdfd22ae6e83e363fec78c84e7906256e27a880b9e1",
+    "restored_weights_and_generation_exact": true,
+    "selection": "Final weights of predeclared seed 2026 / lr_high run; no data-dependent selection. Full CH21 training checkpoint with terminal cursor and run-specific binding.",
+    "sha256": "4f4b733d8767e502b6497b35e8b06063e4edcf7a4e217485ee5688a6368cf894",
+    "successful_updates": 40
+  },
+  "config": {
+    "accumulation_steps": 4,
+    "arms": {
+      "lr_high": {
+        "min_lr": 0.0003,
+        "peak_lr": 0.003
+      },
+      "lr_low": {
+        "min_lr": 0.0001,
+        "peak_lr": 0.001
+      }
+    },
+    "backend": "sdpa_math",
+    "batching": {
+      "chunk_length": 64,
+      "context_length": 128,
+      "max_batch_size": 8,
+      "max_slots": 512,
+      "num_workers": 0,
+      "pack": true
+    },
+    "chapter": 22,
+    "data_order_seed": 2026,
+    "device": "cpu",
+    "diagnosis": {
+      "min_delta": 0.01,
+      "patience": 2
+    },
+    "epochs": 5,
+    "format": "arabic_llm.ch22_pretrain_experiment",
+    "generation": {
+      "max_new_tokens": 16,
+      "prompts": {
+        "ar": "الذكاء الاصطناعي",
+        "en": "Machine learning"
+      },
+      "sampling": {
+        "seed": 202622,
+        "temperature": 0.8,
+        "top_k": 32
+      }
+    },
+    "max_grad_norm": 0.5,
+    "optimizer": {
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "eps": 1e-08,
+      "warmup_steps": 4,
+      "weight_decay": 0.01
+    },
+    "policies": {
+      "budget": "Five complete epochs, including every short tail window. Fixed budgets, no early stopping, no checkpoint selection by validation; skipped windows are consumed and not retried.",
+      "checkpoint": "Final weights of predeclared seed 2026 / lr_high run; no data-dependent selection. Full CH21 training checkpoint with terminal cursor and run-specific binding.",
+      "comparison": "Four scratch FP32 CPU runs: two paired seeds crossed with two peak LRs. Within a seed use identical initial parameters; all runs use the same fixed train order and training budget. Seeds vary initialization only.",
+      "evaluation": "Fixed non-shuffled train/val loaders; evaluate epoch zero and each complete epoch. Online loss is not the final-weight train loss. Test is not encoded or scored.",
+      "generation": "One predeclared run; before and after training, two fixed prompts with greedy and locally seeded top-k sampling. No language-quality claim.",
+      "scope": "Small authored bilingual corpus and tiny model. Paired descriptive outcomes only, no p-values, no universal LR recommendation."
+    },
+    "precision": "fp32",
+    "profile": "configs/model/tiny_frozen.json",
+    "representative": {
+      "arm": "lr_high",
+      "seed": 2026
+    },
+    "seeds": [
+      2026,
+      2027
+    ],
+    "threads": 1,
+    "version": 1
+  },
+  "config_sha256": "97c6df4c3a5fb39752b9c68a1c8d2973c93490e6e2cb51d22d106c053e71d4ee",
+  "data_plan": {
+    "epochs": [
+      {
+        "epoch": 1,
+        "micro_batches": 29,
+        "tail_micro_batches": 1,
+        "tail_targets": 100,
+        "targets": 11522,
+        "windows": 8
+      },
+      {
+        "epoch": 2,
+        "micro_batches": 29,
+        "tail_micro_batches": 1,
+        "tail_targets": 115,
+        "targets": 11522,
+        "windows": 8
+      },
+      {
+        "epoch": 3,
+        "micro_batches": 29,
+        "tail_micro_batches": 1,
+        "tail_targets": 92,
+        "targets": 11522,
+        "windows": 8
+      },
+      {
+        "epoch": 4,
+        "micro_batches": 29,
+        "tail_micro_batches": 1,
+        "tail_targets": 194,
+        "targets": 11522,
+        "windows": 8
+      },
+      {
+        "epoch": 5,
+        "micro_batches": 29,
+        "tail_micro_batches": 1,
+        "tail_targets": 190,
+        "targets": 11522,
+        "windows": 8
+      }
+    ],
+    "order_sha256": "9f51dd281d7551d50f04fbd10965d2cc01ad1fa49d730db3603b9676d3b0b1cc",
+    "planned_targets_per_run": 57610,
+    "planned_windows_per_run": 40,
+    "windows_per_epoch": [
+      8,
+      8,
+      8,
+      8,
+      8
+    ]
+  },
+  "environment": {
+    "backend": "sdpa_math",
+    "deterministic": true,
+    "device": "cpu",
+    "interop_threads": 1,
+    "python": "3.12.16",
+    "threads": 1,
+    "torch": "2.5.1+cpu"
+  },
+  "epochs_csv": {
+    "bytes": 6470,
+    "filename": "ch22_epochs.csv",
+    "rows": 24,
+    "sha256": "35eb27d717875b4ff5a549becfdf3f915eb0fa0247f8d30db3daa7b356347aa0"
+  },
+  "frozen_data": {
+    "artifact_hashes": {
+      "artifacts/tokenizer_ch02.json": "0da3c56f7b1f6990a00a3b5a0eb016caaca6052ccf47f273b4f6a087be7308a1",
+      "data/ch02/corpus.jsonl": "1a40039e1a063ccf1f7004a06e668cfb1def90c87551f24c2d5c14368024fccb",
+      "data/ch02/prepared/manifest.json": "ef02978d8668f2e988bf76cb0816730594377a7bde6e2f1c3ad8ae0c9d095f22",
+      "data/ch02/prepared/test.jsonl": "9d46ed17212f8502582576a8a882f2b18f73de9dddf6697d125abe51414eda88",
+      "data/ch02/prepared/train.jsonl": "1c13ae907d5fddf900b63cc1eec81563329bb20108e20aebb9968e0917733f31",
+      "data/ch02/prepared/val.jsonl": "e9b80d955e7d387aaad4ff95f0dc167f7a44d8b44266bcfd657ce4a0ee6c7d3b"
+    },
+    "contract_sha256": "c2ec6bf14083aa42b80bb01e0a058d51bc1cd44249d4617506fb09e5ce2953a7",
+    "document_and_group_ids_disjoint": true,
+    "split_document_counts": {
+      "test": 14,
+      "train": 116,
+      "val": 14
+    },
+    "split_id_sha256": {
+      "test": "6e50cd1a1014b0077bb8eee08b9ad67428dcc1d4502ff6961339ab2edf18254e",
+      "train": "2da81cde4a08e06aa8d8e83cf1d8070a6d95a4999c71b973aecd0c20e5816bb5",
+      "val": "98b4ac5161aa68bc6b2b1bffe1028f627824e2cf29669d8049b887c3d0cbc874"
+    },
+    "test_model_evaluations": 0,
+    "test_tokens_encoded": 0,
+    "train_rows": 116,
+    "train_targets_per_epoch": 11522,
+    "val_rows": 14,
+    "val_targets_per_pass": 1452
+  },
+  "generations": {
+    "bytes": 9096,
+    "filename": "ch22_generations.json",
+    "sha256": "f37ca212e07e26abfe391819949e2017cac5dedc725b9f2ecb9dea39733cc948"
+  },
+  "history": {
+    "bytes": 25788,
+    "filename": "ch22_history.csv",
+    "rows": 160,
+    "sha256": "5a4cbd93375ae9886928a98cc99a2b23c377a805d3fd8e7d54ee16134d062440"
+  },
+  "model": {
+    "activation": "swiglu",
+    "attention": "causal_gqa",
+    "binding_mode": "frozen",
+    "context_length": 128,
+    "d_model": 64,
+    "ffn_hidden_dim": 192,
+    "head_dim": 16,
+    "linear_bias": false,
+    "n_kv_heads": 2,
+    "n_layers": 2,
+    "n_q_heads": 4,
+    "norm": "pre_rmsnorm_with_final_rmsnorm",
+    "position": "rope",
+    "profile": "tiny_frozen",
+    "tie_embeddings": true,
+    "tokenizer_sha256": "0da3c56f7b1f6990a00a3b5a0eb016caaca6052ccf47f273b4f6a087be7308a1",
+    "vocab_size": 768
+  },
+  "notes": [
+    "NLL is summed over valid target tokens then divided by their count; never average batch means.",
+    "Online window loss uses moving parameters; epoch train and val metrics use fixed parameters.",
+    "Content BPB excludes EOS NLL and divides by exact UTF-8 document bytes; same packed context as NLL.",
+    "6PD is a rough dense-training estimate over updated target tokens, not measured FLOPs.",
+    "Test is only checked via the frozen data contract, never encoded or scored.",
+    "Four exploratory runs on authored small corpus; no early-stop selection, significance or universal LR claims.",
+    "CH21 checkpoint is terminal for this declared schedule; it is not a production pretrained model."
+  ],
+  "paired_comparisons": [
+    {
+      "attempt_budget_equal": true,
+      "final_train_nll_high_minus_low": -0.6569280263926913,
+      "final_val_nll_high_minus_low": -0.7481203079223633,
+      "initialization_equal": true,
+      "seed": 2026
+    },
+    {
+      "attempt_budget_equal": true,
+      "final_train_nll_high_minus_low": -0.6193540288722881,
+      "final_val_nll_high_minus_low": -0.6898435539778927,
+      "initialization_equal": true,
+      "seed": 2027
+    }
+  ],
+  "profile_sha256": "6cf47ef05c427b2a49ad6734b1f523b30ae035d49e818bfae6d977903a93597c",
+  "runs": [
+    {
+      "approximate_training_flops_6PD": 51080252160,
+      "arm": "lr_low",
+      "attempted_targets": 57610,
+      "attempted_windows": 40,
+      "binding": {
+        "config": {
+          "activation": "swiglu",
+          "attention": "causal_gqa",
+          "binding_mode": "frozen",
+          "context_length": 128,
+          "d_model": 64,
+          "ffn_hidden_dim": 192,
+          "head_dim": 16,
+          "linear_bias": false,
+          "n_kv_heads": 2,
+          "n_layers": 2,
+          "n_q_heads": 4,
+          "norm": "pre_rmsnorm_with_final_rmsnorm",
+          "position": "rope",
+          "profile": "tiny_frozen",
+          "tie_embeddings": true,
+          "tokenizer_sha256": "0da3c56f7b1f6990a00a3b5a0eb016caaca6052ccf47f273b4f6a087be7308a1",
+          "vocab_size": 768
+        },
+        "data_sha256": "c2ec6bf14083aa42b80bb01e0a058d51bc1cd44249d4617506fb09e5ce2953a7",
+        "order_sha256": "9f51dd281d7551d50f04fbd10965d2cc01ad1fa49d730db3603b9676d3b0b1cc",
+        "run_sha256": "a31bd706c7cd0db2107363493a00ea817008505f8c97ab1fc3255b6c9cbbf2bb",
+        "windows_per_epoch": [
+          8,
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "diagnosis": {
+        "best_epoch": 5,
+        "best_val_nll": 6.112762121458028,
+        "latest_epoch": 5,
+        "min_delta": 0.01,
+        "overfit_warning": false,
+        "patience": 2,
+        "warning_epochs": []
+      },
+      "final_cursor": {
+        "epoch": 5,
+        "next_window": 0
+      },
+      "final_model_sha256": "71648995bddfad379090131bd912481100a73883f1530e94ac2ea29ed42570e8",
+      "initial_model_sha256": "86ed4b66e36a55baa6da8ccbbd1e6703d0d4cbec45deac673f345a31380f41d8",
+      "observations": [
+        {
+          "epoch": 0,
+          "train": {
+            "batches": 29,
+            "by_language": {
+              "ar": {
+                "mean_nll": 6.6527615498011325,
+                "perplexity": 774.9213573374124,
+                "sum_nll": 37807.64388751984,
+                "target_count": 5683
+              },
+              "en": {
+                "mean_nll": 6.659473556711935,
+                "perplexity": 780.1401294679162,
+                "sum_nll": 38884.66609764099,
+                "target_count": 5839
+              }
+            },
+            "content_bpb": {
+              "bits_per_byte": 3.3503773293198233,
+              "content_target_count": 11406,
+              "sum_nll": 75923.10427570343,
+              "utf8_bytes": 32693
+            },
+            "fingerprint": "7ca78b26e8c529b8355bc418b3fe7690dafd768923e9d0488b111557f3d5d6b1",
+            "mean_nll": 6.656162991248119,
+            "perplexity": 777.5616948915285,
+            "split": "train",
+            "sum_nll": 76692.30998516083,
+            "target_count": 11522
+          },
+          "val": {
+            "batches": 4,
+            "by_language": {
+              "ar": {
+                "mean_nll": 6.657606484514944,
+                "perplexity": 778.684910444655,
+                "sum_nll": 4740.21581697464,
+                "target_count": 712
+              },
+              "en": {
+                "mean_nll": 6.649879033501084,
+                "perplexity": 772.6908501746801,
+                "sum_nll": 4920.910484790802,
+                "target_count": 740
+              }
+            },
+            "content_bpb": {
+              "bits_per_byte": 3.5295468231372706,
+              "content_target_count": 1438,
+              "sum_nll": 9568.243623256683,
+              "utf8_bytes": 3911
+            },
+            "fingerprint": "4331b49b4b471f090243f31a8dc10d55e1004cce0f98ea1b4f18155880fd2aa3",
+            "mean_nll": 6.653668251904574,
+            "perplexity": 775.6242987932026,
+            "split": "val",
+            "sum_nll": 9661.126301765442,
+            "target_count": 1452
+          },
+          "windows": null
+        },
+        {
+          "epoch": 1,
+          "train": {
+            "batches": 29,
+            "by_language": {
+              "ar": {
+                "mean_nll": 6.483757623500981,
+                "perplexity": 654.4254162197805,
+                "sum_nll": 36847.19457435608,
+                "target_count": 5683
+              },
+              "en": {
+                "mean_nll": 6.548685496791337,
+                "perplexity": 698.3256189596839,
+                "sum_nll": 38237.77461576462,
+                "target_count": 5839
+              }
+            },
+            "content_bpb": {
+              "bits_per_byte": 3.2800954917437797,
+              "content_target_count": 11406,
+              "sum_nll": 74330.44328308105,
+              "utf8_bytes": 32693
+            },
+            "fingerprint": "7ca78b26e8c529b8355bc418b3fe7690dafd768923e9d0488b111557f3d5d6b1",
+            "mean_nll": 6.5166610996459555,
+            "perplexity": 676.3164580047534,
+            "split": "train",
+            "sum_nll": 75084.9691901207,
+            "target_count": 11522
+          },
+          "val": {
+            "batches": 4,
+            "by_language": {
+              "ar": {
+                "mean_nll": 6.509860442595535,
+                "perplexity": 671.7326657820358,
+                "sum_nll": 4635.020635128021,
+                "target_count": 712
+              },
+              "en": {
+                "mean_nll": 6.605556344985962,
+                "perplexity": 739.1910000423426,
+                "sum_nll": 4888.111695289612,
+                "target_count": 740
+              }
+            },
+            "content_bpb": {
+              "bits_per_byte": 3.4791889005430847,
+              "content_target_count": 1438,
+              "sum_nll": 9431.728400230408,
+              "utf8_bytes": 3911
+            },
+            "fingerprint": "4331b49b4b471f090243f31a8dc10d55e1004cce0f98ea1b4f18155880fd2aa3",
+            "mean_nll": 6.558631081554844,
+            "perplexity": 705.3055276980642,
+            "split": "val",
+            "sum_nll": 9523.132330417633,
+            "target_count": 1452
+          },
+          "windows": {
+            "attempted_windows": 8,
+            "clip_rate": 1.0,
+            "clipped_windows": 8,
+            "first_attempt": 1,
+            "first_update": 1,
+            "grad_norm_first": 0.559495908203687,
+            "grad_norm_last": 1.9408301864426354,
+            "grad_norm_max": 1.9408301864426354,
+            "grad_norm_mean": 0.7482350945952039,
+            "grad_norm_min": 0.5551826289856737,
+            "last_attempt": 8,
+            "last_update": 8,
+            "mean_nll": 6.63553199178745,
+            "micro_batches": 29,
+            "nonfinite_skips": 0,
+            "observed_nll_windows": 8,
+            "observed_target_count": 11522,
+            "perplexity": 761.684167779654,
+            "processed_micro_batches": 29,
+            "skip_reasons": {},
+            "skipped_target_count": 0,
+            "skipped_windows": 0,
+            "successful_updates": 8,
+            "sum_nll": 76454.599609375,
+            "target_count": 11522,
+            "updated_target_count": 11522
+          }
+        },
+        {
+          "epoch": 2,
+          "train": {
+            "batches": 29,
+            "by_language": {
+              "ar": {
+                "mean_nll": 6.262714977690647,
+                "perplexity": 524.6413979546205,
+                "sum_nll": 35591.00921821594,
+                "target_count": 5683
+              },
+              "en": {
+                "mean_nll": 6.417146259065482,
+                "perplexity": 612.253406099004,
+                "sum_nll": 37469.71700668335,
+                "target_count": 5839
+              }
+            },
+            "content_bpb": {
+              "bits_per_byte": 3.1921817918278252,
+              "content_target_count": 11406,
+              "sum_nll": 72338.22558641434,
+              "utf8_bytes": 32693
+            },
+            "fingerprint": "7ca78b26e8c529b8355bc418b3fe7690dafd768923e9d0488b111557f3d5d6b1",
+            "mean_nll": 6.340976065344496,
+            "perplexity": 567.3498117008203,
+            "split": "train",
+            "sum_nll": 73060.72622489929,
+            "target_count": 11522
+          },
+          "val": {
+            "batches": 4,
+            "by_language": {
+              "ar": {
+                "mean_nll": 6.27235273899657,
+                "perplexity": 529.7222110229493,
+                "sum_nll": 4465.915150165558,
+                "target_count": 712
+              },
+              "en": {
+                "mean_nll": 6.4783548993033335,
+                "perplexity": 650.8992701625064,
+                "sum_nll": 4793.982625484467,
+                "target_count": 740
+              }
+            },
+            "content_bpb": {
+              "bits_per_byte": 3.383501876965127,
+              "content_target_count": 1438,
+              "sum_nll": 9172.33057975769,
+              "utf8_bytes": 3911
+            },
+            "fingerprint": "4331b49b4b471f090243f31a8dc10d55e1004cce0f98ea1b4f18155880fd2aa3",
+            "mean_nll": 6.377340065874672,
+            "perplexity": 588.3606239111189,
+            "split": "val",
+            "sum_nll": 9259.897775650024,
+            "target_count": 1452
+          },
+          "windows": {
+            "attempted_windows": 8,
+            "clip_rate": 0.25,
+            "clipped_windows": 2,
+            "first_attempt": 9,
+            "first_update": 9,
+            "grad_norm_first": 0.49652915193832525,
+            "grad_norm_last": 1.177162613900978,
+            "grad_norm_max": 1.177162613900978,
+            "grad_norm_mean": 0.5683373965983701,
+            "grad_norm_min": 0.4547813993070796,
+            "last_attempt": 16,
+            "last_update": 16,
+            "mean_nll": 6.4578992873094,
+            "micro_batches": 29,
+            "nonfinite_skips": 0,
+            "observed_nll_windows": 8,
+            "observed_target_count": 11522,
+            "perplexity": 637.7199819973146,
+            "processed_micro_batches": 29,
+            "skip_reasons": {},
+            "skipped_target_count": 0,
+            "skipped_windows": 0,
+            "successful_updates": 8,
+            "sum_nll": 74407.9155883789,
+            "target_count": 11522,
+            "updated_target_count": 11522
+          }
+        },
+        {
+          "epoch": 3,
+          "train": {
+            "batches": 29,
+            "by_language": {
+              "ar": {
+                "mean_nll": 6.105182678414633,
+                "perplexity": 448.1745057859268,
+                "sum_nll": 34695.75316143036,
+                "target_count": 5683
+              },
+              "en": {
+                "mean_nll": 6.302524346810413,
+                "perplexity": 545.9483350463058,
+                "sum_nll": 36800.439661026,
+                "target_count": 5839
+              }
+            },
+            "content_bpb": {
+              "bits_per_byte": 3.1244281594631045,
+              "content_target_count": 11406,
+              "sum_nll": 70802.85640573502,
+              "utf8_bytes": 32693
+            },
+            "fingerprint": "7ca78b26e8c529b8355bc418b3fe7690dafd768923e9d0488b111557f3d5d6b1",
+            "mean_nll": 6.205189448225687,
+            "perplexity": 495.31278318013676,
+            "split": "train",
+            "sum_nll": 71496.19282245636,
+            "target_count": 11522
+          },
+          "val": {
+            "batches": 4,
+            "by_language": {
+              "ar": {
+                "mean_nll": 6.102272855431846,
+                "perplexity": 446.8722928321098,
+                "sum_nll": 4344.818273067474,
+                "target_count": 712
+              },
+              "en": {
+                "mean_nll": 6.346218291488854,
+                "perplexity": 570.3317970084098,
+                "sum_nll": 4696.201535701752,
+                "target_count": 740
+              }
+            },
+            "content_bpb": {
+              "bits_per_byte": 3.304050873299194,
+              "content_target_count": 1438,
+              "sum_nll": 8956.946963310242,
+              "utf8_bytes": 3911
+            },
+            "fingerprint": "4331b49b4b471f090243f31a8dc10d55e1004cce0f98ea1b4f18155880fd2aa3",
+            "mean_nll": 6.226597664441615,
+            "perplexity": 506.0308644892824,
+            "split": "val",
+            "sum_nll": 9041.019808769226,
+            "target_count": 1452
+          },
+          "windows": {
+            "attempted_windows": 8,
+            "clip_rate": 0.125,
+            "clipped_windows": 1,
+            "first_attempt": 17,
+            "first_update": 17,
+            "grad_norm_first": 0.4460657713595906,
+            "grad_norm_last": 1.1321232510552823,
+            "grad_norm_max": 1.1321232510552823,
+            "grad_norm_mean": 0.5262551741213943,
+            "grad_norm_min": 0.40211763301054526,
+            "last_attempt": 24,
+            "last_update": 24,
+            "mean_nll": 6.287828082240429,
+            "micro_batches": 29,
+            "nonfinite_skips": 0,
+            "observed_nll_windows": 8,
+            "observed_target_count": 11522,
+            "perplexity": 537.9836031281833,
+            "processed_micro_batches": 29,
+            "skip_reasons": {},
+            "skipped_target_count": 0,
+            "skipped_windows": 0,
+            "successful_updates": 8,
+            "sum_nll": 72448.35516357422,
+            "target_count": 11522,
+            "updated_target_count": 11522
+          }
+        },
+        {
+          "epoch": 4,
+          "train": {
+            "batches": 29,
+            "by_language": {
+              "ar": {
+                "mean_nll": 6.02331734811171,
+                "perplexity": 412.94621238008585,
+                "sum_nll": 34230.51248931885,
+                "target_count": 5683
+              },
+              "en": {
+                "mean_nll": 6.241527722579687,
+                "perplexity": 513.6426152646156,
+                "sum_nll": 36444.28037214279,
+                "target_count": 5839
+              }
+            },
+            "content_bpb": {
+              "bits_per_byte": 3.0888335303363443,
+              "content_target_count": 11406,
+              "sum_nll": 69996.24435186386,
+              "utf8_bytes": 32693
+            },
+            "fingerprint": "7ca78b26e8c529b8355bc418b3fe7690dafd768923e9d0488b111557f3d5d6b1",
+            "mean_nll": 6.1338997449628225,
+            "perplexity": 461.23134263408093,
+            "split": "train",
+            "sum_nll": 70674.79286146164,
+            "target_count": 11522
+          },
+          "val": {
+            "batches": 4,
+            "by_language": {
+              "ar": {
+                "mean_nll": 6.014104910111159,
+                "perplexity": 409.1594404832284,
+                "sum_nll": 4282.0426959991455,
+                "target_count": 712
+              },
+              "en": {
+                "mean_nll": 6.273598049138044,
+                "perplexity": 530.382290380955,
+                "sum_nll": 4642.462556362152,
+                "target_count": 740
+              }
+            },
+            "content_bpb": {
+              "bits_per_byte": 3.261750261295073,
+              "content_target_count": 1438,
+              "sum_nll": 8842.274292469025,
+              "utf8_bytes": 3911
+            },
+            "fingerprint": "4331b49b4b471f090243f31a8dc10d55e1004cce0f98ea1b4f18155880fd2aa3",
+            "mean_nll": 6.14635347958767,
+            "perplexity": 467.0113117730629,
+            "split": "val",
+            "sum_nll": 8924.505252361298,
+            "target_count": 1452
+          },
+          "windows": {
+            "attempted_windows": 8,
+            "clip_rate": 0.125,
+            "clipped_windows": 1,
+            "first_attempt": 25,
+            "first_update": 25,
+            "grad_norm_first": 0.42800076089968236,
+            "grad_norm_last": 0.9740617523656117,
+            "grad_norm_max": 0.9740617523656117,
+            "grad_norm_mean": 0.49460871652063415,
+            "grad_norm_min": 0.4166328364966128,
+            "last_attempt": 32,
+            "last_update": 32,
+            "mean_nll": 6.175359989822459,
+            "micro_batches": 29,
+            "nonfinite_skips": 0,
+            "observed_nll_windows": 8,
+            "observed_target_count": 11522,
+            "perplexity": 480.7560600619232,
+            "processed_micro_batches": 29,
+            "skip_reasons": {},
+            "skipped_target_count": 0,
+            "skipped_windows": 0,
+            "successful_updates": 8,
+            "sum_nll": 71152.49780273438,
+            "target_count": 11522,
+            "updated_target_count": 11522
+          }
+        },
+        {
+          "epoch": 5,
+          "train": {
+            "batches": 29,
+            "by_language": {
+              "ar": {
+                "mean_nll": 5.993726773054776,
+                "perplexity": 400.90591468422247,
+                "sum_nll": 34062.349251270294,
+                "target_count": 5683
+              },
+              "en": {
+                "mean_nll": 6.210506984725719,
+                "perplexity": 497.9536421929419,
+                "sum_nll": 36263.15028381348,
+                "target_count": 5839
+              }
+            },
+            "content_bpb": {
+              "bits_per_byte": 3.0736826018352925,
+              "content_target_count": 11406,
+              "sum_nll": 69652.9082403183,
+              "utf8_bytes": 32693
+            },
+            "fingerprint": "7ca78b26e8c529b8355bc418b3fe7690dafd768923e9d0488b111557f3d5d6b1",
+            "mean_nll": 6.103584406794287,
+            "perplexity": 447.4587733121766,
+            "split": "train",
+            "sum_nll": 70325.49953508377,
+            "target_count": 11522
+          },
+          "val": {
+            "batches": 4,
+            "by_language": {
+              "ar": {
+                "mean_nll": 5.981830131471827,
+                "perplexity": 396.1647386627645,
+                "sum_nll": 4259.063053607941,
+                "target_count": 712
+              },
+              "en": {
+                "mean_nll": 6.238739928039345,
+                "perplexity": 512.2126792960345,
+                "sum_nll": 4616.667546749115,
+                "target_count": 740
+              }
+            },
+            "content_bpb": {
+              "bits_per_byte": 3.2440256357202966,
+              "content_target_count": 1438,
+              "sum_nll": 8794.22462940216,
+              "utf8_bytes": 3911
+            },
+            "fingerprint": "4331b49b4b471f090243f31a8dc10d55e1004cce0f98ea1b4f18155880fd2aa3",
+            "mean_nll": 6.112762121458028,
+            "perplexity": 451.5843248668763,
+            "split": "val",
+            "sum_nll": 8875.730600357056,
+            "target_count": 1452
+          },
+          "windows": {
+            "attempted_windows": 8,
+            "clip_rate": 0.125,
+            "clipped_windows": 1,
+            "first_attempt": 33,
+            "first_update": 33,
+            "grad_norm_first": 0.4341849094573236,
+            "grad_norm_last": 0.8876450477957232,
+            "grad_norm_max": 0.8876450477957232,
+            "grad_norm_mean": 0.4755963156285548,
+            "grad_norm_min": 0.392119551454815,
+            "last_attempt": 40,
+            "last_update": 40,
+            "mean_nll": 6.121188963148623,
+            "micro_batches": 29,
+            "nonfinite_skips": 0,
+            "observed_nll_windows": 8,
+            "observed_target_count": 11522,
+            "perplexity": 455.4058334923073,
+            "processed_micro_batches": 29,
+            "skip_reasons": {},
+            "skipped_target_count": 0,
+            "skipped_windows": 0,
+            "successful_updates": 8,
+            "sum_nll": 70528.33923339844,
+            "target_count": 11522,
+            "updated_target_count": 11522
+          }
+        }
+      ],
+      "parameter_count": 147776,
+      "schedule": {
+        "min_lr": 0.0001,
+        "peak_lr": 0.001,
+        "total_steps": 40,
+        "warmup_steps": 4
+      },
+      "seed": 2026,
+      "skipped_targets": 0,
+      "skipped_windows": 0,
+      "successful_updates": 40,
+      "updated_targets": 57610
+    },
+    {
+      "approximate_training_flops_6PD": 51080252160,
+      "arm": "lr_high",
+      "attempted_targets": 57610,
+      "attempted_windows": 40,
+      "binding": {
+        "config": {
+          "activation": "swiglu",
+          "attention": "causal_gqa",
+          "binding_mode": "frozen",
+          "context_length": 128,
+          "d_model": 64,
+          "ffn_hidden_dim": 192,
+          "head_dim": 16,
+          "linear_bias": false,
+          "n_kv_heads": 2,
+          "n_layers": 2,
+          "n_q_heads": 4,
+          "norm": "pre_rmsnorm_with_final_rmsnorm",
+          "position": "rope",
+          "profile": "tiny_frozen",
+          "tie_embeddings": true,
+          "tokenizer_sha256": "0da3c56f7b1f6990a00a3b5a0eb016caaca6052ccf47f273b4f6a087be7308a1",
+          "vocab_size": 768
+        },
+        "data_sha256": "c2ec6bf14083aa42b80bb01e0a058d51bc1cd44249d4617506fb09e5ce2953a7",
+        "order_sha256": "9f51dd281d7551d50f04fbd10965d2cc01ad1fa49d730db3603b9676d3b0b1cc",
+        "run_sha256": "89a595345e02891df325f0e2d232971d85f01b305142f452c0281b01fa7268dd",
+        "windows_per_epoch": [
+          8,
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "diagnosis": {
+        "best_epoch": 5,
+        "best_val_nll": 5.364641813535664,
+        "latest_epoch": 5,
+        "min_delta": 0.01,
+        "overfit_warning": false,
+        "patience": 2,
+        "warning_epochs": []
+      },
+      "final_cursor": {
+        "epoch": 5,
+        "next_window": 0
+      },
+      "final_model_sha256": "76c0f5305b7cabd967c52fdfd22ae6e83e363fec78c84e7906256e27a880b9e1",
+      "initial_model_sha256": "86ed4b66e36a55baa6da8ccbbd1e6703d0d4cbec45deac673f345a31380f41d8",
+      "observations": [
+        {
+          "epoch": 0,
+          "train": {
+            "batches": 29,
+            "by_language": {
+              "ar": {
+                "mean_nll": 6.6527615498011325,
+                "perplexity": 774.9213573374124,
+                "sum_nll": 37807.64388751984,
+                "target_count": 5683
+              },
+              "en": {
+                "mean_nll": 6.659473556711935,
+                "perplexity": 780.1401294679162,
+                "sum_nll": 38884.66609764099,
+                "target_count": 5839
+              }
+            },
+            "content_bpb": {
+              "bits_per_byte": 3.3503773293198233,
+              "content_target_count": 11406,
+              "sum_nll": 75923.10427570343,
+              "utf8_bytes": 32693
+            },
+            "fingerprint": "7ca78b26e8c529b8355bc418b3fe7690dafd768923e9d0488b111557f3d5d6b1",
+            "mean_nll": 6.656162991248119,
+            "perplexity": 777.5616948915285,
+            "split": "train",
+            "sum_nll": 76692.30998516083,
+            "target_count": 11522
+          },
+          "val": {
+            "batches": 4,
+            "by_language": {
+              "ar": {
+                "mean_nll": 6.657606484514944,
+                "perplexity": 778.684910444655,
+                "sum_nll": 4740.21581697464,
+                "target_count": 712
+              },
+              "en": {
+                "mean_nll": 6.649879033501084,
+                "perplexity": 772.6908501746801,
+                "sum_nll": 4920.910484790802,
+                "target_count": 740
+              }
+            },
+            "content_bpb": {
+              "bits_per_byte": 3.5295468231372706,
+              "content_target_count": 1438,
+              "sum_nll": 9568.243623256683,
+              "utf8_bytes": 3911
+            },
+            "fingerprint": "4331b49b4b471f090243f31a8dc10d55e1004cce0f98ea1b4f18155880fd2aa3",
+            "mean_nll": 6.653668251904574,
+            "perplexity": 775.6242987932026,
+            "split": "val",
+            "sum_nll": 9661.126301765442,
+            "target_count": 1452
+          },
+          "windows": null
+        },
+        {
+          "epoch": 1,
+          "train": {
+            "batches": 29,
+            "by_language": {
+              "ar": {
+                "mean_nll": 6.12524557449271,
+                "perplexity": 457.256990135568,
+                "sum_nll": 34809.77059984207,
+                "target_count": 5683
+              },
+              "en": {
+                "mean_nll": 6.339020270357231,
+                "perplexity": 566.2412761705448,
+                "sum_nll": 37013.539358615875,
+                "target_count": 5839
+              }
+            },
+            "content_bpb": {
+              "bits_per_byte": 3.138398079854932,
+              "content_target_count": 11406,
+              "sum_nll": 71119.4296207428,
+              "utf8_bytes": 32693
+            },
+            "fingerprint": "7ca78b26e8c529b8355bc418b3fe7690dafd768923e9d0488b111557f3d5d6b1",
+            "mean_nll": 6.23358010401475,
+            "perplexity": 509.5765588152175,
+            "split": "train",
+            "sum_nll": 71823.30995845795,
+            "target_count": 11522
+          },
+          "val": {
+            "batches": 4,
+            "by_language": {
+              "ar": {
+                "mean_nll": 6.120396388380715,
+                "perplexity": 455.04503331896694,
+                "sum_nll": 4357.722228527069,
+                "target_count": 712
+              },
+              "en": {
+                "mean_nll": 6.3358273261302225,
+                "perplexity": 564.436182671696,
+                "sum_nll": 4688.512221336365,
+                "target_count": 740
+              }
+            },
+            "content_bpb": {
+              "bits_per_byte": 3.3056859047534295,
+              "content_target_count": 1438,
+              "sum_nll": 8961.37936782837,
+              "utf8_bytes": 3911
+            },
+            "fingerprint": "4331b49b4b471f090243f31a8dc10d55e1004cce0f98ea1b4f18155880fd2aa3",
+            "mean_nll": 6.230189015057461,
+            "perplexity": 507.85146599846627,
+            "split": "val",
+            "sum_nll": 9046.234449863434,
+            "target_count": 1452
+          },
+          "windows": {
+            "attempted_windows": 8,
+            "clip_rate": 0.875,
+            "clipped_windows": 7,
+            "first_attempt": 1,
+            "first_update": 1,
+            "grad_norm_first": 0.559495908203687,
+            "grad_norm_last": 1.334197714649331,
+            "grad_norm_max": 1.334197714649331,
+            "grad_norm_mean": 0.6530336503927737,
+            "grad_norm_min": 0.4820837197508036,
+            "last_attempt": 8,
+            "last_update": 8,
+            "mean_nll": 6.567541677656738,
+            "micro_batches": 29,
+            "nonfinite_skips": 0,
+            "observed_nll_windows": 8,
+            "observed_target_count": 11522,
+            "perplexity": 711.6183039145797,
+            "processed_micro_batches": 29,
+            "skip_reasons": {},
+            "skipped_target_count": 0,
+            "skipped_windows": 0,
+            "successful_updates": 8,
+            "sum_nll": 75671.21520996094,
+            "target_count": 11522,
+            "updated_target_count": 11522
+          }
+        },
+        {
+          "epoch": 2,
+          "train": {
+            "batches": 29,
+            "by_language": {
+              "ar": {
+                "mean_nll": 5.614213068594757,
+                "perplexity": 274.29744097156106,
+                "sum_nll": 31905.572868824005,
+                "target_count": 5683
+              },
+              "en": {
+                "mean_nll": 5.885854966960188,
+                "perplexity": 359.9103479486462,
+                "sum_nll": 34367.507152080536,
+                "target_count": 5839
+              }
+            },
+            "content_bpb": {
+              "bits_per_byte": 2.896806695960865,
+              "content_target_count": 11406,
+              "sum_nll": 65644.7125878334,
+              "utf8_bytes": 32693
+            },
+            "fingerprint": "7ca78b26e8c529b8355bc418b3fe7690dafd768923e9d0488b111557f3d5d6b1",
+            "mean_nll": 5.751872940540231,
+            "perplexity": 314.77967213060356,
+            "split": "train",
+            "sum_nll": 66273.08002090454,
+            "target_count": 11522
+          },
+          "val": {
+            "batches": 4,
+            "by_language": {
+              "ar": {
+                "mean_nll": 5.570537393682458,
+                "perplexity": 262.57516756849145,
+                "sum_nll": 3966.2226243019104,
+                "target_count": 712
+              },
+              "en": {
+                "mean_nll": 5.837249304152824,
+                "perplexity": 342.8350076421442,
+                "sum_nll": 4319.56448507309,
+                "target_count": 740
+              }
+            },
+            "content_bpb": {
+              "bits_per_byte": 3.0284856492308516,
+              "content_target_count": 1438,
+              "sum_nll": 8209.917576789856,
+              "utf8_bytes": 3911
+            },
+            "fingerprint": "4331b49b4b471f090243f31a8dc10d55e1004cce0f98ea1b4f18155880fd2aa3",
+            "mean_nll": 5.706464951360193,
+            "perplexity": 300.8058233291476,
+            "split": "val",
+            "sum_nll": 8285.787109375,
+            "target_count": 1452
+          },
+          "windows": {
+            "attempted_windows": 8,
+            "clip_rate": 0.125,
+            "clipped_windows": 1,
+            "first_attempt": 9,
+            "first_update": 9,
+            "grad_norm_first": 0.42367457971182787,
+            "grad_norm_last": 1.0184483426462176,
+            "grad_norm_max": 1.0184483426462176,
+            "grad_norm_mean": 0.4793663768211365,
+            "grad_norm_min": 0.36258534797796466,
+            "last_attempt": 16,
+            "last_update": 16,
+            "mean_nll": 6.039138812485761,
+            "micro_batches": 29,
+            "nonfinite_skips": 0,
+            "observed_nll_windows": 8,
+            "observed_target_count": 11522,
+            "perplexity": 419.531583908588,
+            "processed_micro_batches": 29,
+            "skip_reasons": {},
+            "skipped_target_count": 0,
+            "skipped_windows": 0,
+            "successful_updates": 8,
+            "sum_nll": 69582.95739746094,
+            "target_count": 11522,
+            "updated_target_count": 11522
+          }
+        },
+        {
+          "epoch": 3,
+          "train": {
+            "batches": 29,
+            "by_language": {
+              "ar": {
+                "mean_nll": 5.406387680667231,
+                "perplexity": 222.8252162852914,
+                "sum_nll": 30724.501189231873,
+                "target_count": 5683
+              },
+              "en": {
+                "mean_nll": 5.658883035989387,
+                "perplexity": 286.8280869145076,
+                "sum_nll": 33042.21804714203,
+                "target_count": 5839
+              }
+            },
+            "content_bpb": {
+              "bits_per_byte": 2.7876048301660137,
+              "content_target_count": 11406,
+              "sum_nll": 63170.08247041702,
+              "utf8_bytes": 32693
+            },
+            "fingerprint": "7ca78b26e8c529b8355bc418b3fe7690dafd768923e9d0488b111557f3d5d6b1",
+            "mean_nll": 5.534344665541911,
+            "perplexity": 253.24177518468406,
+            "split": "train",
+            "sum_nll": 63766.7192363739,
+            "target_count": 11522
+          },
+          "val": {
+            "batches": 4,
+            "by_language": {
+              "ar": {
+                "mean_nll": 5.334298003255651,
+                "perplexity": 207.32715472300083,
+                "sum_nll": 3798.0201783180237,
+                "target_count": 712
+              },
+              "en": {
+                "mean_nll": 5.5889419027276945,
+                "perplexity": 267.45247920624473,
+                "sum_nll": 4135.817008018494,
+                "target_count": 740
+              }
+            },
+            "content_bpb": {
+              "bits_per_byte": 2.9000600203714972,
+              "content_target_count": 1438,
+              "sum_nll": 7861.768716335297,
+              "utf8_bytes": 3911
+            },
+            "fingerprint": "4331b49b4b471f090243f31a8dc10d55e1004cce0f98ea1b4f18155880fd2aa3",
+            "mean_nll": 5.464075197201458,
+            "perplexity": 236.05744754435793,
+            "split": "val",
+            "sum_nll": 7933.837186336517,
+            "target_count": 1452
+          },
+          "windows": {
+            "attempted_windows": 8,
+            "clip_rate": 0.125,
+            "clipped_windows": 1,
+            "first_attempt": 17,
+            "first_update": 17,
+            "grad_norm_first": 0.35130805551089234,
+            "grad_norm_last": 0.9557723322628511,
+            "grad_norm_max": 0.9557723322628511,
+            "grad_norm_mean": 0.3986482001125854,
+            "grad_norm_min": 0.2949253665501122,
+            "last_attempt": 24,
+            "last_update": 24,
+            "mean_nll": 5.656414098860468,
+            "micro_batches": 29,
+            "nonfinite_skips": 0,
+            "observed_nll_windows": 8,
+            "observed_target_count": 11522,
+            "perplexity": 286.12079988399404,
+            "processed_micro_batches": 29,
+            "skip_reasons": {},
+            "skipped_target_count": 0,
+            "skipped_windows": 0,
+            "successful_updates": 8,
+            "sum_nll": 65173.20324707031,
+            "target_count": 11522,
+            "updated_target_count": 11522
+          }
+        },
+        {
+          "epoch": 4,
+          "train": {
+            "batches": 29,
+            "by_language": {
+              "ar": {
+                "mean_nll": 5.3502287405719855,
+                "perplexity": 210.6564780393634,
+                "sum_nll": 30405.349932670593,
+                "target_count": 5683
+              },
+              "en": {
+                "mean_nll": 5.580860830860036,
+                "perplexity": 265.2998858457702,
+                "sum_nll": 32586.646391391754,
+                "target_count": 5839
+              }
+            },
+            "content_bpb": {
+              "bits_per_byte": 2.7538991265000434,
+              "content_target_count": 11406,
+              "sum_nll": 62406.27547121048,
+              "utf8_bytes": 32693
+            },
+            "fingerprint": "7ca78b26e8c529b8355bc418b3fe7690dafd768923e9d0488b111557f3d5d6b1",
+            "mean_nll": 5.467106086101575,
+            "perplexity": 236.77399678394286,
+            "split": "train",
+            "sum_nll": 62991.99632406235,
+            "target_count": 11522
+          },
+          "val": {
+            "batches": 4,
+            "by_language": {
+              "ar": {
+                "mean_nll": 5.268869480390228,
+                "perplexity": 194.1962955796411,
+                "sum_nll": 3751.435070037842,
+                "target_count": 712
+              },
+              "en": {
+                "mean_nll": 5.500139340838871,
+                "perplexity": 244.72603021889063,
+                "sum_nll": 4070.103112220764,
+                "target_count": 740
+              }
+            },
+            "content_bpb": {
+              "bits_per_byte": 2.859126281095177,
+              "content_target_count": 1438,
+              "sum_nll": 7750.801498889923,
+              "utf8_bytes": 3911
+            },
+            "fingerprint": "4331b49b4b471f090243f31a8dc10d55e1004cce0f98ea1b4f18155880fd2aa3",
+            "mean_nll": 5.3867342853020705,
+            "perplexity": 218.48869745480255,
+            "split": "val",
+            "sum_nll": 7821.538182258606,
+            "target_count": 1452
+          },
+          "windows": {
+            "attempted_windows": 8,
+            "clip_rate": 0.125,
+            "clipped_windows": 1,
+            "first_attempt": 25,
+            "first_update": 25,
+            "grad_norm_first": 0.2792632760065229,
+            "grad_norm_last": 0.7165643053807763,
+            "grad_norm_max": 0.7165643053807763,
+            "grad_norm_mean": 0.3372596403413346,
+            "grad_norm_min": 0.24541810235530997,
+            "last_attempt": 32,
+            "last_update": 32,
+            "mean_nll": 5.504862714653896,
+            "micro_batches": 29,
+            "nonfinite_skips": 0,
+            "observed_nll_windows": 8,
+            "observed_target_count": 11522,
+            "perplexity": 245.88469699586003,
+            "processed_micro_batches": 29,
+            "skip_reasons": {},
+            "skipped_target_count": 0,
+            "skipped_windows": 0,
+            "successful_updates": 8,
+            "sum_nll": 63427.02819824219,
+            "target_count": 11522,
+            "updated_target_count": 11522
+          }
+        },
+        {
+          "epoch": 5,
+          "train": {
+            "batches": 29,
+            "by_language": {
+              "ar": {
+                "mean_nll": 5.332692348094929,
+                "perplexity": 206.99452592210062,
+                "sum_nll": 30305.69061422348,
+                "target_count": 5683
+              },
+              "en": {
+                "mean_nll": 5.557575646645607,
+                "perplexity": 259.19369689445205,
+                "sum_nll": 32450.684200763702,
+                "target_count": 5839
+              }
+            },
+            "content_bpb": {
+              "bits_per_byte": 2.7435379425906214,
+              "content_target_count": 11406,
+              "sum_nll": 62171.480052948,
+              "utf8_bytes": 32693
+            },
+            "fingerprint": "7ca78b26e8c529b8355bc418b3fe7690dafd768923e9d0488b111557f3d5d6b1",
+            "mean_nll": 5.4466563804015955,
+            "perplexity": 231.98121078747755,
+            "split": "train",
+            "sum_nll": 62756.37481498718,
+            "target_count": 11522
+          },
+          "val": {
+            "batches": 4,
+            "by_language": {
+              "ar": {
+                "mean_nll": 5.248431263345011,
+                "perplexity": 190.26755453109777,
+                "sum_nll": 3736.883059501648,
+                "target_count": 712
+              },
+              "en": {
+                "mean_nll": 5.476455207773157,
+                "perplexity": 238.99800575447372,
+                "sum_nll": 4052.5768537521362,
+                "target_count": 740
+              }
+            },
+            "content_bpb": {
+              "bits_per_byte": 2.847328532627956,
+              "content_target_count": 1438,
+              "sum_nll": 7718.818998813629,
+              "utf8_bytes": 3911
+            },
+            "fingerprint": "4331b49b4b471f090243f31a8dc10d55e1004cce0f98ea1b4f18155880fd2aa3",
+            "mean_nll": 5.364641813535664,
+            "perplexity": 213.71467126729155,
+            "split": "val",
+            "sum_nll": 7789.459913253784,
+            "target_count": 1452
+          },
+          "windows": {
+            "attempted_windows": 8,
+            "clip_rate": 0.125,
+            "clipped_windows": 1,
+            "first_attempt": 33,
+            "first_update": 33,
+            "grad_norm_first": 0.3197221149480823,
+            "grad_norm_last": 0.6946199120836352,
+            "grad_norm_max": 0.6946199120836352,
+            "grad_norm_mean": 0.3427512615701669,
+            "grad_norm_min": 0.26343452264430206,
+            "last_attempt": 40,
+            "last_update": 40,
+            "mean_nll": 5.459249143198202,
+            "micro_batches": 29,
+            "nonfinite_skips": 0,
+            "observed_nll_windows": 8,
+            "observed_target_count": 11522,
+            "perplexity": 234.92096612079575,
+            "processed_micro_batches": 29,
+            "skip_reasons": {},
+            "skipped_target_count": 0,
+            "skipped_windows": 0,
+            "successful_updates": 8,
+            "sum_nll": 62901.46862792969,
+            "target_count": 11522,
+            "updated_target_count": 11522
+          }
+        }
+      ],
+      "parameter_count": 147776,
+      "schedule": {
+        "min_lr": 0.0003,
+        "peak_lr": 0.003,
+        "total_steps": 40,
+        "warmup_steps": 4
+      },
+      "seed": 2026,
+      "skipped_targets": 0,
+      "skipped_windows": 0,
+      "successful_updates": 40,
+      "updated_targets": 57610
+    },
+    {
+      "approximate_training_flops_6PD": 51080252160,
+      "arm": "lr_low",
+      "attempted_targets": 57610,
+      "attempted_windows": 40,
+      "binding": {
+        "config": {
+          "activation": "swiglu",
+          "attention": "causal_gqa",
+          "binding_mode": "frozen",
+          "context_length": 128,
+          "d_model": 64,
+          "ffn_hidden_dim": 192,
+          "head_dim": 16,
+          "linear_bias": false,
+          "n_kv_heads": 2,
+          "n_layers": 2,
+          "n_q_heads": 4,
+          "norm": "pre_rmsnorm_with_final_rmsnorm",
+          "position": "rope",
+          "profile": "tiny_frozen",
+          "tie_embeddings": true,
+          "tokenizer_sha256": "0da3c56f7b1f6990a00a3b5a0eb016caaca6052ccf47f273b4f6a087be7308a1",
+          "vocab_size": 768
+        },
+        "data_sha256": "c2ec6bf14083aa42b80bb01e0a058d51bc1cd44249d4617506fb09e5ce2953a7",
+        "order_sha256": "9f51dd281d7551d50f04fbd10965d2cc01ad1fa49d730db3603b9676d3b0b1cc",
+        "run_sha256": "696840fc393b90e141e99d1754873555cc8a4686b7bcf9e242aaf9b57c807054",
+        "windows_per_epoch": [
+          8,
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "diagnosis": {
+        "best_epoch": 5,
+        "best_val_nll": 6.042188277914504,
+        "latest_epoch": 5,
+        "min_delta": 0.01,
+        "overfit_warning": false,
+        "patience": 2,
+        "warning_epochs": []
+      },
+      "final_cursor": {
+        "epoch": 5,
+        "next_window": 0
+      },
+      "final_model_sha256": "adecc063110c71545c9f79e8d6132a844896dd2212a746ea8d646ee836ce431b",
+      "initial_model_sha256": "caea5bac69425cd6cb5e679c6097ffb95040cdb880c3f9c9d8b3109ee54bfcd4",
+      "observations": [
+        {
+          "epoch": 0,
+          "train": {
+            "batches": 29,
+            "by_language": {
+              "ar": {
+                "mean_nll": 6.650002855367692,
+                "perplexity": 772.786532121696,
+                "sum_nll": 37791.966227054596,
+                "target_count": 5683
+              },
+              "en": {
+                "mean_nll": 6.651138045318651,
+                "perplexity": 773.6642897437521,
+                "sum_nll": 38835.9950466156,
+                "target_count": 5839
+              }
+            },
+            "content_bpb": {
+              "bits_per_byte": 3.3476888875786277,
+              "content_target_count": 11406,
+              "sum_nll": 75862.1813340187,
+              "utf8_bytes": 32693
+            },
+            "fingerprint": "7ca78b26e8c529b8355bc418b3fe7690dafd768923e9d0488b111557f3d5d6b1",
+            "mean_nll": 6.6505781351909565,
+            "perplexity": 773.2312285214851,
+            "split": "train",
+            "sum_nll": 76627.9612736702,
+            "target_count": 11522
+          },
+          "val": {
+            "batches": 4,
+            "by_language": {
+              "ar": {
+                "mean_nll": 6.651055995667918,
+                "perplexity": 773.6008134631335,
+                "sum_nll": 4735.551868915558,
+                "target_count": 712
+              },
+              "en": {
+                "mean_nll": 6.648258100973593,
+                "perplexity": 771.4393849862636,
+                "sum_nll": 4919.710994720459,
+                "target_count": 740
+              }
+            },
+            "content_bpb": {
+              "bits_per_byte": 3.527743501096443,
+              "content_target_count": 1438,
+              "sum_nll": 9563.355000019073,
+              "utf8_bytes": 3911
+            },
+            "fingerprint": "4331b49b4b471f090243f31a8dc10d55e1004cce0f98ea1b4f18155880fd2aa3",
+            "mean_nll": 6.649630071374667,
+            "perplexity": 772.498503362087,
+            "split": "val",
+            "sum_nll": 9655.262863636017,
+            "target_count": 1452
+          },
+          "windows": null
+        },
+        {
+          "epoch": 1,
+          "train": {
+            "batches": 29,
+            "by_language": {
+              "ar": {
+                "mean_nll": 6.471620166761112,
+                "perplexity": 646.5303658801729,
+                "sum_nll": 36778.2174077034,
+                "target_count": 5683
+              },
+              "en": {
+                "mean_nll": 6.509602347431291,
+                "perplexity": 671.5593172005102,
+                "sum_nll": 38009.568106651306,
+                "target_count": 5839
+              }
+            },
+            "content_bpb": {
+              "bits_per_byte": 3.2673566948047865,
+              "content_target_count": 11406,
+              "sum_nll": 74041.76863145828,
+              "utf8_bytes": 32693
+            },
+            "fingerprint": "7ca78b26e8c529b8355bc418b3fe7690dafd768923e9d0488b111557f3d5d6b1",
+            "mean_nll": 6.4908683834711605,
+            "perplexity": 659.0954623839895,
+            "split": "train",
+            "sum_nll": 74787.7855143547,
+            "target_count": 11522
+          },
+          "val": {
+            "batches": 4,
+            "by_language": {
+              "ar": {
+                "mean_nll": 6.485424834021022,
+                "perplexity": 655.517391181419,
+                "sum_nll": 4617.6224818229675,
+                "target_count": 712
+              },
+              "en": {
+                "mean_nll": 6.5381927657771755,
+                "perplexity": 691.0365838969723,
+                "sum_nll": 4838.26264667511,
+                "target_count": 740
+              }
+            },
+            "content_bpb": {
+              "bits_per_byte": 3.4550025403475426,
+              "content_target_count": 1438,
+              "sum_nll": 9366.161629676819,
+              "utf8_bytes": 3911
+            },
+            "fingerprint": "4331b49b4b471f090243f31a8dc10d55e1004cce0f98ea1b4f18155880fd2aa3",
+            "mean_nll": 6.5123175816102465,
+            "perplexity": 673.3852357882498,
+            "split": "val",
+            "sum_nll": 9455.885128498077,
+            "target_count": 1452
+          },
+          "windows": {
+            "attempted_windows": 8,
+            "clip_rate": 1.0,
+            "clipped_windows": 8,
+            "first_attempt": 1,
+            "first_update": 1,
+            "grad_norm_first": 0.5483964667314145,
+            "grad_norm_last": 1.7306558279938447,
+            "grad_norm_max": 1.7306558279938447,
+            "grad_norm_mean": 0.7070265574119292,
+            "grad_norm_min": 0.5309137036436834,
+            "last_attempt": 8,
+            "last_update": 8,
+            "mean_nll": 6.6225011077653075,
+            "micro_batches": 29,
+            "nonfinite_skips": 0,
+            "observed_nll_windows": 8,
+            "observed_target_count": 11522,
+            "perplexity": 751.8231382304225,
+            "processed_micro_batches": 29,
+            "skip_reasons": {},
+            "skipped_target_count": 0,
+            "skipped_windows": 0,
+            "successful_updates": 8,
+            "sum_nll": 76304.45776367188,
+            "target_count": 11522,
+            "updated_target_count": 11522
+          }
+        },
+        {
+          "epoch": 2,
+          "train": {
+            "batches": 29,
+            "by_language": {
+              "ar": {
+                "mean_nll": 6.249832588036715,
+                "perplexity": 517.9261103830644,
+                "sum_nll": 35517.79859781265,
+                "target_count": 5683
+              },
+              "en": {
+                "mean_nll": 6.342457784612531,
+                "perplexity": 568.1910879622383,
+                "sum_nll": 37033.61100435257,
+                "target_count": 5839
+              }
+            },
+            "content_bpb": {
+              "bits_per_byte": 3.1706575100822105,
+              "content_target_count": 11406,
+              "sum_nll": 71850.46252965927,
+              "utf8_bytes": 32693
+            },
+            "fingerprint": "7ca78b26e8c529b8355bc418b3fe7690dafd768923e9d0488b111557f3d5d6b1",
+            "mean_nll": 6.296772227231837,
+            "perplexity": 542.8169895102436,
+            "split": "train",
+            "sum_nll": 72551.40960216522,
+            "target_count": 11522
+          },
+          "val": {
+            "batches": 4,
+            "by_language": {
+              "ar": {
+                "mean_nll": 6.245067040572006,
+                "perplexity": 515.4637807552273,
+                "sum_nll": 4446.487732887268,
+                "target_count": 712
+              },
+              "en": {
+                "mean_nll": 6.361388396572423,
+                "perplexity": 579.0497492378403,
+                "sum_nll": 4707.4274134635925,
+                "target_count": 740
+              }
+            },
+            "content_bpb": {
+              "bits_per_byte": 3.3455538972248604,
+              "content_target_count": 1438,
+              "sum_nll": 9069.457453727722,
+              "utf8_bytes": 3911
+            },
+            "fingerprint": "4331b49b4b471f090243f31a8dc10d55e1004cce0f98ea1b4f18155880fd2aa3",
+            "mean_nll": 6.304349274346323,
+            "perplexity": 546.9455608517716,
+            "split": "val",
+            "sum_nll": 9153.91514635086,
+            "target_count": 1452
+          },
+          "windows": {
+            "attempted_windows": 8,
+            "clip_rate": 0.25,
+            "clipped_windows": 2,
+            "first_attempt": 9,
+            "first_update": 9,
+            "grad_norm_first": 0.4713896299491772,
+            "grad_norm_last": 1.1866312410550535,
+            "grad_norm_max": 1.1866312410550535,
+            "grad_norm_mean": 0.5486396232261815,
+            "grad_norm_min": 0.43377851048465227,
+            "last_attempt": 16,
+            "last_update": 16,
+            "mean_nll": 6.421894091364618,
+            "micro_batches": 29,
+            "nonfinite_skips": 0,
+            "observed_nll_windows": 8,
+            "observed_target_count": 11522,
+            "perplexity": 615.1671942108647,
+            "processed_micro_batches": 29,
+            "skip_reasons": {},
+            "skipped_target_count": 0,
+            "skipped_windows": 0,
+            "successful_updates": 8,
+            "sum_nll": 73993.06372070312,
+            "target_count": 11522,
+            "updated_target_count": 11522
+          }
+        },
+        {
+          "epoch": 3,
+          "train": {
+            "batches": 29,
+            "by_language": {
+              "ar": {
+                "mean_nll": 6.09610047710418,
+                "perplexity": 444.1225230165198,
+                "sum_nll": 34644.13901138306,
+                "target_count": 5683
+              },
+              "en": {
+                "mean_nll": 6.216492535704965,
+                "perplexity": 500.94310697527055,
+                "sum_nll": 36298.09991598129,
+                "target_count": 5839
+              }
+            },
+            "content_bpb": {
+              "bits_per_byte": 3.100896720126005,
+              "content_target_count": 11406,
+              "sum_nll": 70269.60902881622,
+              "utf8_bytes": 32693
+            },
+            "fingerprint": "7ca78b26e8c529b8355bc418b3fe7690dafd768923e9d0488b111557f3d5d6b1",
+            "mean_nll": 6.157111519472691,
+            "perplexity": 472.0625601403058,
+            "split": "train",
+            "sum_nll": 70942.23892736435,
+            "target_count": 11522
+          },
+          "val": {
+            "batches": 4,
+            "by_language": {
+              "ar": {
+                "mean_nll": 6.078424432974183,
+                "perplexity": 436.3411680882398,
+                "sum_nll": 4327.838196277618,
+                "target_count": 712
+              },
+              "en": {
+                "mean_nll": 6.221026664811212,
+                "perplexity": 503.219604764543,
+                "sum_nll": 4603.559731960297,
+                "target_count": 740
+              }
+            },
+            "content_bpb": {
+              "bits_per_byte": 3.2647055729979924,
+              "content_target_count": 1438,
+              "sum_nll": 8850.285842895508,
+              "utf8_bytes": 3911
+            },
+            "fingerprint": "4331b49b4b471f090243f31a8dc10d55e1004cce0f98ea1b4f18155880fd2aa3",
+            "mean_nll": 6.151100501541264,
+            "perplexity": 469.2334949258034,
+            "split": "val",
+            "sum_nll": 8931.397928237915,
+            "target_count": 1452
+          },
+          "windows": {
+            "attempted_windows": 8,
+            "clip_rate": 0.125,
+            "clipped_windows": 1,
+            "first_attempt": 17,
+            "first_update": 17,
+            "grad_norm_first": 0.42872763851796014,
+            "grad_norm_last": 1.1246317155469698,
+            "grad_norm_max": 1.1246317155469698,
+            "grad_norm_mean": 0.5132040324713829,
+            "grad_norm_min": 0.38919678140805813,
+            "last_attempt": 24,
+            "last_update": 24,
+            "mean_nll": 6.24121676449808,
+            "micro_batches": 29,
+            "nonfinite_skips": 0,
+            "observed_nll_windows": 8,
+            "observed_target_count": 11522,
+            "perplexity": 513.4829187730851,
+            "processed_micro_batches": 29,
+            "skip_reasons": {},
+            "skipped_target_count": 0,
+            "skipped_windows": 0,
+            "successful_updates": 8,
+            "sum_nll": 71911.29956054688,
+            "target_count": 11522,
+            "updated_target_count": 11522
+          }
+        },
+        {
+          "epoch": 4,
+          "train": {
+            "batches": 29,
+            "by_language": {
+              "ar": {
+                "mean_nll": 6.0157465515223985,
+                "perplexity": 409.8316852059385,
+                "sum_nll": 34187.48765230179,
+                "target_count": 5683
+              },
+              "en": {
+                "mean_nll": 6.154758500979359,
+                "perplexity": 470.95309401533865,
+                "sum_nll": 35937.634887218475,
+                "target_count": 5839
+              }
+            },
+            "content_bpb": {
+              "bits_per_byte": 3.065412505365612,
+              "content_target_count": 11406,
+              "sum_nll": 69465.49908161163,
+              "utf8_bytes": 32693
+            },
+            "fingerprint": "7ca78b26e8c529b8355bc418b3fe7690dafd768923e9d0488b111557f3d5d6b1",
+            "mean_nll": 6.086193589612937,
+            "perplexity": 439.7443738724101,
+            "split": "train",
+            "sum_nll": 70125.12253952026,
+            "target_count": 11522
+          },
+          "val": {
+            "batches": 4,
+            "by_language": {
+              "ar": {
+                "mean_nll": 5.992931378021669,
+                "perplexity": 400.58716289453923,
+                "sum_nll": 4266.967141151428,
+                "target_count": 712
+              },
+              "en": {
+                "mean_nll": 6.152148353086935,
+                "perplexity": 469.7254396662577,
+                "sum_nll": 4552.589781284332,
+                "target_count": 740
+              }
+            },
+            "content_bpb": {
+              "bits_per_byte": 3.224004057528506,
+              "content_target_count": 1438,
+              "sum_nll": 8739.948160648346,
+              "utf8_bytes": 3911
+            },
+            "fingerprint": "4331b49b4b471f090243f31a8dc10d55e1004cce0f98ea1b4f18155880fd2aa3",
+            "mean_nll": 6.074075015451625,
+            "perplexity": 434.44745941612547,
+            "split": "val",
+            "sum_nll": 8819.55692243576,
+            "target_count": 1452
+          },
+          "windows": {
+            "attempted_windows": 8,
+            "clip_rate": 0.125,
+            "clipped_windows": 1,
+            "first_attempt": 25,
+            "first_update": 25,
+            "grad_norm_first": 0.41930023202982525,
+            "grad_norm_last": 0.879361908642907,
+            "grad_norm_max": 0.879361908642907,
+            "grad_norm_mean": 0.47599917158832544,
+            "grad_norm_min": 0.4086636641556027,
+            "last_attempt": 32,
+            "last_update": 32,
+            "mean_nll": 6.127046409941986,
+            "micro_batches": 29,
+            "nonfinite_skips": 0,
+            "observed_nll_windows": 8,
+            "observed_target_count": 11522,
+            "perplexity": 458.08117662221747,
+            "processed_micro_batches": 29,
+            "skip_reasons": {},
+            "skipped_target_count": 0,
+            "skipped_windows": 0,
+            "successful_updates": 8,
+            "sum_nll": 70595.82873535156,
+            "target_count": 11522,
+            "updated_target_count": 11522
+          }
+        },
+        {
+          "epoch": 5,
+          "train": {
+            "batches": 29,
+            "by_language": {
+              "ar": {
+                "mean_nll": 5.987140569849667,
+                "perplexity": 398.27414306873135,
+                "sum_nll": 34024.91985845566,
+                "target_count": 5683
+              },
+              "en": {
+                "mean_nll": 6.1241245275491885,
+                "perplexity": 456.7446708050371,
+                "sum_nll": 35758.76311635971,
+                "target_count": 5839
+              }
+            },
+            "content_bpb": {
+              "bits_per_byte": 3.050574709037942,
+              "content_target_count": 11406,
+              "sum_nll": 69129.25887727737,
+              "utf8_bytes": 32693
+            },
+            "fingerprint": "7ca78b26e8c529b8355bc418b3fe7690dafd768923e9d0488b111557f3d5d6b1",
+            "mean_nll": 6.056559883250769,
+            "perplexity": 426.90430722366636,
+            "split": "train",
+            "sum_nll": 69783.68297481537,
+            "target_count": 11522
+          },
+          "val": {
+            "batches": 4,
+            "by_language": {
+              "ar": {
+                "mean_nll": 5.962449578756697,
+                "perplexity": 388.56076962901756,
+                "sum_nll": 4245.264100074768,
+                "target_count": 712
+              },
+              "en": {
+                "mean_nll": 6.118909837104178,
+                "perplexity": 454.36908808190987,
+                "sum_nll": 4527.993279457092,
+                "target_count": 740
+              }
+            },
+            "content_bpb": {
+              "bits_per_byte": 3.2071417829554822,
+              "content_target_count": 1438,
+              "sum_nll": 8694.236243724823,
+              "utf8_bytes": 3911
+            },
+            "fingerprint": "4331b49b4b471f090243f31a8dc10d55e1004cce0f98ea1b4f18155880fd2aa3",
+            "mean_nll": 6.042188277914504,
+            "perplexity": 420.81288361663906,
+            "split": "val",
+            "sum_nll": 8773.25737953186,
+            "target_count": 1452
+          },
+          "windows": {
+            "attempted_windows": 8,
+            "clip_rate": 0.125,
+            "clipped_windows": 1,
+            "first_attempt": 33,
+            "first_update": 33,
+            "grad_norm_first": 0.4262445673049343,
+            "grad_norm_last": 0.8316373250611756,
+            "grad_norm_max": 0.8316373250611756,
+            "grad_norm_mean": 0.46024055844043066,
+            "grad_norm_min": 0.3852790477907026,
+            "last_attempt": 40,
+            "last_update": 40,
+            "mean_nll": 6.073645415767119,
+            "micro_batches": 29,
+            "nonfinite_skips": 0,
+            "observed_nll_windows": 8,
+            "observed_target_count": 11522,
+            "perplexity": 434.2608610088041,
+            "processed_micro_batches": 29,
+            "skip_reasons": {},
+            "skipped_target_count": 0,
+            "skipped_windows": 0,
+            "successful_updates": 8,
+            "sum_nll": 69980.54248046875,
+            "target_count": 11522,
+            "updated_target_count": 11522
+          }
+        }
+      ],
+      "parameter_count": 147776,
+      "schedule": {
+        "min_lr": 0.0001,
+        "peak_lr": 0.001,
+        "total_steps": 40,
+        "warmup_steps": 4
+      },
+      "seed": 2027,
+      "skipped_targets": 0,
+      "skipped_windows": 0,
+      "successful_updates": 40,
+      "updated_targets": 57610
+    },
+    {
+      "approximate_training_flops_6PD": 51080252160,
+      "arm": "lr_high",
+      "attempted_targets": 57610,
+      "attempted_windows": 40,
+      "binding": {
+        "config": {
+          "activation": "swiglu",
+          "attention": "causal_gqa",
+          "binding_mode": "frozen",
+          "context_length": 128,
+          "d_model": 64,
+          "ffn_hidden_dim": 192,
+          "head_dim": 16,
+          "linear_bias": false,
+          "n_kv_heads": 2,
+          "n_layers": 2,
+          "n_q_heads": 4,
+          "norm": "pre_rmsnorm_with_final_rmsnorm",
+          "position": "rope",
+          "profile": "tiny_frozen",
+          "tie_embeddings": true,
+          "tokenizer_sha256": "0da3c56f7b1f6990a00a3b5a0eb016caaca6052ccf47f273b4f6a087be7308a1",
+          "vocab_size": 768
+        },
+        "data_sha256": "c2ec6bf14083aa42b80bb01e0a058d51bc1cd44249d4617506fb09e5ce2953a7",
+        "order_sha256": "9f51dd281d7551d50f04fbd10965d2cc01ad1fa49d730db3603b9676d3b0b1cc",
+        "run_sha256": "65c7ff58424ec23f082aa1024ed526540d689a387102f5678dc002b3723cca65",
+        "windows_per_epoch": [
+          8,
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "diagnosis": {
+        "best_epoch": 5,
+        "best_val_nll": 5.3523447239366115,
+        "latest_epoch": 5,
+        "min_delta": 0.01,
+        "overfit_warning": false,
+        "patience": 2,
+        "warning_epochs": []
+      },
+      "final_cursor": {
+        "epoch": 5,
+        "next_window": 0
+      },
+      "final_model_sha256": "f0b6ea775fa663f9c2f9100ddc2336be5ce67d1567b743d6d32a18654e40654f",
+      "initial_model_sha256": "caea5bac69425cd6cb5e679c6097ffb95040cdb880c3f9c9d8b3109ee54bfcd4",
+      "observations": [
+        {
+          "epoch": 0,
+          "train": {
+            "batches": 29,
+            "by_language": {
+              "ar": {
+                "mean_nll": 6.650002855367692,
+                "perplexity": 772.786532121696,
+                "sum_nll": 37791.966227054596,
+                "target_count": 5683
+              },
+              "en": {
+                "mean_nll": 6.651138045318651,
+                "perplexity": 773.6642897437521,
+                "sum_nll": 38835.9950466156,
+                "target_count": 5839
+              }
+            },
+            "content_bpb": {
+              "bits_per_byte": 3.3476888875786277,
+              "content_target_count": 11406,
+              "sum_nll": 75862.1813340187,
+              "utf8_bytes": 32693
+            },
+            "fingerprint": "7ca78b26e8c529b8355bc418b3fe7690dafd768923e9d0488b111557f3d5d6b1",
+            "mean_nll": 6.6505781351909565,
+            "perplexity": 773.2312285214851,
+            "split": "train",
+            "sum_nll": 76627.9612736702,
+            "target_count": 11522
+          },
+          "val": {
+            "batches": 4,
+            "by_language": {
+              "ar": {
+                "mean_nll": 6.651055995667918,
+                "perplexity": 773.6008134631335,
+                "sum_nll": 4735.551868915558,
+                "target_count": 712
+              },
+              "en": {
+                "mean_nll": 6.648258100973593,
+                "perplexity": 771.4393849862636,
+                "sum_nll": 4919.710994720459,
+                "target_count": 740
+              }
+            },
+            "content_bpb": {
+              "bits_per_byte": 3.527743501096443,
+              "content_target_count": 1438,
+              "sum_nll": 9563.355000019073,
+              "utf8_bytes": 3911
+            },
+            "fingerprint": "4331b49b4b471f090243f31a8dc10d55e1004cce0f98ea1b4f18155880fd2aa3",
+            "mean_nll": 6.649630071374667,
+            "perplexity": 772.498503362087,
+            "split": "val",
+            "sum_nll": 9655.262863636017,
+            "target_count": 1452
+          },
+          "windows": null
+        },
+        {
+          "epoch": 1,
+          "train": {
+            "batches": 29,
+            "by_language": {
+              "ar": {
+                "mean_nll": 6.1056223972024535,
+                "perplexity": 448.37161987055015,
+                "sum_nll": 34698.252083301544,
+                "target_count": 5683
+              },
+              "en": {
+                "mean_nll": 6.2537648018387655,
+                "perplexity": 519.9667160021734,
+                "sum_nll": 36515.732677936554,
+                "target_count": 5839
+              }
+            },
+            "content_bpb": {
+              "bits_per_byte": 3.1126216612366644,
+              "content_target_count": 11406,
+              "sum_nll": 70535.30863189697,
+              "utf8_bytes": 32693
+            },
+            "fingerprint": "7ca78b26e8c529b8355bc418b3fe7690dafd768923e9d0488b111557f3d5d6b1",
+            "mean_nll": 6.180696472942032,
+            "perplexity": 483.32846435236024,
+            "split": "train",
+            "sum_nll": 71213.9847612381,
+            "target_count": 11522
+          },
+          "val": {
+            "batches": 4,
+            "by_language": {
+              "ar": {
+                "mean_nll": 6.082945715175586,
+                "perplexity": 438.31845621575764,
+                "sum_nll": 4331.057349205017,
+                "target_count": 712
+              },
+              "en": {
+                "mean_nll": 6.234449359532949,
+                "perplexity": 510.01970362604516,
+                "sum_nll": 4613.492526054382,
+                "target_count": 740
+              }
+            },
+            "content_bpb": {
+              "bits_per_byte": 3.26922572682962,
+              "content_target_count": 1438,
+              "sum_nll": 8862.539521694183,
+              "utf8_bytes": 3911
+            },
+            "fingerprint": "4331b49b4b471f090243f31a8dc10d55e1004cce0f98ea1b4f18155880fd2aa3",
+            "mean_nll": 6.1601583162943525,
+            "perplexity": 473.5030321466104,
+            "split": "val",
+            "sum_nll": 8944.5498752594,
+            "target_count": 1452
+          },
+          "windows": {
+            "attempted_windows": 8,
+            "clip_rate": 0.75,
+            "clipped_windows": 6,
+            "first_attempt": 1,
+            "first_update": 1,
+            "grad_norm_first": 0.5483964667314145,
+            "grad_norm_last": 1.1250339806552652,
+            "grad_norm_max": 1.1250339806552652,
+            "grad_norm_mean": 0.6005487933028875,
+            "grad_norm_min": 0.4502249952156846,
+            "last_attempt": 8,
+            "last_update": 8,
+            "mean_nll": 6.538682537347031,
+            "micro_batches": 29,
+            "nonfinite_skips": 0,
+            "observed_nll_windows": 8,
+            "observed_target_count": 11522,
+            "perplexity": 691.3751168646397,
+            "processed_micro_batches": 29,
+            "skip_reasons": {},
+            "skipped_target_count": 0,
+            "skipped_windows": 0,
+            "successful_updates": 8,
+            "sum_nll": 75338.7001953125,
+            "target_count": 11522,
+            "updated_target_count": 11522
+          }
+        },
+        {
+          "epoch": 2,
+          "train": {
+            "batches": 29,
+            "by_language": {
+              "ar": {
+                "mean_nll": 5.6047440916850455,
+                "perplexity": 271.7123830783492,
+                "sum_nll": 31851.760673046112,
+                "target_count": 5683
+              },
+              "en": {
+                "mean_nll": 5.829033889924037,
+                "perplexity": 340.0300139113813,
+                "sum_nll": 34035.72888326645,
+                "target_count": 5839
+              }
+            },
+            "content_bpb": {
+              "bits_per_byte": 2.8810207676590194,
+              "content_target_count": 11406,
+              "sum_nll": 65286.98670721054,
+              "utf8_bytes": 32693
+            },
+            "fingerprint": "7ca78b26e8c529b8355bc418b3fe7690dafd768923e9d0488b111557f3d5d6b1",
+            "mean_nll": 5.718407356041708,
+            "perplexity": 304.4197044662203,
+            "split": "train",
+            "sum_nll": 65887.48955631256,
+            "target_count": 11522
+          },
+          "val": {
+            "batches": 4,
+            "by_language": {
+              "ar": {
+                "mean_nll": 5.5531062597639105,
+                "perplexity": 258.03784488469,
+                "sum_nll": 3953.8116569519043,
+                "target_count": 712
+              },
+              "en": {
+                "mean_nll": 5.76222621428,
+                "perplexity": 318.05560127722947,
+                "sum_nll": 4264.0473985672,
+                "target_count": 740
+              }
+            },
+            "content_bpb": {
+              "bits_per_byte": 3.0046667467010173,
+              "content_target_count": 1438,
+              "sum_nll": 8145.346946716309,
+              "utf8_bytes": 3911
+            },
+            "fingerprint": "4331b49b4b471f090243f31a8dc10d55e1004cce0f98ea1b4f18155880fd2aa3",
+            "mean_nll": 5.65968254512335,
+            "perplexity": 287.05750028669587,
+            "split": "val",
+            "sum_nll": 8217.859055519104,
+            "target_count": 1452
+          },
+          "windows": {
+            "attempted_windows": 8,
+            "clip_rate": 0.125,
+            "clipped_windows": 1,
+            "first_attempt": 9,
+            "first_update": 9,
+            "grad_norm_first": 0.4043720333169949,
+            "grad_norm_last": 1.0208280769963916,
+            "grad_norm_max": 1.0208280769963916,
+            "grad_norm_mean": 0.4677760642591544,
+            "grad_norm_min": 0.3520531846260367,
+            "last_attempt": 16,
+            "last_update": 16,
+            "mean_nll": 5.9923617537289395,
+            "micro_batches": 29,
+            "nonfinite_skips": 0,
+            "observed_nll_windows": 8,
+            "observed_target_count": 11522,
+            "perplexity": 400.3590436924868,
+            "processed_micro_batches": 29,
+            "skip_reasons": {},
+            "skipped_target_count": 0,
+            "skipped_windows": 0,
+            "successful_updates": 8,
+            "sum_nll": 69043.99212646484,
+            "target_count": 11522,
+            "updated_target_count": 11522
+          }
+        },
+        {
+          "epoch": 3,
+          "train": {
+            "batches": 29,
+            "by_language": {
+              "ar": {
+                "mean_nll": 5.404398147644091,
+                "perplexity": 222.3823388648149,
+                "sum_nll": 30713.19467306137,
+                "target_count": 5683
+              },
+              "en": {
+                "mean_nll": 5.628670262318601,
+                "perplexity": 278.29181637117955,
+                "sum_nll": 32865.805661678314,
+                "target_count": 5839
+              }
+            },
+            "content_bpb": {
+              "bits_per_byte": 2.779408313716721,
+              "content_target_count": 11406,
+              "sum_nll": 62984.34071302414,
+              "utf8_bytes": 32693
+            },
+            "fingerprint": "7ca78b26e8c529b8355bc418b3fe7690dafd768923e9d0488b111557f3d5d6b1",
+            "mean_nll": 5.518052450506829,
+            "perplexity": 249.14933371883228,
+            "split": "train",
+            "sum_nll": 63579.000334739685,
+            "target_count": 11522
+          },
+          "val": {
+            "batches": 4,
+            "by_language": {
+              "ar": {
+                "mean_nll": 5.3321244636278475,
+                "perplexity": 206.8770103168602,
+                "sum_nll": 3796.4726181030273,
+                "target_count": 712
+              },
+              "en": {
+                "mean_nll": 5.547091576859757,
+                "perplexity": 256.4904871682572,
+                "sum_nll": 4104.847766876221,
+                "target_count": 740
+              }
+            },
+            "content_bpb": {
+              "bits_per_byte": 2.8881848938710437,
+              "content_target_count": 1438,
+              "sum_nll": 7829.576452255249,
+              "utf8_bytes": 3911
+            },
+            "fingerprint": "4331b49b4b471f090243f31a8dc10d55e1004cce0f98ea1b4f18155880fd2aa3",
+            "mean_nll": 5.441680705908573,
+            "perplexity": 230.8298146557414,
+            "split": "val",
+            "sum_nll": 7901.320384979248,
+            "target_count": 1452
+          },
+          "windows": {
+            "attempted_windows": 8,
+            "clip_rate": 0.125,
+            "clipped_windows": 1,
+            "first_attempt": 17,
+            "first_update": 17,
+            "grad_norm_first": 0.3450268584188119,
+            "grad_norm_last": 0.9828768592613721,
+            "grad_norm_max": 0.9828768592613721,
+            "grad_norm_mean": 0.3995053622992312,
+            "grad_norm_min": 0.28109199155191833,
+            "last_attempt": 24,
+            "last_update": 24,
+            "mean_nll": 5.630685846997185,
+            "micro_batches": 29,
+            "nonfinite_skips": 0,
+            "observed_nll_windows": 8,
+            "observed_target_count": 11522,
+            "perplexity": 278.85330276402755,
+            "processed_micro_batches": 29,
+            "skip_reasons": {},
+            "skipped_target_count": 0,
+            "skipped_windows": 0,
+            "successful_updates": 8,
+            "sum_nll": 64876.76232910156,
+            "target_count": 11522,
+            "updated_target_count": 11522
+          }
+        },
+        {
+          "epoch": 4,
+          "train": {
+            "batches": 29,
+            "by_language": {
+              "ar": {
+                "mean_nll": 5.3446772614982,
+                "perplexity": 209.49026311377014,
+                "sum_nll": 30373.80087709427,
+                "target_count": 5683
+              },
+              "en": {
+                "mean_nll": 5.564894013421996,
+                "perplexity": 261.09752940957463,
+                "sum_nll": 32493.416144371033,
+                "target_count": 5839
+              }
+            },
+            "content_bpb": {
+              "bits_per_byte": 2.74885041379633,
+              "content_target_count": 11406,
+              "sum_nll": 62291.866285800934,
+              "utf8_bytes": 32693
+            },
+            "fingerprint": "7ca78b26e8c529b8355bc418b3fe7690dafd768923e9d0488b111557f3d5d6b1",
+            "mean_nll": 5.456276429566508,
+            "perplexity": 234.22365033602347,
+            "split": "train",
+            "sum_nll": 62867.2170214653,
+            "target_count": 11522
+          },
+          "val": {
+            "batches": 4,
+            "by_language": {
+              "ar": {
+                "mean_nll": 5.262314116017202,
+                "perplexity": 192.92743157904016,
+                "sum_nll": 3746.767650604248,
+                "target_count": 712
+              },
+              "en": {
+                "mean_nll": 5.475839169605358,
+                "perplexity": 238.85081920182293,
+                "sum_nll": 4052.120985507965,
+                "target_count": 740
+              }
+            },
+            "content_bpb": {
+              "bits_per_byte": 2.851276795729996,
+              "content_target_count": 1438,
+              "sum_nll": 7729.522339820862,
+              "utf8_bytes": 3911
+            },
+            "fingerprint": "4331b49b4b471f090243f31a8dc10d55e1004cce0f98ea1b4f18155880fd2aa3",
+            "mean_nll": 5.371135424319706,
+            "perplexity": 215.1069667815189,
+            "split": "val",
+            "sum_nll": 7798.888636112213,
+            "target_count": 1452
+          },
+          "windows": {
+            "attempted_windows": 8,
+            "clip_rate": 0.125,
+            "clipped_windows": 1,
+            "first_attempt": 25,
+            "first_update": 25,
+            "grad_norm_first": 0.27954496134890683,
+            "grad_norm_last": 0.682256204211471,
+            "grad_norm_max": 0.682256204211471,
+            "grad_norm_mean": 0.32438646601013094,
+            "grad_norm_min": 0.23999739766502542,
+            "last_attempt": 32,
+            "last_update": 32,
+            "mean_nll": 5.491857299910633,
+            "micro_batches": 29,
+            "nonfinite_skips": 0,
+            "observed_nll_windows": 8,
+            "observed_target_count": 11522,
+            "perplexity": 242.7075692461504,
+            "processed_micro_batches": 29,
+            "skip_reasons": {},
+            "skipped_target_count": 0,
+            "skipped_windows": 0,
+            "successful_updates": 8,
+            "sum_nll": 63277.17980957031,
+            "target_count": 11522,
+            "updated_target_count": 11522
+          }
+        },
+        {
+          "epoch": 5,
+          "train": {
+            "batches": 29,
+            "by_language": {
+              "ar": {
+                "mean_nll": 5.330570424167325,
+                "perplexity": 206.55576495798667,
+                "sum_nll": 30293.631720542908,
+                "target_count": 5683
+              },
+              "en": {
+                "mean_nll": 5.540992316082541,
+                "perplexity": 254.93084596436574,
+                "sum_nll": 32353.854133605957,
+                "target_count": 5839
+              }
+            },
+            "content_bpb": {
+              "bits_per_byte": 2.739081237297039,
+              "content_target_count": 11406,
+              "sum_nll": 62070.48638343811,
+              "utf8_bytes": 32693
+            },
+            "fingerprint": "7ca78b26e8c529b8355bc418b3fe7690dafd768923e9d0488b111557f3d5d6b1",
+            "mean_nll": 5.437205854378481,
+            "perplexity": 229.79919316530365,
+            "split": "train",
+            "sum_nll": 62647.485854148865,
+            "target_count": 11522
+          },
+          "val": {
+            "batches": 4,
+            "by_language": {
+              "ar": {
+                "mean_nll": 5.24694563331229,
+                "perplexity": 189.98509720332947,
+                "sum_nll": 3735.82529091835,
+                "target_count": 712
+              },
+              "en": {
+                "mean_nll": 5.453755740861635,
+                "perplexity": 233.63398891486887,
+                "sum_nll": 4035.77924823761,
+                "target_count": 740
+              }
+            },
+            "content_bpb": {
+              "bits_per_byte": 2.841150928561449,
+              "content_target_count": 1438,
+              "sum_nll": 7702.072140455246,
+              "utf8_bytes": 3911
+            },
+            "fingerprint": "4331b49b4b471f090243f31a8dc10d55e1004cce0f98ea1b4f18155880fd2aa3",
+            "mean_nll": 5.3523447239366115,
+            "perplexity": 211.1026955704912,
+            "split": "val",
+            "sum_nll": 7771.60453915596,
+            "target_count": 1452
+          },
+          "windows": {
+            "attempted_windows": 8,
+            "clip_rate": 0.125,
+            "clipped_windows": 1,
+            "first_attempt": 33,
+            "first_update": 33,
+            "grad_norm_first": 0.2321872593450833,
+            "grad_norm_last": 0.7224556209760414,
+            "grad_norm_max": 0.7224556209760414,
+            "grad_norm_mean": 0.32943239284965414,
+            "grad_norm_min": 0.2321872593450833,
+            "last_attempt": 40,
+            "last_update": 40,
+            "mean_nll": 5.448869140709756,
+            "micro_batches": 29,
+            "nonfinite_skips": 0,
+            "observed_nll_windows": 8,
+            "observed_target_count": 11522,
+            "perplexity": 232.4950979478236,
+            "processed_micro_batches": 29,
+            "skip_reasons": {},
+            "skipped_target_count": 0,
+            "skipped_windows": 0,
+            "successful_updates": 8,
+            "sum_nll": 62781.87023925781,
+            "target_count": 11522,
+            "updated_target_count": 11522
+          }
+        }
+      ],
+      "parameter_count": 147776,
+      "schedule": {
+        "min_lr": 0.0003,
+        "peak_lr": 0.003,
+        "total_steps": 40,
+        "warmup_steps": 4
+      },
+      "seed": 2027,
+      "skipped_targets": 0,
+      "skipped_windows": 0,
+      "successful_updates": 40,
+      "updated_targets": 57610
+    }
+  ],
+  "status": "PASS"
+}

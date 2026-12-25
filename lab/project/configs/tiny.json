@@ -1,0 +1,19 @@
+{
+  "status": "planned_architecture_not_trained",
+  "profile": "tiny_cpu",
+  "target_vocab_size": 512,
+  "context_length": 128,
+  "d_model": 64,
+  "n_layers": 2,
+  "n_q_heads": 4,
+  "n_kv_heads": 2,
+  "head_dim": 16,
+  "ffn_hidden_dim": 192,
+  "norm": "pre_rmsnorm_with_final_rmsnorm",
+  "position": "rope",
+  "attention": "causal_gqa",
+  "activation": "swiglu",
+  "tie_embeddings": true,
+  "linear_bias": false,
+  "parameters_at_target_vocab": 131392
+}

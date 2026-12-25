@@ -1,0 +1,242 @@
+{
+  "block_size": 64,
+  "dtype": "float32",
+  "limitation": "Process-wide resident high-water mark since startup; subtraction is not an exact tensor peak. OS, allocator, prior peaks and concurrent activity affect values. Not a GPU or training measurement.",
+  "method": "fresh process, Linux ru_maxrss high-water increase, CPU inference only",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "repeats": 3,
+  "rows": [
+    {
+      "after_kib": 666700,
+      "backend": "reference",
+      "before_kib": 261936,
+      "high_water_increment_kib": 404764,
+      "length": 1024
+    },
+    {
+      "after_kib": 288528,
+      "backend": "online",
+      "before_kib": 259416,
+      "high_water_increment_kib": 29112,
+      "length": 512
+    },
+    {
+      "after_kib": 292876,
+      "backend": "sdpa_auto",
+      "before_kib": 262008,
+      "high_water_increment_kib": 30868,
+      "length": 1024
+    },
+    {
+      "after_kib": 453980,
+      "backend": "sdpa_math",
+      "before_kib": 261944,
+      "high_water_increment_kib": 192036,
+      "length": 1024
+    },
+    {
+      "after_kib": 292832,
+      "backend": "sdpa_auto",
+      "before_kib": 261952,
+      "high_water_increment_kib": 30880,
+      "length": 1024
+    },
+    {
+      "after_kib": 666644,
+      "backend": "reference",
+      "before_kib": 261860,
+      "high_water_increment_kib": 404784,
+      "length": 1024
+    },
+    {
+      "after_kib": 282348,
+      "backend": "sdpa_auto",
+      "before_kib": 259380,
+      "high_water_increment_kib": 22968,
+      "length": 512
+    },
+    {
+      "after_kib": 375880,
+      "backend": "reference",
+      "before_kib": 259320,
+      "high_water_increment_kib": 116560,
+      "length": 512
+    },
+    {
+      "after_kib": 321960,
+      "backend": "sdpa_math",
+      "before_kib": 258468,
+      "high_water_increment_kib": 63492,
+      "length": 512
+    },
+    {
+      "after_kib": 379060,
+      "backend": "reference",
+      "before_kib": 258340,
+      "high_water_increment_kib": 120720,
+      "length": 512
+    },
+    {
+      "after_kib": 287872,
+      "backend": "online",
+      "before_kib": 258372,
+      "high_water_increment_kib": 29500,
+      "length": 512
+    },
+    {
+      "after_kib": 281636,
+      "backend": "sdpa_auto",
+      "before_kib": 258468,
+      "high_water_increment_kib": 23168,
+      "length": 512
+    },
+    {
+      "after_kib": 321956,
+      "backend": "sdpa_math",
+      "before_kib": 258468,
+      "high_water_increment_kib": 63488,
+      "length": 512
+    },
+    {
+      "after_kib": 292044,
+      "backend": "sdpa_auto",
+      "before_kib": 260976,
+      "high_water_increment_kib": 31068,
+      "length": 1024
+    },
+    {
+      "after_kib": 673844,
+      "backend": "reference",
+      "before_kib": 260928,
+      "high_water_increment_kib": 412916,
+      "length": 1024
+    },
+    {
+      "after_kib": 297288,
+      "backend": "online",
+      "before_kib": 261040,
+      "high_water_increment_kib": 36248,
+      "length": 1024
+    },
+    {
+      "after_kib": 453072,
+      "backend": "sdpa_math",
+      "before_kib": 260980,
+      "high_water_increment_kib": 192092,
+      "length": 1024
+    },
+    {
+      "after_kib": 322012,
+      "backend": "sdpa_math",
+      "before_kib": 258440,
+      "high_water_increment_kib": 63572,
+      "length": 512
+    },
+    {
+      "after_kib": 297296,
+      "backend": "online",
+      "before_kib": 260980,
+      "high_water_increment_kib": 36316,
+      "length": 1024
+    },
+    {
+      "after_kib": 297260,
+      "backend": "online",
+      "before_kib": 261028,
+      "high_water_increment_kib": 36232,
+      "length": 1024
+    },
+    {
+      "after_kib": 452976,
+      "backend": "sdpa_math",
+      "before_kib": 260884,
+      "high_water_increment_kib": 192092,
+      "length": 1024
+    },
+    {
+      "after_kib": 379212,
+      "backend": "reference",
+      "before_kib": 258424,
+      "high_water_increment_kib": 120788,
+      "length": 512
+    },
+    {
+      "after_kib": 281728,
+      "backend": "sdpa_auto",
+      "before_kib": 258384,
+      "high_water_increment_kib": 23344,
+      "length": 512
+    },
+    {
+      "after_kib": 287960,
+      "backend": "online",
+      "before_kib": 258460,
+      "high_water_increment_kib": 29500,
+      "length": 512
+    }
+  ],
+  "shape": {
+    "B": 2,
+    "Dh": 64,
+    "Hkv": 2,
+    "Hq": 6
+  },
+  "summary": [
+    {
+      "backend": "reference",
+      "length": 512,
+      "max_increment_mib": 117.95703125,
+      "median_increment_mib": 117.890625,
+      "min_increment_mib": 113.828125
+    },
+    {
+      "backend": "sdpa_math",
+      "length": 512,
+      "max_increment_mib": 62.08203125,
+      "median_increment_mib": 62.00390625,
+      "min_increment_mib": 62.0
+    },
+    {
+      "backend": "sdpa_auto",
+      "length": 512,
+      "max_increment_mib": 22.796875,
+      "median_increment_mib": 22.625,
+      "min_increment_mib": 22.4296875
+    },
+    {
+      "backend": "online",
+      "length": 512,
+      "max_increment_mib": 28.80859375,
+      "median_increment_mib": 28.80859375,
+      "min_increment_mib": 28.4296875
+    },
+    {
+      "backend": "reference",
+      "length": 1024,
+      "max_increment_mib": 403.23828125,
+      "median_increment_mib": 395.296875,
+      "min_increment_mib": 395.27734375
+    },
+    {
+      "backend": "sdpa_math",
+      "length": 1024,
+      "max_increment_mib": 187.58984375,
+      "median_increment_mib": 187.58984375,
+      "min_increment_mib": 187.53515625
+    },
+    {
+      "backend": "sdpa_auto",
+      "length": 1024,
+      "max_increment_mib": 30.33984375,
+      "median_increment_mib": 30.15625,
+      "min_increment_mib": 30.14453125
+    },
+    {
+      "backend": "online",
+      "length": 1024,
+      "max_increment_mib": 35.46484375,
+      "median_increment_mib": 35.3984375,
+      "min_increment_mib": 35.3828125
+    }
+  ]
+}

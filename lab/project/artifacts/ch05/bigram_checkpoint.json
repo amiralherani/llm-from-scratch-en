@@ -1,0 +1,16 @@
+{
+  "byte_order": "little",
+  "dtype": "float32",
+  "experiment_sha256": "29488c9b6b1a7bef72e4752cfe26298a17fe9301a8c6bc99c3c29e8ef4d5c1db",
+  "format": "arabic_llm.bigram_checkpoint",
+  "shape": [
+    768,
+    768
+  ],
+  "tokenizer_sha256": "0da3c56f7b1f6990a00a3b5a0eb016caaca6052ccf47f273b4f6a087be7308a1",
+  "version": 1,
+  "vocab_size": 768,
+  "weights_bytes": 2359296,
+  "weights_file": "bigram_weights.f32",
+  "weights_sha256": "1a1f2f7520fa7c451acb98f43d9b588dde5d5104e5cbda2a809be342a17dc365"
+}

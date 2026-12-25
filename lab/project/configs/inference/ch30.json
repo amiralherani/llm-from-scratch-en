@@ -1,0 +1,156 @@
+{
+  "budget": {
+    "historical_parity": 40,
+    "model_updates": 0,
+    "rollouts": 168,
+    "test_model_evaluations": 0
+  },
+  "chapter": 30,
+  "device": "cpu",
+  "format": "arabic_llm.inference_engine",
+  "handoff": {
+    "checkpoint": "artifacts/ch28_grpo.ckpt",
+    "model": "grpo",
+    "new_checkpoint": false,
+    "preserve_all_weights": true,
+    "rule": "chronological terminal stage; not selected using test or claimed best"
+  },
+  "max_new_tokens": 8,
+  "model": {
+    "context_length": 128,
+    "parameters": 147776,
+    "vocab_size": 768
+  },
+  "model_sha256": "a6b0647be7ce7ef6c3bb426f076d626252180bcc3e5a4cfa0436eae4fd730ab5",
+  "modes": [
+    {
+      "name": "greedy",
+      "sample_indices": [
+        0
+      ],
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": 1.0
+    },
+    {
+      "name": "full",
+      "sample_indices": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "temperature": 1.0,
+      "top_k": null,
+      "top_p": 1.0
+    },
+    {
+      "name": "temperature_0p7",
+      "sample_indices": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "temperature": 0.7,
+      "top_k": null,
+      "top_p": 1.0
+    },
+    {
+      "name": "top_k_20",
+      "sample_indices": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "temperature": 1.0,
+      "top_k": 20,
+      "top_p": 1.0
+    },
+    {
+      "name": "top_p_0p9",
+      "sample_indices": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "temperature": 1.0,
+      "top_k": null,
+      "top_p": 0.9
+    },
+    {
+      "name": "top_k_20_top_p_0p9",
+      "sample_indices": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "temperature": 1.0,
+      "top_k": 20,
+      "top_p": 0.9
+    }
+  ],
+  "oracle": {
+    "greedy_sample_index": 0,
+    "group_rule": "first lexicographically sorted val group_id, both language records",
+    "other_sample_index": 1,
+    "transcripts": 12
+  },
+  "prompt_count": 8,
+  "references": {
+    "ch29_config": {
+      "path": "configs/evaluation/ch29.json",
+      "sha256": "e19ea6a554467a14ab769427bf9cc7781ec2de6e9caad8a00277b065782cc171"
+    },
+    "ch29_report": {
+      "path": "artifacts/ch29_report.json",
+      "sha256": "d99be09bc21dcef5437320d05b9c217e2c29f07698d6e14924853d988564304c"
+    },
+    "ch29_rollouts": {
+      "path": "artifacts/ch29_rollouts.jsonl",
+      "sha256": "62616d43a6de5d2421aa3e24f4b1782d19250fe3ef2797dfa0097f08aa1c3545"
+    },
+    "grpo_checkpoint": {
+      "path": "artifacts/ch28_grpo.ckpt",
+      "sha256": "b45c65dcfa22110d801929eb63f02fe7384491b38f3845737f7c94271ab3e1a5"
+    },
+    "handoff": {
+      "path": "docs/S05_CLOSURE_HANDOFF.md",
+      "sha256": "5d93fa4fad38a1449e26210f93461a4d8d1412e59d484c1594cc052715328bf2"
+    },
+    "legacy_chat_generation": {
+      "path": "src/arabic_llm/chat_generation.py",
+      "sha256": "036f48658a1895cec4b92cd5d3c2f92bc9d889e3e2ab29adcb44c09ad2fee0ec"
+    },
+    "legacy_packed_generation": {
+      "path": "src/arabic_llm/packed_generation.py",
+      "sha256": "2ba49016a40fc72ed9fd7e62f631003fe4f933c84879002e428e99a8f1b966d5"
+    },
+    "rlvr_manifest": {
+      "path": "data/ch27/manifest.json",
+      "sha256": "24a9ffb4bf9c9f7f4e8498d1e22d56ed3b563908294e88a4631ec75e9fb17136"
+    },
+    "rlvr_val": {
+      "path": "data/ch27/val.jsonl",
+      "sha256": "7ab243826edabb4cdf3f3a3754119ed126eb1c8416eba570bc5cdc95f5d9be30"
+    },
+    "template": {
+      "path": "artifacts/ch24_chat_template.json",
+      "sha256": "e8feb105232563cf5565e773c33bd188e83817b077cf9c1ff8f58bbdc304ca36"
+    },
+    "tokenizer": {
+      "path": "artifacts/tokenizer_ch02.json",
+      "sha256": "0da3c56f7b1f6990a00a3b5a0eb016caaca6052ccf47f273b4f6a087be7308a1"
+    }
+  },
+  "sampling_contract": "Mask PAD/BOS; stable ascending ID tie. Greedy ignores filters. Top-k then temperature softmax FP64 then top-p minimal prefix crossing p, renormalize; p=1 no filtering. Same per-record seeds across sample modes. No KV cache, every generated ID requires full preceding prefix forward.",
+  "scope": "Fixed decoding behavior inspection using inherited CH27 val only; no test generation, no tuning, no model/mode selection from rewards, no timings.",
+  "seed": 202627,
+  "seed_derivation": "SHA256(UTF8(seed|record_id|sample_index)) first 8 bytes big-endian masked to 63 bits. sample_index 0=greedy, 1..4=sample; identical seeds across models",
+  "split": "val",
+  "threads": 1,
+  "version": 1
+}

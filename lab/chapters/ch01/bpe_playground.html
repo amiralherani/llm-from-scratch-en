@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tokenizer playground</title>
+<style>
+:root{--ink:#1d2733;--muted:#5c6876;--line:#d5dbe1;--paper:#fff;--wash:#f5f7f8;--byte:#94560a;--byte-bg:#fdefd6;--tok:#0b6660;--tok-bg:#d8f0ed;--new:#0b6660}
+@media (prefers-color-scheme:dark){:root{--ink:#e8edf1;--muted:#9fabb7;--line:#36424e;--paper:#151c23;--wash:#1e2730;--byte:#f3c27a;--byte-bg:#3d2d14;--tok:#84d9d0;--tok-bg:#123b38;--new:#84d9d0}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.65 "IBM Plex Sans Arabic","Segoe UI",Tahoma,system-ui,sans-serif}
+main{max-width:1060px;margin:0 auto;padding:28px 20px 60px}
+header{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
+h1{font-size:30px;line-height:1.3;margin:0 0 4px}
+h2{font-size:18px;margin:0 0 8px}
+p{margin:0;color:var(--muted)}
+button{font:inherit;color:var(--ink);background:var(--wash);border:1px solid var(--line);border-radius:8px;padding:6px 14px;min-height:40px;cursor:pointer}
+button:hover:not(:disabled){border-color:var(--tok)}button:disabled{opacity:.45;cursor:default}
+button.main{background:var(--tok);color:var(--paper);border-color:var(--tok);font-weight:600}
+:focus-visible{outline:3px solid var(--tok);outline-offset:2px}
+.inputs{display:grid;grid-template-columns:3fr 2fr;gap:20px;margin:24px 0 12px}
+label{display:block;font-weight:600;margin-bottom:6px}
+textarea{width:100%;height:142px;resize:vertical;font:inherit;color:var(--ink);background:var(--wash);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.stage{border:1px solid var(--line);border-radius:14px;padding:20px;margin-top:20px}
+.control{display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:center;margin-bottom:6px}
+input[type=range]{width:100%;accent-color:var(--tok);height:32px}
+.count{font-size:20px;font-weight:700;color:var(--tok);font-variant-numeric:tabular-nums}
+.said{min-height:30px;color:var(--ink);margin:6px 0 16px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;min-height:62px}
+.chip{display:inline-flex;flex-direction:column;align-items:center;min-width:38px;padding:4px 9px;border-radius:8px;background:var(--byte-bg);color:var(--byte);font-weight:600;line-height:1.4;max-width:100%;overflow-wrap:anywhere}
+.chip small{font:400 13px/1.3 ui-monospace,Consolas,monospace}
+.chip.tok{background:var(--tok-bg);color:var(--tok)}
+.chip.new{box-shadow:inset 0 0 0 2px var(--new)}
+.chip .raw{font:600 13px ui-monospace,Consolas,monospace;opacity:.8;margin-inline:2px}
+.chip i{font-style:normal;opacity:.5}
+.stats{display:flex;flex-wrap:wrap;gap:28px;margin-top:16px;padding-top:14px;border-top:1px solid var(--line)}
+.stats b{display:block;font-size:22px;font-variant-numeric:tabular-nums}.stats span{color:var(--muted);font-size:15px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:24px}
+.bar{display:grid;grid-template-columns:minmax(0,46%) 1fr 34px;gap:10px;align-items:center;margin:5px 0}
+.pair{display:flex;gap:4px;direction:ltr;min-width:0}.pair .chip{padding:2px 7px;min-width:30px}
+.track{height:12px;border-radius:4px;background:var(--line)}.bar:first-child .track{background:var(--tok)}
+.bar em{font-style:normal;font-variant-numeric:tabular-nums}
+.learned{max-height:230px;overflow:auto}
+@media (max-width:720px){.inputs,.two{grid-template-columns:1fr}h1{font-size:25px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div><h1 data-t="title"></h1><p data-t="intro"></p></div>
+</header>
+
+<div class="inputs">
+  <div><label for="train" data-t="train"></label><textarea id="train" dir="auto" spellcheck="false"></textarea></div>
+  <div><label for="probe" data-t="probe"></label><textarea id="probe" dir="auto" spellcheck="false"></textarea></div>
+</div>
+<div class="row"><span data-t="examples"></span>
+  <button type="button" data-ex="both" data-t="exBoth"></button>
+  <button type="button" data-ex="en" data-t="exEn"></button>
+  <button type="button" data-ex="ar" data-t="exAr"></button>
+  <button type="button" data-ex="abab">abab</button>
+</div>
+
+<section class="stage">
+  <div class="control">
+    <button id="back" type="button" data-t="back"></button>
+    <input id="step" type="range" min="0" max="0" value="0">
+    <button id="next" type="button" class="main" data-t="next"></button>
+  </div>
+  <div class="count" id="count"></div>
+  <p class="said" id="said" role="status"></p>
+  <h2 data-t="result"></h2>
+  <div class="chips" id="chips"></div>
+  <div class="stats">
+    <div><b id="sBytes"></b><span data-t="bytes"></span></div>
+    <div><b id="sTokens"></b><span data-t="tokens"></span></div>
+    <div><b id="sVocab"></b><span data-t="vocab"></span></div>
+  </div>
+</section>
+
+<div class="two">
+  <section><h2 data-t="ahead"></h2><div id="pairs"></div></section>
+  <section><h2 data-t="learned"></h2><div class="chips learned" id="learned" tabindex="0"></div></section>
+</div>
+</main>
+
+<script>
+"use strict";
+/* The same algorithm as mini_bpe.py: the most frequent first, and a tie goes to the numerically smallest. */
+const FIRST = 259, MAX_MERGES = 400, BASE = 1 << 20;
+const bytes = t => Array.from(new TextEncoder().encode(t));
+function countPairs(docs) {
+  const c = new Map();
+  for (const d of docs) for (let i = 0; i + 1 < d.length; i++) {
+    const k = d[i] * BASE + d[i + 1]; c.set(k, (c.get(k) || 0) + 1);
+  }
+  return c;
+}
+function merge(ids, a, b, id) {
+  const out = [];
+  for (let i = 0; i < ids.length;) {
+    if (i + 1 < ids.length && ids[i] === a && ids[i + 1] === b) { out.push(id); i += 2; }
+    else out.push(ids[i++]);
+  }
+  return out;
+}
+function rankPairs(counts) {
+  return [...counts].sort((x, y) => y[1] - x[1] || x[0] - y[0])
+    .map(([k, n]) => ({ a: Math.floor(k / BASE), b: k % BASE, n }));
+}
+function train(texts, limit = MAX_MERGES, minFrequency = 2) {
+  let docs = texts.map(bytes); const merges = [], tops = [];
+  for (;;) {
+    const ranked = rankPairs(countPairs(docs));
+    tops.push(ranked.slice(0, 6));
+    const best = ranked[0];
+    if (!best || best.n < minFrequency || merges.length >= limit) break;
+    const id = FIRST + merges.length;
+    merges.push([best.a, best.b, best.n]);
+    docs = docs.map(d => merge(d, best.a, best.b, id));
+  }
+  return { merges, tops };
+}
+function encode(text, merges) {
+  return merges.reduce((ids, [a, b], r) => merge(ids, a, b, FIRST + r), bytes(text));
+}
+function tableOf(merges) {
+  const t = Array.from({ length: 256 }, (_, i) => [i]);
+  merges.forEach(([a, b], r) => { t[FIRST + r] = t[a].concat(t[b]); });
+  return t;
+}
+window.BPE = { train, encode };
+
+const T = {
+  en: { title: "Tokenizer playground", intro: "Watch the vocabulary grow one merge at a time. Everything runs on your machine, offline.", train: "Training text (one document per line)", probe: "Text to tokenize", examples: "Examples:", exBoth: "Both languages", exEn: "English only", exAr: "Arabic only", back: "Back", next: "Merge the next pair", result: "The text as tokens", bytes: "bytes", tokens: "tokens", vocab: "vocabulary size", ahead: "Most frequent pairs right now", learned: "Learned so far",
+    count: (k, n) => `${k} of ${n} merges`, start: "Nothing learned yet: every byte is its own token. Press “Merge the next pair”.", did: (n, id) => `Merged a pair that appeared ${n} times and gave it ID ${id}.`, none: "Nothing yet.", end: "No pair appears twice or more, so learning stops.", step: "Number of merges" }
+};
+const EN = "Learning takes time. Learning needs practice.\nTesting helps learning. We learn by testing.";
+const AR = "\u0627\u0644\u062a\u0639\u0644\u0645 \u064a\u062d\u062a\u0627\u062c \u0625\u0644\u0649 \u0648\u0642\u062a. \u0627\u0644\u062a\u0639\u0644\u0645 \u064a\u062d\u062a\u0627\u062c \u0625\u0644\u0649 \u062a\u062f\u0631\u064a\u0628.\n\u0627\u0644\u0627\u062e\u062a\u0628\u0627\u0631 \u064a\u0633\u0627\u0639\u062f \u0639\u0644\u0649 \u0627\u0644\u062a\u0639\u0644\u0645. \u0646\u062a\u0639\u0644\u0645 \u0628\u0627\u0644\u0627\u062e\u062a\u0628\u0627\u0631.";
+const BOTH = "testing and learning\n\u0627\u0644\u062a\u0639\u0644\u0645 \u0648\u0627\u0644\u0627\u062e\u062a\u0628\u0627\u0631";
+const EX = { both: [EN + "\n" + AR, BOTH], en: [EN, BOTH], ar: [AR, BOTH], abab: ["abab\nab\nbaba", "ababab"] };
+
+const $ = id => document.getElementById(id);
+let lang = "en", model = train([]);
+
+function chip(id, table, { small = true, fresh = false } = {}) {
+  const el = document.createElement("span"), b = table[id];
+  el.className = "chip" + (id >= FIRST ? " tok" : "") + (fresh ? " new" : "");
+  const face = document.createElement("span");
+  const mark = (tag, name, text) => { const x = document.createElement(tag); x.className = name; x.textContent = text; face.append(x); };
+  let run = "";
+  const flush = () => { if (run) face.append(run); run = ""; };
+  for (let i = 0; i < b.length;) {
+    // we read a complete character if there is one, otherwise we show the incomplete byte as a number.
+    const size = b[i] < 128 ? 1 : b[i] >= 240 ? 4 : b[i] >= 224 ? 3 : b[i] >= 192 ? 2 : 0;
+    let ch = null;
+    if (size && i + size <= b.length) try { ch = new TextDecoder("utf-8", { fatal: true, ignoreBOM: true }).decode(new Uint8Array(b.slice(i, i + size))); } catch { }
+    if (ch === " " || ch === "\n") { flush(); mark("i", "", ch === " " ? "␣" : "↵"); }
+    else if (ch === null || ch < " " || ch === "\u007f") { flush(); mark("span", "raw", b[i]); i++; continue; }
+    else run += ch;
+    i += size;
+  }
+  flush();
+  el.append(face);
+  if (small) { const s = document.createElement("small"); s.textContent = id; el.append(s); }
+  return el;
+}
+function draw() {
+  const t = T[lang], k = +$("step").value, used = model.merges.slice(0, k), table = tableOf(model.merges);
+  const ids = encode($("probe").value, used), last = k ? FIRST + k - 1 : -1;
+  $("count").textContent = t.count(k, model.merges.length);
+  $("said").textContent = k ? t.did(model.merges[k - 1][2], last) : model.merges.length ? t.start : t.end;
+  $("back").disabled = k === 0; $("next").disabled = k >= model.merges.length;
+  $("chips").replaceChildren(...ids.map(i => chip(i, table, { fresh: i === last })));
+  $("chips").dir = /^[^A-Za-z]*[\u0590-\u08ff]/.test($("probe").value) ? "rtl" : "ltr";
+  $("sBytes").textContent = bytes($("probe").value).length;
+  $("sTokens").textContent = ids.length;
+  $("sVocab").textContent = FIRST + k;
+  const top = (model.tops[k] || []).filter(p => p.n > 1);
+  $("pairs").replaceChildren(...top.map(p => {
+    const r = document.createElement("div"), pr = document.createElement("div"), tr = document.createElement("div"), n = document.createElement("em");
+    r.className = "bar"; pr.className = "pair"; tr.className = "track";
+    pr.append(chip(p.a, table, { small: false }), chip(p.b, table, { small: false }));
+    tr.style.width = 100 * p.n / top[0].n + "%"; n.textContent = p.n; r.append(pr, tr, n); return r;
+  }));
+  if (!top.length) $("pairs").textContent = t.end;
+  $("learned").replaceChildren(...used.map((_, r) => chip(FIRST + r, table, { fresh: FIRST + r === last })).reverse());
+  if (!k) $("learned").textContent = t.none;
+}
+function relearn(toEnd) {
+  model = train($("train").value.split("\n").filter(Boolean));
+  $("step").max = model.merges.length; $("step").value = toEnd ? model.merges.length : 0; draw();
+}
+function setLang(l) {
+  lang = l; document.documentElement.lang = l; document.documentElement.dir = l === "ar" ? "rtl" : "ltr"; document.title = T[l].title;
+  document.querySelectorAll("[data-t]").forEach(e => { e.textContent = T[l][e.dataset.t]; });
+  $("step").setAttribute("aria-label", T[l].step); draw();
+}
+let timer;
+$("train").addEventListener("input", () => { clearTimeout(timer); timer = setTimeout(() => relearn(true), 250); });
+$("probe").addEventListener("input", draw);
+$("step").addEventListener("input", draw);
+$("next").addEventListener("click", () => { $("step").value = +$("step").value + 1; draw(); });
+$("back").addEventListener("click", () => { $("step").value = +$("step").value - 1; draw(); });
+document.querySelectorAll("[data-ex]").forEach(b => b.addEventListener("click", () => { [$("train").value, $("probe").value] = EX[b.dataset.ex]; relearn(false); }));
+[$("train").value, $("probe").value] = EX.both; relearn(false); setLang("en");
+</script>
+</body>
+</html>

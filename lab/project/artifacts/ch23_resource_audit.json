@@ -1,0 +1,11 @@
+{
+  "epoch_2_closure_training_trace_exact": true,
+  "profile_sha256": "0b47b5b39750d551f3a349d1d7742a08787777fe21c69bf5fd7281fdb36c4cbb",
+  "reader": "Python standard library only",
+  "repeats": 3,
+  "scope": "arithmetic and recorded fingerprint agreement with main run; no timer/RSS measurement rerun",
+  "status": "PASS",
+  "timed_slots_per_repeat": 12575,
+  "timed_targets_per_repeat": 11522,
+  "timed_updates_per_repeat": 8
+}

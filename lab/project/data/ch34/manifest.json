@@ -1,0 +1,40 @@
+{
+  "audit_contract": {
+    "near_metric": "character-trigram-set-jaccard",
+    "normalization": "NFKC+casefold+whitespace collapse; near additionally strip combining marks and keep alnum; comparison is lexical only",
+    "scope": "prior data JSONL text/user prompts, all available splits, no model scoring or answer peeking; no external corpus; intra-heldout different groups",
+    "threshold": 0.65
+  },
+  "counts": {
+    "task_groups": 12,
+    "tasks": 24,
+    "text_groups": 4,
+    "texts": 8
+  },
+  "files": {
+    "data/ch34/tasks.jsonl": "5e56a7dbd77b44a9c5af32ce871317e62da4516316d15828659f850aec0f9d52",
+    "data/ch34/texts.jsonl": "893aac9ce04145c0f426b93a8ea5f75d3fb023cd0472ec847eee921d39369800"
+  },
+  "format": "arabic_llm.evaluation_data",
+  "frozen_before_generation": true,
+  "prior_sources": {
+    "data/ch02/corpus.jsonl": "1a40039e1a063ccf1f7004a06e668cfb1def90c87551f24c2d5c14368024fccb",
+    "data/ch02/prepared/test.jsonl": "9d46ed17212f8502582576a8a882f2b18f73de9dddf6697d125abe51414eda88",
+    "data/ch02/prepared/train.jsonl": "1c13ae907d5fddf900b63cc1eec81563329bb20108e20aebb9968e0917733f31",
+    "data/ch02/prepared/val.jsonl": "e9b80d955e7d387aaad4ff95f0dc167f7a44d8b44266bcfd657ce4a0ee6c7d3b",
+    "data/ch24/test.jsonl": "bc328718a4564680dccbc66e556f0fe6a4332a4fec9ef7cdab8ab1a0fd17ca2e",
+    "data/ch24/train.jsonl": "6c7aafb6548fefa13b6af82c0c7e6fa8ec36a7f31306be7bafcf3726c0f0cd38",
+    "data/ch24/val.jsonl": "ccdeac5289d9f76bdecd8195a538ac3c7514fda8ad0f772c9bc85dad48bca73d",
+    "data/ch26/test.jsonl": "d615e6bcfd8f3fe4aa5efb59aa6a3b8f344b8c912d08c2b2be6795e4ed5dbec1",
+    "data/ch26/train.jsonl": "6ee3e518a4b3383b5917bfb908b0813b51466e81f0c057c723aadb672d21a4f9",
+    "data/ch26/val.jsonl": "e412b7bd80a0cfd2debf2b13d87d933ecc952f2a817143242344489fed822af2",
+    "data/ch27/test.jsonl": "f4f0a24c2bd87b99a0913de1aff4e9552e758bf7f5cb865f58f9c6d1ddf712d9",
+    "data/ch27/train.jsonl": "ad445a2d07e8212d243ecb1034ff6751206d914ec0ea08976487e62dfce598f1",
+    "data/ch27/val.jsonl": "7ab243826edabb4cdf3f3a3754119ed126eb1c8416eba570bc5cdc95f5d9be30",
+    "data/sample/test.jsonl": "038a03202922c97f39a17a6617a6970f60095ab47b63316444a66318318425e6",
+    "data/sample/train.jsonl": "11e8c076f84b7a22d863640438e285bb025f9e99f16b7839870dc3b0b9508aab",
+    "data/sample/val.jsonl": "7e259d0878f790e6d4900bf78e2608c01b76ae767fb2ba57c64daee4184f1e76"
+  },
+  "split": "heldout_ch34",
+  "version": 1
+}

@@ -1,0 +1,50 @@
+{
+  "cpu_capability": "avx2",
+  "mean_seconds_after_first": 1.7934829959995113,
+  "microbatch_shape": [
+    2,
+    128
+  ],
+  "microbatches_per_update": 2,
+  "parameters": 15735168,
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "process_peak_rss_kib": 835660,
+  "profile": {
+    "activation": "swiglu",
+    "attention": "causal_gqa",
+    "binding_mode": "design_only",
+    "context_length": 1024,
+    "d_model": 384,
+    "ffn_hidden_dim": 1024,
+    "head_dim": 64,
+    "linear_bias": false,
+    "n_kv_heads": 2,
+    "n_layers": 8,
+    "n_q_heads": 6,
+    "norm": "pre_rmsnorm_with_final_rmsnorm",
+    "position": "rope",
+    "profile": "reference",
+    "tie_embeddings": true,
+    "tokenizer_sha256": null,
+    "vocab_size": 8192
+  },
+  "scope": "synthetic timing only; no corpus inspected, no checkpoint, not full context benchmark",
+  "seconds_per_update": [
+    2.4274074459972326,
+    2.072764227996231,
+    1.5142017640027916
+  ],
+  "static_fp32_bytes": {
+    "adam_first_moment": 62940672,
+    "adam_moments": 125881344,
+    "adam_second_moment": 62940672,
+    "gradients": 62940672,
+    "weights": 62940672,
+    "weights_gradients_moments": 251762688
+  },
+  "status": "PASS",
+  "synthetic_updates": 3,
+  "targets_per_update": 512,
+  "threads": 1,
+  "torch": "2.5.1+cpu"
+}

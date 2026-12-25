@@ -1,0 +1,10 @@
+# The CH19 integration contract: updating and scheduling
+- The architectural reference: PackedDecoderLM, CH18, the same model_config files and the frozen tokenizer.
+- ReferenceAdamW inherits Optimizer; dense FP32/64, independent states for each unique parameter, bias correction by the number of existing gradients, decoupled decay, candidates checked before they are fixed. No sparse/AMP/fused. No moving of state between PyTorch and the reference implementation; a round-trip test inside the optimizer itself.
+- WarmupCosineSchedule is fixed by the setting N/W/peak/min; lr_at(k) starts from 1. Step W at peak, N at min if N>1, N=1 at peak. With W=0, 1 starts at peak. No warm restarts.
+- PretrainEngine.train_step(batch): train only, the mean NLL over the valid targets; backward, a global norm, LR before the update; the counter advances after it succeeds. StepMetrics(update,lr,target_count,sum_nll,mean_nll,grad_norm).
+- train_epoch(loader): Sized, no cutting of the epoch when the schedule ends, counting the rows in PackedDataset; EpochMetrics.steps, target_count, sum_nll, mean_nll, first_update, last_update. Successful steps before a later violation stay committed.
+- evaluate_packed(model,batches) on val only, without gradient or update, restoring the units' modes. EvalMetrics(target_count,sum_nll,mean_nll,perplexity,batches). The sum of NLL / the sum of the targets.
+- The global update numbering is independent of the optimizer's state for each tensor; completed_updates is not a full resume of the files or RNG. CH20 separates the micro-batch from the real update and adds AMP/accumulation/clipping; CH21 is responsible for resuming.
+- The teaching optimizer gathers the update candidates, then fixes them after the check; no guarantee of hardware rollback, or for an outside optimizer. No guarantee of semantic coverage of untrusted custom data.
+- The release gate: 70 new tests, 861 cumulative, 120 update pairs, an independent Decimal + finite differences at 20 coordinates, and rerunning the report and log files. CPU only; no conclusion about language quality or GPU speed.

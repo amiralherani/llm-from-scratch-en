@@ -1,0 +1,20 @@
+{
+  "chapter": 39,
+  "format": "arabic_llm.ch39_evaluation_plan",
+  "version": 1,
+  "stages": ["base", "sft", "dpo"],
+  "task_budget": {"max_new_tokens": 72, "temperature": 0.0, "top_k": null, "top_p": 1.0, "seed": 3903},
+  "task_scoring": {
+    "require_eos": true,
+    "utf8": "strict",
+    "arithmetic": "exact canonical ASCII integer, no whitespace normalization",
+    "format": "exact literal, no whitespace normalization",
+    "context": "exact literal, no whitespace normalization",
+    "tool": "CH35 parse_envelope exact typed Call semantic object match, no execution"
+  },
+  "teacher_forced": "answer content and EOS only, independent float64 logsumexp over FP32 logits, CH25 reference comparison",
+  "oracle_cases": "lexicographically first task id in each of the four task kinds, same ids across stages",
+  "plain_lm_retention": "all 14 raw CH38 reserved documents, original chunk length=256, independent token-level FP64 NLL; no chat framing",
+  "selection": "baseline before actual training; compare fixed terminal stages only; no eval-based weight selection",
+  "limits": "synthetic visible reserved tasks, grouped not blind; no external tools or broad generalization claim"
+}

@@ -1,0 +1,68 @@
+{
+  "chapter": 18,
+  "format": "arabic_llm.ch18_experiment",
+  "version": 1,
+  "seed": 2026,
+  "packing_cases": [
+    {
+      "context": 64,
+      "chunk_length": 64
+    },
+    {
+      "context": 128,
+      "chunk_length": 128
+    },
+    {
+      "context": 128,
+      "chunk_length": 64
+    },
+    {
+      "context": 128,
+      "chunk_length": 32
+    },
+    {
+      "context": 256,
+      "chunk_length": 256
+    }
+  ],
+  "splits": [
+    "train",
+    "val"
+  ],
+  "epochs": [
+    0,
+    1
+  ],
+  "batching": {
+    "max_slots": 512,
+    "max_batch_size": 8,
+    "shuffle": true,
+    "num_workers": 0
+  },
+  "model_probe": {
+    "profile": "configs/model/tiny_frozen.json",
+    "context_length": 128,
+    "chunk_length": 32,
+    "dtype": "float64",
+    "device": "cpu",
+    "seed": 2026,
+    "threads": 1,
+    "atol": 1e-10,
+    "rtol": 1e-09,
+    "adamw": {
+      "lr": 0.001,
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "eps": 1e-08,
+      "weight_decay": 0.01
+    }
+  },
+  "policies": {
+    "test_split": "metadata and hash verification only; no tokenization or model scoring",
+    "packing": "adjacent segments from the same split only; separate causal histories per segment",
+    "training": "one diagnostic AdamW update per equal-weight arm on selected train segments only; no saved checkpoint",
+    "performance": "logical slot counts, not runtime or accelerator throughput"
+  }
+}

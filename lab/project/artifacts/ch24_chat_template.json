@@ -1,0 +1,57 @@
+{
+  "max_tokens": 128,
+  "template": {
+    "canonical_decode": "strict_utf8_and_reencode_each_payload; exact_header_ids",
+    "complete": "system? (user assistant)+",
+    "format": "arabic_llm.chat_template",
+    "framing": "bos_once; independent_bpe_header; independent_bpe_content; eos_per_completed_message; no_pad",
+    "headers": {
+      "assistant": {
+        "ids": [
+          91,
+          443,
+          340,
+          693,
+          116,
+          93,
+          10
+        ],
+        "text": "[assistant]\n"
+      },
+      "system": {
+        "ids": [
+          91,
+          115,
+          121,
+          321,
+          497,
+          93,
+          10
+        ],
+        "text": "[system]\n"
+      },
+      "user": {
+        "ids": [
+          91,
+          409,
+          284,
+          93,
+          10
+        ],
+        "text": "[user]\n"
+      }
+    },
+    "max_tokens_includes_all_framing": true,
+    "prompt": "system? (user assistant)* user; append assistant header only",
+    "span_order": "absolute half-open [start,end); bos, header, content, eos",
+    "special_ids": {
+      "bos": 257,
+      "eos": 258,
+      "pad": 256
+    },
+    "tokenizer_merges_sha256": "6622f5568fe3dc305d95db08fdb4156038651f13e21954ea002277e7e4fcea81",
+    "version": 1,
+    "vocab_size": 768
+  },
+  "tokenizer_sha256": "0da3c56f7b1f6990a00a3b5a0eb016caaca6052ccf47f273b4f6a087be7308a1"
+}

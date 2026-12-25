@@ -1,0 +1,19 @@
+{
+  "byte_identical_files": 10,
+  "chapter": 39,
+  "excluded": "timings/RSS and prior independent evaluator replay; no cross-platform guarantee",
+  "scope": "fresh baseline; full SFT and DPO retraining from frozen CH38; CPU FP32 same runtime",
+  "sha256": {
+    "baseline_evaluation.json": "b09b640eff32191601c796b38115e38ed8abec0bc727629249abfec9a9a3498b",
+    "ch39_audit.json": "076f44094136395c9c9d7bb988cef09b9981261a85a16ef135869960633bce8c",
+    "ch39_data_audit.json": "6efb3672864fb669036f94bfb92eedbf76eb9798bf84aa786a198bca43e0f1fa",
+    "comparison.csv": "e4e525c67ad6dd3e2d77e08cab33c2f92f8956ebc73a3dd65cc00821e4556856",
+    "comparison.json": "d9917d4479d197cc03b95314e7399a9fe76f42a8c79fd2d7a088de7463501ce9",
+    "dpo.ckpt": "776e9a9069ebe6a4c2025eed58be698a8460a995f12d31b989c1346523873061",
+    "dpo_evaluation.json": "4af587092379298026c25c434d00715ee2e39c58fa9722b27c9d33ef284a62e4",
+    "sft.ckpt": "bf39df5858eaae76ac1dc72b5823ad03772d988e58a070ac4f132080dca63a04",
+    "sft_evaluation.json": "1c827bb2c7036ec454ff73a4e8edfebe1c2d500cbde2cd9a4635682bddde3d8a",
+    "training_report.json": "38f28e7a8844271ee23cc4565e820aa47e17364f84548e127c29a0c16929d203"
+  },
+  "status": "PASS"
+}

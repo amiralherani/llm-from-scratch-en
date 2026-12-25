@@ -1,0 +1,120 @@
+{
+  "files": {
+    "test": {
+      "fingerprint": "0ca5ea8ff6c0e72b1f7ff9c63da16e59af33b2e4a04447126e9ca0402af1977e",
+      "sha256": "f4f0a24c2bd87b99a0913de1aff4e9552e758bf7f5cb865f58f9c6d1ddf712d9"
+    },
+    "train": {
+      "fingerprint": "20f6a3de25cb746753b130416f92705372f3d70a1186359a39bc0cd579573dc7",
+      "sha256": "ad445a2d07e8212d243ecb1034ff6751206d914ec0ea08976487e62dfce598f1"
+    },
+    "val": {
+      "fingerprint": "de49883d1191e45c193d2e3469733ed3ff568465200a9789947c47fd5e702119",
+      "sha256": "7ab243826edabb4cdf3f3a3754119ed126eb1c8416eba570bc5cdc95f5d9be30"
+    }
+  },
+  "format": "arabic_llm.rlvr_data",
+  "validation": {
+    "arithmetic_key_overlap_across_groups": 0,
+    "ch24_dataset_fingerprint": "77f0e4850edd503545e911ff3a32b5640178fa9bd9b89cb95bf14587b6205c19",
+    "ch26_dataset_fingerprint": "b7a9afc0572ffe7f78ff3be345fbc7cc244acfb1fde0f54a2d11bf699e6b1355",
+    "cross_split_group_overlap": 0,
+    "group_assignments": {
+      "ch27-g01-add": "train",
+      "ch27-g02-add": "train",
+      "ch27-g03-add": "train",
+      "ch27-g04-sub": "train",
+      "ch27-g05-sub": "train",
+      "ch27-g06-sub": "train",
+      "ch27-g07-mul": "train",
+      "ch27-g08-mul": "train",
+      "ch27-g09-mul": "train",
+      "ch27-g10-exact_div": "train",
+      "ch27-g11-exact_div": "train",
+      "ch27-g12-exact_div": "train",
+      "ch27-g13-add": "val",
+      "ch27-g14-sub": "val",
+      "ch27-g15-mul": "val",
+      "ch27-g16-exact_div": "val",
+      "ch27-g17-add": "test",
+      "ch27-g18-sub": "test",
+      "ch27-g19-mul": "test",
+      "ch27-g20-exact_div": "test"
+    },
+    "groups": 20,
+    "normalized_user_prompt_overlap": 0,
+    "prior_exact_user_prompt_overlap": 0,
+    "records": 40,
+    "semantic_independence_proven": false,
+    "splits": {
+      "test": {
+        "expected_answer_counts": {
+          "-2": 2,
+          "4": 2,
+          "5": 2,
+          "6": 2
+        },
+        "groups": 4,
+        "languages": {
+          "ar": 4,
+          "en": 4
+        },
+        "operations": {
+          "add": 2,
+          "exact_div": 2,
+          "mul": 2,
+          "sub": 2
+        },
+        "records": 8
+      },
+      "train": {
+        "expected_answer_counts": {
+          "-3": 2,
+          "0": 2,
+          "13": 2,
+          "2": 2,
+          "3": 4,
+          "6": 2,
+          "7": 4,
+          "8": 2,
+          "9": 4
+        },
+        "groups": 12,
+        "languages": {
+          "ar": 12,
+          "en": 12
+        },
+        "operations": {
+          "add": 6,
+          "exact_div": 6,
+          "mul": 6,
+          "sub": 6
+        },
+        "records": 24
+      },
+      "val": {
+        "expected_answer_counts": {
+          "4": 2,
+          "6": 2,
+          "7": 2,
+          "8": 2
+        },
+        "groups": 4,
+        "languages": {
+          "ar": 4,
+          "en": 4
+        },
+        "operations": {
+          "add": 2,
+          "exact_div": 2,
+          "mul": 2,
+          "sub": 2
+        },
+        "records": 8
+      }
+    },
+    "unique_arithmetic_keys": 20,
+    "unique_normalized_user_prompts": 40
+  },
+  "version": 1
+}

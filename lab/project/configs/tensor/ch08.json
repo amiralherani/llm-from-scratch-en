@@ -1,0 +1,29 @@
+{
+  "format": "arabic_llm.causal_mha_experiment",
+  "version": 1,
+  "chapter": "CH08",
+  "purpose": "causal_multi_head_self_attention_forward_backward_and_frozen_train_integration",
+  "device": "cpu",
+  "torch_threads": 1,
+  "seed": 2026,
+  "embedding_dim": 64,
+  "num_heads": 4,
+  "eps": 1e-5,
+  "actual_vocab_size": 768,
+  "max_context": 128,
+  "batch_size": 4,
+  "embedding_init_std": 0.02,
+  "tokenizer_sha256": "0da3c56f7b1f6990a00a3b5a0eb016caaca6052ccf47f273b4f6a087be7308a1",
+  "data_contract_sha256": "c2ec6bf14083aa42b80bb01e0a058d51bc1cd44249d4617506fb09e5ce2953a7",
+  "train_split_sha256": "1c13ae907d5fddf900b63cc1eec81563329bb20108e20aebb9968e0917733f31",
+  "parity_shapes": {"q": [3, 2, 5, 4], "k": [3, 2, 5, 4], "v": [3, 2, 5, 3]},
+  "mha_parity_shape": [3, 5, 8],
+  "mha_parity_heads": 2,
+  "parity_tolerances": {
+    "float64": {"atol": 1e-10, "rtol": 1e-9},
+    "float32": {"atol": 2e-6, "rtol": 2e-5}
+  },
+  "real_probe_tolerances": {"atol": 2e-6, "rtol": 2e-5},
+  "prefix_probe_future_index": 8,
+  "evaluation_policy": "train_first_batch_only; validation_and_test_not_encoded_or_evaluated_in_CH08"
+}

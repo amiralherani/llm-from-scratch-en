@@ -1,0 +1,21 @@
+{
+  "cached_positions": 172,
+  "chapter": 37,
+  "documents": 40,
+  "full_prefix_positions": 403,
+  "greedy_decisions": 25,
+  "groups": 20,
+  "limitations": "Independent stdlib ledger/BPE/byte audit; no model forward, optimizer replay or quality benchmark.",
+  "model_parameter_bytes": 525568,
+  "model_sha256": "af3cdfd0699d3118d3e2e10fd06193f85d2443cfd071a6682ad5f06da0911c2f",
+  "optimizer_moment_elements_each": 131392,
+  "reserved_test_encoded": 0,
+  "serving_rows": 6,
+  "status": "PASS",
+  "tensor_members_verified": 61,
+  "train_only_bpe_merges_verified": 253,
+  "train_targets": 3072,
+  "trained_targets": 6144,
+  "updates": 14,
+  "val_targets": 725
+}

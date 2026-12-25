@@ -1,0 +1,2312 @@
+{
+  "base": {
+    "checkpoint_sha256": "32c5643f9d0b965ec8e85c1750f2140887e9b67f1db750c0f810fee287104a02",
+    "model_config_sha256": "70eb31554ef859f90671436335f4234e27a9742ff9c2d9a4959d9838a1783500",
+    "model_sha256": "02785319faa3a3d2f5d65a3b2912e81f4f97f2caf373db4dae379efe6f13525d",
+    "training_report_sha256": "8b3f7281960c67f272c35c7e20f74c2215b9b5b6d008717fd22f06ebb80c52ea"
+  },
+  "chapter": 39,
+  "data": {
+    "config_sha256": "74737fd961057846db51dd96aecda551f211b16fd038f26ce6562f218c6488ee",
+    "manifest_sha256": "b5ec813050c98019eab537e2e8f8598d166ca13b0d07b4a9d9c68049395446fd",
+    "tokenizer_sha256": "fa29e9afd886a669a9576c88a9c6cc5c82b1d93d2720b35f4f14318824b3df4c",
+    "train_and_val_only": true
+  },
+  "evaluation_protocol_sha256": "de2256f96602f26a4aad288a52df4a89ec24f75b32f8c8e6d41bc405f5ad04de",
+  "geometry": {
+    "activation": "swiglu",
+    "attention": "causal_gqa",
+    "binding_mode": "frozen",
+    "context_length": 256,
+    "d_model": 128,
+    "ffn_hidden_dim": 384,
+    "head_dim": 32,
+    "linear_bias": false,
+    "n_kv_heads": 2,
+    "n_layers": 4,
+    "n_q_heads": 4,
+    "norm": "pre_rmsnorm_with_final_rmsnorm",
+    "position": "rope",
+    "profile": "ch38_practical_cpu",
+    "tie_embeddings": true,
+    "tokenizer_sha256": "fa29e9afd886a669a9576c88a9c6cc5c82b1d93d2720b35f4f14318824b3df4c",
+    "vocab_size": 1024
+  },
+  "hyperparameters": {
+    "dpo": {
+      "accumulation_steps": 2,
+      "batch_size": 2,
+      "beta": 0.15,
+      "epochs": 4,
+      "max_grad_norm": 0.5,
+      "min_lr": 1.5e-05,
+      "order_seed": 3904,
+      "peak_lr": 0.00015,
+      "seed": 3903,
+      "warmup_steps": 3
+    },
+    "sft": {
+      "accumulation_steps": 2,
+      "batch_size": 2,
+      "epochs": 6,
+      "max_grad_norm": 1.0,
+      "min_lr": 8e-05,
+      "order_seed": 3902,
+      "peak_lr": 0.0008,
+      "seed": 3901,
+      "warmup_steps": 5
+    }
+  },
+  "optimizer": {
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "fresh_for_each_stage": true,
+    "name": "ReferenceAdamW",
+    "weight_decay": 0.01
+  },
+  "plans": {
+    "dpo": {
+      "data_plan": [
+        {
+          "epoch": 1,
+          "windows": [
+            {
+              "chosen_targets": 104,
+              "microbatch_record_ids": [
+                [
+                  "ch39-box-label-en-pref",
+                  "ch39-add-request-en-pref"
+                ],
+                [
+                  "ch39-mul-request-ar-pref",
+                  "ch39-receipt-count-en-pref"
+                ]
+              ],
+              "pairs": 4,
+              "rejected_targets": 104,
+              "window": 1
+            },
+            {
+              "chosen_targets": 9,
+              "microbatch_record_ids": [
+                [
+                  "ch39-locker-id-en-pref",
+                  "ch39-lower-word-en-pref"
+                ],
+                [
+                  "ch39-divide-simple-en-pref",
+                  "ch39-route-name-en-pref"
+                ]
+              ],
+              "pairs": 4,
+              "rejected_targets": 10,
+              "window": 2
+            },
+            {
+              "chosen_targets": 11,
+              "microbatch_record_ids": [
+                [
+                  "ch39-lower-word-ar-pref",
+                  "ch39-echo-code-ar-pref"
+                ],
+                [
+                  "ch39-sum-simple-ar-pref",
+                  "ch39-receipt-count-ar-pref"
+                ]
+              ],
+              "pairs": 4,
+              "rejected_targets": 12,
+              "window": 3
+            },
+            {
+              "chosen_targets": 13,
+              "microbatch_record_ids": [
+                [
+                  "ch39-sum-simple-en-pref",
+                  "ch39-square-en-pref"
+                ],
+                [
+                  "ch39-upper-word-ar-pref",
+                  "ch39-subtract-simple-ar-pref"
+                ]
+              ],
+              "pairs": 4,
+              "rejected_targets": 14,
+              "window": 4
+            },
+            {
+              "chosen_targets": 59,
+              "microbatch_record_ids": [
+                [
+                  "ch39-lookup-red-ar-pref",
+                  "ch39-ordered-label-ar-pref"
+                ],
+                [
+                  "ch39-single-letter-en-pref",
+                  "ch39-route-name-ar-pref"
+                ]
+              ],
+              "pairs": 4,
+              "rejected_targets": 60,
+              "window": 5
+            },
+            {
+              "chosen_targets": 13,
+              "microbatch_record_ids": [
+                [
+                  "ch39-subtract-simple-en-pref",
+                  "ch39-upper-word-en-pref"
+                ],
+                [
+                  "ch39-multiply-simple-en-pref",
+                  "ch39-echo-code-en-pref"
+                ]
+              ],
+              "pairs": 4,
+              "rejected_targets": 14,
+              "window": 6
+            },
+            {
+              "chosen_targets": 58,
+              "microbatch_record_ids": [
+                [
+                  "ch39-add-negative-ar-pref",
+                  "ch39-multiply-simple-ar-pref"
+                ],
+                [
+                  "ch39-single-letter-ar-pref",
+                  "ch39-divide-simple-ar-pref"
+                ]
+              ],
+              "pairs": 4,
+              "rejected_targets": 57,
+              "window": 7
+            },
+            {
+              "chosen_targets": 105,
+              "microbatch_record_ids": [
+                [
+                  "ch39-mul-zero-ar-pref",
+                  "ch39-square-ar-pref"
+                ],
+                [
+                  "ch39-ordered-label-en-pref",
+                  "ch39-add-request-ar-pref"
+                ]
+              ],
+              "pairs": 4,
+              "rejected_targets": 104,
+              "window": 8
+            },
+            {
+              "chosen_targets": 152,
+              "microbatch_record_ids": [
+                [
+                  "ch39-add-negative-en-pref",
+                  "ch39-mul-request-en-pref"
+                ],
+                [
+                  "ch39-sample-label-ar-pref",
+                  "ch39-mul-zero-en-pref"
+                ]
+              ],
+              "pairs": 4,
+              "rejected_targets": 152,
+              "window": 9
+            },
+            {
+              "chosen_targets": 60,
+              "microbatch_record_ids": [
+                [
+                  "ch39-lookup-red-en-pref",
+                  "ch39-sample-label-en-pref"
+                ],
+                [
+                  "ch39-locker-id-ar-pref",
+                  "ch39-box-label-ar-pref"
+                ]
+              ],
+              "pairs": 4,
+              "rejected_targets": 61,
+              "window": 10
+            }
+          ]
+        },
+        {
+          "epoch": 2,
+          "windows": [
+            {
+              "chosen_targets": 58,
+              "microbatch_record_ids": [
+                [
+                  "ch39-add-request-ar-pref",
+                  "ch39-locker-id-ar-pref"
+                ],
+                [
+                  "ch39-echo-code-ar-pref",
+                  "ch39-sample-label-ar-pref"
+                ]
+              ],
+              "pairs": 4,
+              "rejected_targets": 57,
+              "window": 1
+            },
+            {
+              "chosen_targets": 59,
+              "microbatch_record_ids": [
+                [
+                  "ch39-single-letter-en-pref",
+                  "ch39-subtract-simple-ar-pref"
+                ],
+                [
+                  "ch39-ordered-label-ar-pref",
+                  "ch39-add-negative-ar-pref"
+                ]
+              ],
+              "pairs": 4,
+              "rejected_targets": 58,
+              "window": 2
+            },
+            {
+              "chosen_targets": 58,
+              "microbatch_record_ids": [
+                [
+                  "ch39-echo-code-en-pref",
+                  "ch39-upper-word-en-pref"
+                ],
+                [
+                  "ch39-single-letter-ar-pref",
+                  "ch39-mul-zero-ar-pref"
+                ]
+              ],
+              "pairs": 4,
+              "rejected_targets": 59,
+              "window": 3
+            },
+            {
+              "chosen_targets": 59,
+              "microbatch_record_ids": [
+                [
+                  "ch39-add-request-en-pref",
+                  "ch39-box-label-en-pref"
+                ],
+                [
+                  "ch39-square-en-pref",
+                  "ch39-sample-label-en-pref"
+                ]
+              ],
+              "pairs": 4,
+              "rejected_targets": 58,
+              "window": 4
+            },
+            {
+              "chosen_targets": 103,
+              "microbatch_record_ids": [
+                [
+                  "ch39-mul-zero-en-pref",
+                  "ch39-multiply-simple-en-pref"
+                ],
+                [
+                  "ch39-mul-request-ar-pref",
+                  "ch39-locker-id-en-pref"
+                ]
+              ],
+              "pairs": 4,
+              "rejected_targets": 104,
+              "window": 5
+            },
+            {
+              "chosen_targets": 12,
+              "microbatch_record_ids": [
+                [
+                  "ch39-sum-simple-ar-pref",
+                  "ch39-divide-simple-en-pref"
+                ],
+                [
+                  "ch39-subtract-simple-en-pref",
+                  "ch39-upper-word-ar-pref"
+                ]
+              ],
+              "pairs": 4,
+              "rejected_targets": 13,
+              "window": 6
+            },
+            {
+              "chosen_targets": 155,
+              "microbatch_record_ids": [
+                [
+                  "ch39-lookup-red-ar-pref",
+                  "ch39-add-negative-en-pref"
+                ],
+                [
+                  "ch39-box-label-ar-pref",
+                  "ch39-mul-request-en-pref"
+                ]
+              ],
+              "pairs": 4,
+              "rejected_targets": 156,
+              "window": 7
+            },
+            {
+              "chosen_targets": 59,
+              "microbatch_record_ids": [
+                [
+                  "ch39-route-name-ar-pref",
+                  "ch39-lookup-red-en-pref"
+                ],
+                [
+                  "ch39-divide-simple-ar-pref",
+                  "ch39-sum-simple-en-pref"
+                ]
+              ],
+              "pairs": 4,
+              "rejected_targets": 60,
+              "window": 8
+            },
+            {
+              "chosen_targets": 11,
+              "microbatch_record_ids": [
+                [
+                  "ch39-route-name-en-pref",
+                  "ch39-lower-word-ar-pref"
+                ],
+                [
+                  "ch39-square-ar-pref",
+                  "ch39-ordered-label-en-pref"
+                ]
+              ],
+              "pairs": 4,
+              "rejected_targets": 12,
+              "window": 9
+            },
+            {
+              "chosen_targets": 10,
+              "microbatch_record_ids": [
+                [
+                  "ch39-lower-word-en-pref",
+                  "ch39-receipt-count-en-pref"
+                ],
+                [
+                  "ch39-multiply-simple-ar-pref",
+                  "ch39-receipt-count-ar-pref"
+                ]
+              ],
+              "pairs": 4,
+              "rejected_targets": 11,
+              "window": 10
+            }
+          ]
+        },
+        {
+          "epoch": 3,
+          "windows": [
+            {
+              "chosen_targets": 108,
+              "microbatch_record_ids": [
+                [
+                  "ch39-divide-simple-ar-pref",
+                  "ch39-add-negative-ar-pref"
+                ],
+                [
+                  "ch39-lookup-red-ar-pref",
+                  "ch39-sum-simple-en-pref"
+                ]
+              ],
+              "pairs": 4,
+              "rejected_targets": 108,
+              "window": 1
+            },
+            {
+              "chosen_targets": 11,
+              "microbatch_record_ids": [
+                [
+                  "ch39-box-label-ar-pref",
+                  "ch39-divide-simple-en-pref"
+                ],
+                [
+                  "ch39-multiply-simple-ar-pref",
+                  "ch39-sample-label-en-pref"
+                ]
+              ],
+              "pairs": 4,
+              "rejected_targets": 11,
+              "window": 2
+            },
+            {
+              "chosen_targets": 59,
+              "microbatch_record_ids": [
+                [
+                  "ch39-box-label-en-pref",
+                  "ch39-add-request-ar-pref"
+                ],
+                [
+                  "ch39-square-en-pref",
+                  "ch39-lower-word-en-pref"
+                ]
+              ],
+              "pairs": 4,
+              "rejected_targets": 59,
+              "window": 3
+            },
+            {
+              "chosen_targets": 58,
+              "microbatch_record_ids": [
+                [
+                  "ch39-subtract-simple-ar-pref",
+                  "ch39-mul-zero-ar-pref"
+                ],
+                [
+                  "ch39-ordered-label-ar-pref",
+                  "ch39-subtract-simple-en-pref"
+                ]
+              ],
+              "pairs": 4,
+              "rejected_targets": 58,
+              "window": 4
+            },
+            {
+              "chosen_targets": 12,
+              "microbatch_record_ids": [
+                [
+                  "ch39-route-name-en-pref",
+                  "ch39-lower-word-ar-pref"
+                ],
+                [
+                  "ch39-sum-simple-ar-pref",
+                  "ch39-upper-word-ar-pref"
+                ]
+              ],
+              "pairs": 4,
+              "rejected_targets": 14,
+              "window": 5
+            },
+            {
+              "chosen_targets": 103,
+              "microbatch_record_ids": [
+                [
+                  "ch39-mul-request-ar-pref",
+                  "ch39-single-letter-ar-pref"
+                ],
+                [
+                  "ch39-single-letter-en-pref",
+                  "ch39-add-request-en-pref"
+                ]
+              ],
+              "pairs": 4,
+              "rejected_targets": 103,
+              "window": 6
+            },
+            {
+              "chosen_targets": 106,
+              "microbatch_record_ids": [
+                [
+                  "ch39-echo-code-ar-pref",
+                  "ch39-locker-id-en-pref"
+                ],
+                [
+                  "ch39-mul-zero-en-pref",
+                  "ch39-lookup-red-en-pref"
+                ]
+              ],
+              "pairs": 4,
+              "rejected_targets": 107,
+              "window": 7
+            },
+            {
+              "chosen_targets": 10,
+              "microbatch_record_ids": [
+                [
+                  "ch39-ordered-label-en-pref",
+                  "ch39-receipt-count-ar-pref"
+                ],
+                [
+                  "ch39-square-ar-pref",
+                  "ch39-receipt-count-en-pref"
+                ]
+              ],
+              "pairs": 4,
+              "rejected_targets": 10,
+              "window": 8
+            },
+            {
+              "chosen_targets": 59,
+              "microbatch_record_ids": [
+                [
+                  "ch39-sample-label-ar-pref",
+                  "ch39-mul-request-en-pref"
+                ],
+                [
+                  "ch39-upper-word-en-pref",
+                  "ch39-multiply-simple-en-pref"
+                ]
+              ],
+              "pairs": 4,
+              "rejected_targets": 61,
+              "window": 9
+            },
+            {
+              "chosen_targets": 58,
+              "microbatch_record_ids": [
+                [
+                  "ch39-locker-id-ar-pref",
+                  "ch39-echo-code-en-pref"
+                ],
+                [
+                  "ch39-add-negative-en-pref",
+                  "ch39-route-name-ar-pref"
+                ]
+              ],
+              "pairs": 4,
+              "rejected_targets": 57,
+              "window": 10
+            }
+          ]
+        },
+        {
+          "epoch": 4,
+          "windows": [
+            {
+              "chosen_targets": 11,
+              "microbatch_record_ids": [
+                [
+                  "ch39-sum-simple-en-pref",
+                  "ch39-ordered-label-en-pref"
+                ],
+                [
+                  "ch39-divide-simple-en-pref",
+                  "ch39-square-ar-pref"
+                ]
+              ],
+              "pairs": 4,
+              "rejected_targets": 11,
+              "window": 1
+            },
+            {
+              "chosen_targets": 106,
+              "microbatch_record_ids": [
+                [
+                  "ch39-mul-request-en-pref",
+                  "ch39-add-negative-ar-pref"
+                ],
+                [
+                  "ch39-subtract-simple-en-pref",
+                  "ch39-lower-word-en-pref"
+                ]
+              ],
+              "pairs": 4,
+              "rejected_targets": 107,
+              "window": 2
+            },
+            {
+              "chosen_targets": 13,
+              "microbatch_record_ids": [
+                [
+                  "ch39-upper-word-en-pref",
+                  "ch39-sample-label-ar-pref"
+                ],
+                [
+                  "ch39-lower-word-ar-pref",
+                  "ch39-box-label-ar-pref"
+                ]
+              ],
+              "pairs": 4,
+              "rejected_targets": 15,
+              "window": 3
+            },
+            {
+              "chosen_targets": 11,
+              "microbatch_record_ids": [
+                [
+                  "ch39-sum-simple-ar-pref",
+                  "ch39-upper-word-ar-pref"
+                ],
+                [
+                  "ch39-route-name-en-pref",
+                  "ch39-locker-id-ar-pref"
+                ]
+              ],
+              "pairs": 4,
+              "rejected_targets": 12,
+              "window": 4
+            },
+            {
+              "chosen_targets": 56,
+              "microbatch_record_ids": [
+                [
+                  "ch39-echo-code-ar-pref",
+                  "ch39-divide-simple-ar-pref"
+                ],
+                [
+                  "ch39-single-letter-ar-pref",
+                  "ch39-mul-request-ar-pref"
+                ]
+              ],
+              "pairs": 4,
+              "rejected_targets": 57,
+              "window": 5
+            },
+            {
+              "chosen_targets": 104,
+              "microbatch_record_ids": [
+                [
+                  "ch39-route-name-ar-pref",
+                  "ch39-add-request-ar-pref"
+                ],
+                [
+                  "ch39-mul-zero-ar-pref",
+                  "ch39-ordered-label-ar-pref"
+                ]
+              ],
+              "pairs": 4,
+              "rejected_targets": 103,
+              "window": 6
+            },
+            {
+              "chosen_targets": 57,
+              "microbatch_record_ids": [
+                [
+                  "ch39-add-negative-en-pref",
+                  "ch39-locker-id-en-pref"
+                ],
+                [
+                  "ch39-receipt-count-ar-pref",
+                  "ch39-single-letter-en-pref"
+                ]
+              ],
+              "pairs": 4,
+              "rejected_targets": 56,
+              "window": 7
+            },
+            {
+              "chosen_targets": 154,
+              "microbatch_record_ids": [
+                [
+                  "ch39-subtract-simple-ar-pref",
+                  "ch39-lookup-red-ar-pref"
+                ],
+                [
+                  "ch39-add-request-en-pref",
+                  "ch39-mul-zero-en-pref"
+                ]
+              ],
+              "pairs": 4,
+              "rejected_targets": 154,
+              "window": 8
+            },
+            {
+              "chosen_targets": 11,
+              "microbatch_record_ids": [
+                [
+                  "ch39-receipt-count-en-pref",
+                  "ch39-sample-label-en-pref"
+                ],
+                [
+                  "ch39-echo-code-en-pref",
+                  "ch39-square-en-pref"
+                ]
+              ],
+              "pairs": 4,
+              "rejected_targets": 11,
+              "window": 9
+            },
+            {
+              "chosen_targets": 61,
+              "microbatch_record_ids": [
+                [
+                  "ch39-multiply-simple-ar-pref",
+                  "ch39-box-label-en-pref"
+                ],
+                [
+                  "ch39-multiply-simple-en-pref",
+                  "ch39-lookup-red-en-pref"
+                ]
+              ],
+              "pairs": 4,
+              "rejected_targets": 62,
+              "window": 10
+            }
+          ]
+        }
+      ],
+      "dataset_fingerprint": "f08d19a27d893dda23e4111659e027ac83aa282738fa7e16848c0d59736ca6ec",
+      "observation_per_pass": {
+        "train": {
+          "chosen_targets": 584,
+          "pairs": 40,
+          "rejected_targets": 588
+        },
+        "val": {
+          "chosen_targets": 116,
+          "pairs": 8,
+          "rejected_targets": 114
+        }
+      },
+      "plan_sha256": "73154732f1b26b49dd1ca4dcc66b1f6747cf0f706e9b96d73baa6f2ec36b969d",
+      "planned_updates": 40,
+      "record_counts": {
+        "train": 40,
+        "val": 8
+      }
+    },
+    "sft": {
+      "data_plan": [
+        {
+          "epoch": 1,
+          "windows": [
+            {
+              "assistant_targets": 11,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-square-en",
+                  "ch39-office-floor-ar"
+                ],
+                [
+                  "ch39-double-en",
+                  "ch39-box-label-en"
+                ]
+              ],
+              "valid_targets": 261,
+              "window": 1
+            },
+            {
+              "assistant_targets": 105,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-add-pair-en",
+                  "ch39-mul-pair-en"
+                ],
+                [
+                  "ch39-divide-simple-en",
+                  "ch39-office-floor-en"
+                ]
+              ],
+              "valid_targets": 427,
+              "window": 2
+            },
+            {
+              "assistant_targets": 61,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-upper-word-ar",
+                  "ch39-lower-word-en"
+                ],
+                [
+                  "ch39-square-ar",
+                  "ch39-add-negative-en"
+                ]
+              ],
+              "valid_targets": 313,
+              "window": 3
+            },
+            {
+              "assistant_targets": 60,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-sum-three-ar",
+                  "ch39-lamp-state-ar"
+                ],
+                [
+                  "ch39-ordered-label-ar",
+                  "ch39-lookup-red-en"
+                ]
+              ],
+              "valid_targets": 320,
+              "window": 4
+            },
+            {
+              "assistant_targets": 10,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-route-name-ar",
+                  "ch39-single-letter-ar"
+                ],
+                [
+                  "ch39-sample-label-ar",
+                  "ch39-multiply-simple-ar"
+                ]
+              ],
+              "valid_targets": 257,
+              "window": 5
+            },
+            {
+              "assistant_targets": 56,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-lamp-state-en",
+                  "ch39-shelf-id-en"
+                ],
+                [
+                  "ch39-mul-request-en",
+                  "ch39-double-ar"
+                ]
+              ],
+              "valid_targets": 349,
+              "window": 6
+            },
+            {
+              "assistant_targets": 10,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-prefix-code-ar",
+                  "ch39-locker-id-ar"
+                ],
+                [
+                  "ch39-divide-simple-ar",
+                  "ch39-prefix-code-en"
+                ]
+              ],
+              "valid_targets": 243,
+              "window": 7
+            },
+            {
+              "assistant_targets": 56,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-add-request-ar",
+                  "ch39-max-list-en"
+                ],
+                [
+                  "ch39-max-list-ar",
+                  "ch39-receipt-count-en"
+                ]
+              ],
+              "valid_targets": 331,
+              "window": 8
+            },
+            {
+              "assistant_targets": 106,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-add-negative-ar",
+                  "ch39-sum-simple-ar"
+                ],
+                [
+                  "ch39-mul-zero-ar",
+                  "ch39-subtract-simple-en"
+                ]
+              ],
+              "valid_targets": 392,
+              "window": 9
+            },
+            {
+              "assistant_targets": 13,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-receipt-count-ar",
+                  "ch39-delimited-code-en"
+                ],
+                [
+                  "ch39-sum-three-en",
+                  "ch39-echo-code-ar"
+                ]
+              ],
+              "valid_targets": 247,
+              "window": 10
+            },
+            {
+              "assistant_targets": 11,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-echo-code-en",
+                  "ch39-single-letter-en"
+                ],
+                [
+                  "ch39-multiply-simple-en",
+                  "ch39-ordered-label-en"
+                ]
+              ],
+              "valid_targets": 243,
+              "window": 11
+            },
+            {
+              "assistant_targets": 59,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-route-name-en",
+                  "ch39-delimited-code-ar"
+                ],
+                [
+                  "ch39-lower-word-ar",
+                  "ch39-mul-zero-en"
+                ]
+              ],
+              "valid_targets": 353,
+              "window": 12
+            },
+            {
+              "assistant_targets": 108,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-subtract-simple-ar",
+                  "ch39-add-request-en"
+                ],
+                [
+                  "ch39-sum-simple-en",
+                  "ch39-lookup-red-ar"
+                ]
+              ],
+              "valid_targets": 393,
+              "window": 13
+            },
+            {
+              "assistant_targets": 59,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-box-label-ar",
+                  "ch39-sample-label-en"
+                ],
+                [
+                  "ch39-upper-word-en",
+                  "ch39-mul-request-ar"
+                ]
+              ],
+              "valid_targets": 359,
+              "window": 14
+            },
+            {
+              "assistant_targets": 105,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-locker-id-en",
+                  "ch39-shelf-id-ar"
+                ],
+                [
+                  "ch39-add-pair-ar",
+                  "ch39-mul-pair-ar"
+                ]
+              ],
+              "valid_targets": 448,
+              "window": 15
+            }
+          ]
+        },
+        {
+          "epoch": 2,
+          "windows": [
+            {
+              "assistant_targets": 11,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-locker-id-en",
+                  "ch39-delimited-code-ar"
+                ],
+                [
+                  "ch39-office-floor-en",
+                  "ch39-lamp-state-ar"
+                ]
+              ],
+              "valid_targets": 298,
+              "window": 1
+            },
+            {
+              "assistant_targets": 56,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-locker-id-ar",
+                  "ch39-mul-request-ar"
+                ],
+                [
+                  "ch39-route-name-ar",
+                  "ch39-subtract-simple-en"
+                ]
+              ],
+              "valid_targets": 355,
+              "window": 2
+            },
+            {
+              "assistant_targets": 10,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-single-letter-en",
+                  "ch39-max-list-ar"
+                ],
+                [
+                  "ch39-multiply-simple-en",
+                  "ch39-echo-code-ar"
+                ]
+              ],
+              "valid_targets": 227,
+              "window": 3
+            },
+            {
+              "assistant_targets": 57,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-square-ar",
+                  "ch39-divide-simple-en"
+                ],
+                [
+                  "ch39-receipt-count-ar",
+                  "ch39-add-request-en"
+                ]
+              ],
+              "valid_targets": 313,
+              "window": 4
+            },
+            {
+              "assistant_targets": 105,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-divide-simple-ar",
+                  "ch39-double-en"
+                ],
+                [
+                  "ch39-add-pair-en",
+                  "ch39-mul-zero-en"
+                ]
+              ],
+              "valid_targets": 388,
+              "window": 5
+            },
+            {
+              "assistant_targets": 108,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-lookup-red-en",
+                  "ch39-multiply-simple-ar"
+                ],
+                [
+                  "ch39-ordered-label-en",
+                  "ch39-add-request-ar"
+                ]
+              ],
+              "valid_targets": 407,
+              "window": 6
+            },
+            {
+              "assistant_targets": 56,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-sum-simple-en",
+                  "ch39-shelf-id-en"
+                ],
+                [
+                  "ch39-mul-zero-ar",
+                  "ch39-lamp-state-en"
+                ]
+              ],
+              "valid_targets": 361,
+              "window": 7
+            },
+            {
+              "assistant_targets": 110,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-double-ar",
+                  "ch39-mul-pair-en"
+                ],
+                [
+                  "ch39-delimited-code-en",
+                  "ch39-lookup-red-ar"
+                ]
+              ],
+              "valid_targets": 406,
+              "window": 8
+            },
+            {
+              "assistant_targets": 61,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-lower-word-ar",
+                  "ch39-add-negative-ar"
+                ],
+                [
+                  "ch39-upper-word-en",
+                  "ch39-prefix-code-ar"
+                ]
+              ],
+              "valid_targets": 326,
+              "window": 9
+            },
+            {
+              "assistant_targets": 12,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-sample-label-ar",
+                  "ch39-box-label-en"
+                ],
+                [
+                  "ch39-ordered-label-ar",
+                  "ch39-subtract-simple-ar"
+                ]
+              ],
+              "valid_targets": 258,
+              "window": 10
+            },
+            {
+              "assistant_targets": 59,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-receipt-count-en",
+                  "ch39-add-pair-ar"
+                ],
+                [
+                  "ch39-sum-three-en",
+                  "ch39-lower-word-en"
+                ]
+              ],
+              "valid_targets": 336,
+              "window": 11
+            },
+            {
+              "assistant_targets": 56,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-max-list-en",
+                  "ch39-single-letter-ar"
+                ],
+                [
+                  "ch39-sum-simple-ar",
+                  "ch39-mul-request-en"
+                ]
+              ],
+              "valid_targets": 292,
+              "window": 12
+            },
+            {
+              "assistant_targets": 60,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-add-negative-en",
+                  "ch39-echo-code-en"
+                ],
+                [
+                  "ch39-sum-three-ar",
+                  "ch39-sample-label-en"
+                ]
+              ],
+              "valid_targets": 335,
+              "window": 13
+            },
+            {
+              "assistant_targets": 11,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-office-floor-ar",
+                  "ch39-prefix-code-en"
+                ],
+                [
+                  "ch39-upper-word-ar",
+                  "ch39-shelf-id-ar"
+                ]
+              ],
+              "valid_targets": 270,
+              "window": 14
+            },
+            {
+              "assistant_targets": 58,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-square-en",
+                  "ch39-box-label-ar"
+                ],
+                [
+                  "ch39-mul-pair-ar",
+                  "ch39-route-name-en"
+                ]
+              ],
+              "valid_targets": 364,
+              "window": 15
+            }
+          ]
+        },
+        {
+          "epoch": 3,
+          "windows": [
+            {
+              "assistant_targets": 63,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-delimited-code-en",
+                  "ch39-delimited-code-ar"
+                ],
+                [
+                  "ch39-double-ar",
+                  "ch39-mul-pair-en"
+                ]
+              ],
+              "valid_targets": 318,
+              "window": 1
+            },
+            {
+              "assistant_targets": 151,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-mul-zero-ar",
+                  "ch39-add-request-ar"
+                ],
+                [
+                  "ch39-single-letter-en",
+                  "ch39-add-request-en"
+                ]
+              ],
+              "valid_targets": 499,
+              "window": 2
+            },
+            {
+              "assistant_targets": 11,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-route-name-ar",
+                  "ch39-sum-three-en"
+                ],
+                [
+                  "ch39-upper-word-en",
+                  "ch39-office-floor-en"
+                ]
+              ],
+              "valid_targets": 273,
+              "window": 3
+            },
+            {
+              "assistant_targets": 11,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-sum-simple-en",
+                  "ch39-route-name-en"
+                ],
+                [
+                  "ch39-multiply-simple-ar",
+                  "ch39-ordered-label-en"
+                ]
+              ],
+              "valid_targets": 252,
+              "window": 4
+            },
+            {
+              "assistant_targets": 59,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-max-list-en",
+                  "ch39-square-en"
+                ],
+                [
+                  "ch39-subtract-simple-en",
+                  "ch39-add-pair-ar"
+                ]
+              ],
+              "valid_targets": 305,
+              "window": 5
+            },
+            {
+              "assistant_targets": 11,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-sum-simple-ar",
+                  "ch39-divide-simple-ar"
+                ],
+                [
+                  "ch39-lower-word-ar",
+                  "ch39-lower-word-en"
+                ]
+              ],
+              "valid_targets": 210,
+              "window": 6
+            },
+            {
+              "assistant_targets": 62,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-subtract-simple-ar",
+                  "ch39-lookup-red-en"
+                ],
+                [
+                  "ch39-multiply-simple-en",
+                  "ch39-upper-word-ar"
+                ]
+              ],
+              "valid_targets": 309,
+              "window": 7
+            },
+            {
+              "assistant_targets": 56,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-max-list-ar",
+                  "ch39-mul-zero-en"
+                ],
+                [
+                  "ch39-echo-code-ar",
+                  "ch39-divide-simple-en"
+                ]
+              ],
+              "valid_targets": 309,
+              "window": 8
+            },
+            {
+              "assistant_targets": 105,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-mul-request-ar",
+                  "ch39-double-en"
+                ],
+                [
+                  "ch39-mul-pair-ar",
+                  "ch39-sample-label-en"
+                ]
+              ],
+              "valid_targets": 417,
+              "window": 9
+            },
+            {
+              "assistant_targets": 11,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-square-ar",
+                  "ch39-locker-id-ar"
+                ],
+                [
+                  "ch39-sum-three-ar",
+                  "ch39-echo-code-en"
+                ]
+              ],
+              "valid_targets": 237,
+              "window": 10
+            },
+            {
+              "assistant_targets": 60,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-box-label-en",
+                  "ch39-box-label-ar"
+                ],
+                [
+                  "ch39-lookup-red-ar",
+                  "ch39-office-floor-ar"
+                ]
+              ],
+              "valid_targets": 385,
+              "window": 11
+            },
+            {
+              "assistant_targets": 9,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-locker-id-en",
+                  "ch39-receipt-count-en"
+                ],
+                [
+                  "ch39-shelf-id-ar",
+                  "ch39-sample-label-ar"
+                ]
+              ],
+              "valid_targets": 307,
+              "window": 12
+            },
+            {
+              "assistant_targets": 108,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-prefix-code-ar",
+                  "ch39-add-negative-en"
+                ],
+                [
+                  "ch39-add-pair-en",
+                  "ch39-prefix-code-en"
+                ]
+              ],
+              "valid_targets": 407,
+              "window": 13
+            },
+            {
+              "assistant_targets": 55,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-receipt-count-ar",
+                  "ch39-shelf-id-en"
+                ],
+                [
+                  "ch39-mul-request-en",
+                  "ch39-lamp-state-ar"
+                ]
+              ],
+              "valid_targets": 368,
+              "window": 14
+            },
+            {
+              "assistant_targets": 58,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-single-letter-ar",
+                  "ch39-lamp-state-en"
+                ],
+                [
+                  "ch39-add-negative-ar",
+                  "ch39-ordered-label-ar"
+                ]
+              ],
+              "valid_targets": 340,
+              "window": 15
+            }
+          ]
+        },
+        {
+          "epoch": 4,
+          "windows": [
+            {
+              "assistant_targets": 12,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-double-en",
+                  "ch39-prefix-code-en"
+                ],
+                [
+                  "ch39-sample-label-en",
+                  "ch39-sum-simple-ar"
+                ]
+              ],
+              "valid_targets": 237,
+              "window": 1
+            },
+            {
+              "assistant_targets": 59,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-receipt-count-ar",
+                  "ch39-lookup-red-ar"
+                ],
+                [
+                  "ch39-route-name-ar",
+                  "ch39-multiply-simple-en"
+                ]
+              ],
+              "valid_targets": 352,
+              "window": 2
+            },
+            {
+              "assistant_targets": 106,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-mul-zero-en",
+                  "ch39-sum-three-en"
+                ],
+                [
+                  "ch39-add-pair-ar",
+                  "ch39-prefix-code-ar"
+                ]
+              ],
+              "valid_targets": 398,
+              "window": 3
+            },
+            {
+              "assistant_targets": 107,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-ordered-label-en",
+                  "ch39-lookup-red-en"
+                ],
+                [
+                  "ch39-single-letter-en",
+                  "ch39-add-request-ar"
+                ]
+              ],
+              "valid_targets": 420,
+              "window": 4
+            },
+            {
+              "assistant_targets": 10,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-echo-code-en",
+                  "ch39-divide-simple-en"
+                ],
+                [
+                  "ch39-locker-id-ar",
+                  "ch39-ordered-label-ar"
+                ]
+              ],
+              "valid_targets": 255,
+              "window": 5
+            },
+            {
+              "assistant_targets": 10,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-route-name-en",
+                  "ch39-locker-id-en"
+                ],
+                [
+                  "ch39-subtract-simple-en",
+                  "ch39-echo-code-ar"
+                ]
+              ],
+              "valid_targets": 284,
+              "window": 6
+            },
+            {
+              "assistant_targets": 103,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-mul-request-en",
+                  "ch39-shelf-id-ar"
+                ],
+                [
+                  "ch39-receipt-count-en",
+                  "ch39-mul-pair-ar"
+                ]
+              ],
+              "valid_targets": 436,
+              "window": 7
+            },
+            {
+              "assistant_targets": 57,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-single-letter-ar",
+                  "ch39-subtract-simple-ar"
+                ],
+                [
+                  "ch39-mul-pair-en",
+                  "ch39-office-floor-ar"
+                ]
+              ],
+              "valid_targets": 326,
+              "window": 8
+            },
+            {
+              "assistant_targets": 59,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-add-pair-en",
+                  "ch39-shelf-id-en"
+                ],
+                [
+                  "ch39-square-en",
+                  "ch39-double-ar"
+                ]
+              ],
+              "valid_targets": 330,
+              "window": 9
+            },
+            {
+              "assistant_targets": 58,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-box-label-en",
+                  "ch39-lower-word-ar"
+                ],
+                [
+                  "ch39-add-request-en",
+                  "ch39-max-list-ar"
+                ]
+              ],
+              "valid_targets": 340,
+              "window": 10
+            },
+            {
+              "assistant_targets": 105,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-divide-simple-ar",
+                  "ch39-add-negative-ar"
+                ],
+                [
+                  "ch39-mul-zero-ar",
+                  "ch39-box-label-ar"
+                ]
+              ],
+              "valid_targets": 416,
+              "window": 11
+            },
+            {
+              "assistant_targets": 11,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-office-floor-en",
+                  "ch39-sample-label-ar"
+                ],
+                [
+                  "ch39-sum-three-ar",
+                  "ch39-sum-simple-en"
+                ]
+              ],
+              "valid_targets": 252,
+              "window": 12
+            },
+            {
+              "assistant_targets": 11,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-lamp-state-ar",
+                  "ch39-lamp-state-en"
+                ],
+                [
+                  "ch39-lower-word-en",
+                  "ch39-upper-word-ar"
+                ]
+              ],
+              "valid_targets": 275,
+              "window": 13
+            },
+            {
+              "assistant_targets": 60,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-square-ar",
+                  "ch39-max-list-en"
+                ],
+                [
+                  "ch39-upper-word-en",
+                  "ch39-add-negative-en"
+                ]
+              ],
+              "valid_targets": 304,
+              "window": 14
+            },
+            {
+              "assistant_targets": 62,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-mul-request-ar",
+                  "ch39-delimited-code-en"
+                ],
+                [
+                  "ch39-multiply-simple-ar",
+                  "ch39-delimited-code-ar"
+                ]
+              ],
+              "valid_targets": 311,
+              "window": 15
+            }
+          ]
+        },
+        {
+          "epoch": 5,
+          "windows": [
+            {
+              "assistant_targets": 9,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-office-floor-en",
+                  "ch39-shelf-id-ar"
+                ],
+                [
+                  "ch39-subtract-simple-en",
+                  "ch39-max-list-ar"
+                ]
+              ],
+              "valid_targets": 260,
+              "window": 1
+            },
+            {
+              "assistant_targets": 57,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-max-list-en",
+                  "ch39-sample-label-ar"
+                ],
+                [
+                  "ch39-mul-pair-ar",
+                  "ch39-office-floor-ar"
+                ]
+              ],
+              "valid_targets": 349,
+              "window": 2
+            },
+            {
+              "assistant_targets": 60,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-ordered-label-ar",
+                  "ch39-add-negative-en"
+                ],
+                [
+                  "ch39-sum-simple-ar",
+                  "ch39-square-en"
+                ]
+              ],
+              "valid_targets": 297,
+              "window": 3
+            },
+            {
+              "assistant_targets": 59,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-double-ar",
+                  "ch39-subtract-simple-ar"
+                ],
+                [
+                  "ch39-multiply-simple-ar",
+                  "ch39-add-request-en"
+                ]
+              ],
+              "valid_targets": 287,
+              "window": 4
+            },
+            {
+              "assistant_targets": 107,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-mul-pair-en",
+                  "ch39-add-pair-ar"
+                ],
+                [
+                  "ch39-echo-code-ar",
+                  "ch39-square-ar"
+                ]
+              ],
+              "valid_targets": 396,
+              "window": 5
+            },
+            {
+              "assistant_targets": 11,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-sum-three-ar",
+                  "ch39-upper-word-en"
+                ],
+                [
+                  "ch39-divide-simple-en",
+                  "ch39-lamp-state-ar"
+                ]
+              ],
+              "valid_targets": 231,
+              "window": 6
+            },
+            {
+              "assistant_targets": 11,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-lamp-state-en",
+                  "ch39-upper-word-ar"
+                ],
+                [
+                  "ch39-locker-id-ar",
+                  "ch39-prefix-code-en"
+                ]
+              ],
+              "valid_targets": 285,
+              "window": 7
+            },
+            {
+              "assistant_targets": 59,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-mul-zero-en",
+                  "ch39-sample-label-en"
+                ],
+                [
+                  "ch39-delimited-code-ar",
+                  "ch39-divide-simple-ar"
+                ]
+              ],
+              "valid_targets": 332,
+              "window": 8
+            },
+            {
+              "assistant_targets": 107,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-mul-zero-ar",
+                  "ch39-lookup-red-ar"
+                ],
+                [
+                  "ch39-sum-simple-en",
+                  "ch39-lower-word-en"
+                ]
+              ],
+              "valid_targets": 406,
+              "window": 9
+            },
+            {
+              "assistant_targets": 58,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-single-letter-en",
+                  "ch39-add-negative-ar"
+                ],
+                [
+                  "ch39-route-name-ar",
+                  "ch39-box-label-ar"
+                ]
+              ],
+              "valid_targets": 369,
+              "window": 10
+            },
+            {
+              "assistant_targets": 61,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-ordered-label-en",
+                  "ch39-lookup-red-en"
+                ],
+                [
+                  "ch39-box-label-en",
+                  "ch39-echo-code-en"
+                ]
+              ],
+              "valid_targets": 355,
+              "window": 11
+            },
+            {
+              "assistant_targets": 59,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-delimited-code-en",
+                  "ch39-mul-request-en"
+                ],
+                [
+                  "ch39-receipt-count-ar",
+                  "ch39-prefix-code-ar"
+                ]
+              ],
+              "valid_targets": 330,
+              "window": 12
+            },
+            {
+              "assistant_targets": 56,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-locker-id-en",
+                  "ch39-receipt-count-en"
+                ],
+                [
+                  "ch39-mul-request-ar",
+                  "ch39-sum-three-en"
+                ]
+              ],
+              "valid_targets": 351,
+              "window": 13
+            },
+            {
+              "assistant_targets": 106,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-add-pair-en",
+                  "ch39-multiply-simple-en"
+                ],
+                [
+                  "ch39-add-request-ar",
+                  "ch39-single-letter-ar"
+                ]
+              ],
+              "valid_targets": 405,
+              "window": 14
+            },
+            {
+              "assistant_targets": 10,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-double-en",
+                  "ch39-route-name-en"
+                ],
+                [
+                  "ch39-lower-word-ar",
+                  "ch39-shelf-id-en"
+                ]
+              ],
+              "valid_targets": 283,
+              "window": 15
+            }
+          ]
+        },
+        {
+          "epoch": 6,
+          "windows": [
+            {
+              "assistant_targets": 8,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-lamp-state-en",
+                  "ch39-receipt-count-ar"
+                ],
+                [
+                  "ch39-max-list-ar",
+                  "ch39-divide-simple-en"
+                ]
+              ],
+              "valid_targets": 254,
+              "window": 1
+            },
+            {
+              "assistant_targets": 8,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-shelf-id-ar",
+                  "ch39-route-name-en"
+                ],
+                [
+                  "ch39-single-letter-en",
+                  "ch39-divide-simple-ar"
+                ]
+              ],
+              "valid_targets": 264,
+              "window": 2
+            },
+            {
+              "assistant_targets": 60,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-sum-simple-en",
+                  "ch39-delimited-code-ar"
+                ],
+                [
+                  "ch39-single-letter-ar",
+                  "ch39-mul-pair-en"
+                ]
+              ],
+              "valid_targets": 316,
+              "window": 3
+            },
+            {
+              "assistant_targets": 58,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-prefix-code-ar",
+                  "ch39-box-label-ar"
+                ],
+                [
+                  "ch39-add-request-en",
+                  "ch39-max-list-en"
+                ]
+              ],
+              "valid_targets": 332,
+              "window": 4
+            },
+            {
+              "assistant_targets": 60,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-add-pair-ar",
+                  "ch39-echo-code-ar"
+                ],
+                [
+                  "ch39-box-label-en",
+                  "ch39-sample-label-en"
+                ]
+              ],
+              "valid_targets": 368,
+              "window": 5
+            },
+            {
+              "assistant_targets": 58,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-mul-pair-ar",
+                  "ch39-sum-simple-ar"
+                ],
+                [
+                  "ch39-sample-label-ar",
+                  "ch39-locker-id-ar"
+                ]
+              ],
+              "valid_targets": 348,
+              "window": 6
+            },
+            {
+              "assistant_targets": 12,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-sum-three-en",
+                  "ch39-double-ar"
+                ],
+                [
+                  "ch39-echo-code-en",
+                  "ch39-lower-word-ar"
+                ]
+              ],
+              "valid_targets": 222,
+              "window": 7
+            },
+            {
+              "assistant_targets": 57,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-office-floor-en",
+                  "ch39-mul-request-ar"
+                ],
+                [
+                  "ch39-lower-word-en",
+                  "ch39-subtract-simple-ar"
+                ]
+              ],
+              "valid_targets": 326,
+              "window": 8
+            },
+            {
+              "assistant_targets": 57,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-office-floor-ar",
+                  "ch39-subtract-simple-en"
+                ],
+                [
+                  "ch39-mul-zero-en",
+                  "ch39-ordered-label-ar"
+                ]
+              ],
+              "valid_targets": 333,
+              "window": 9
+            },
+            {
+              "assistant_targets": 59,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-sum-three-ar",
+                  "ch39-locker-id-en"
+                ],
+                [
+                  "ch39-add-request-ar",
+                  "ch39-upper-word-ar"
+                ]
+              ],
+              "valid_targets": 339,
+              "window": 10
+            },
+            {
+              "assistant_targets": 109,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-square-ar",
+                  "ch39-add-negative-ar"
+                ],
+                [
+                  "ch39-upper-word-en",
+                  "ch39-add-pair-en"
+                ]
+              ],
+              "valid_targets": 402,
+              "window": 11
+            },
+            {
+              "assistant_targets": 105,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-route-name-ar",
+                  "ch39-lookup-red-ar"
+                ],
+                [
+                  "ch39-mul-zero-ar",
+                  "ch39-lamp-state-ar"
+                ]
+              ],
+              "valid_targets": 444,
+              "window": 12
+            },
+            {
+              "assistant_targets": 109,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-lookup-red-en",
+                  "ch39-mul-request-en"
+                ],
+                [
+                  "ch39-delimited-code-en",
+                  "ch39-prefix-code-en"
+                ]
+              ],
+              "valid_targets": 410,
+              "window": 13
+            },
+            {
+              "assistant_targets": 12,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-double-en",
+                  "ch39-square-en"
+                ],
+                [
+                  "ch39-multiply-simple-ar",
+                  "ch39-ordered-label-en"
+                ]
+              ],
+              "valid_targets": 216,
+              "window": 14
+            },
+            {
+              "assistant_targets": 58,
+              "examples": 4,
+              "microbatch_record_ids": [
+                [
+                  "ch39-multiply-simple-en",
+                  "ch39-add-negative-en"
+                ],
+                [
+                  "ch39-receipt-count-en",
+                  "ch39-shelf-id-en"
+                ]
+              ],
+              "valid_targets": 362,
+              "window": 15
+            }
+          ]
+        }
+      ],
+      "dataset_fingerprint": "15c00fe0c641bfad3f446b830d7e85d6aea763127043ce40ec52ab5842f8f7e4",
+      "observation_per_pass": {
+        "train": {
+          "assistant_targets": 830,
+          "examples": 60,
+          "valid_targets": 4936
+        },
+        "val": {
+          "assistant_targets": 228,
+          "examples": 12,
+          "valid_targets": 1092
+        }
+      },
+      "plan_sha256": "7d606eae05b121c80f26e7c4931235a271d898f39723a4230aa8b1925142f1d7",
+      "planned_updates": 90,
+      "record_counts": {
+        "train": 60,
+        "val": 12
+      }
+    }
+  },
+  "policy": "DPO policy and separately frozen reference begin at exact terminal SFT weights; no eval tokenization or score in training; no optimizer resumption",
+  "runtime": {
+    "deterministic_algorithms": true,
+    "device": "cpu",
+    "dtype": "float32",
+    "threads": 1
+  },
+  "selection": "fixed_terminal_epoch_only",
+  "status": "frozen_before_alignment",
+  "template": {
+    "canonical_decode": "strict_utf8_and_reencode_each_payload; exact_header_ids",
+    "complete": "system? (user assistant)+",
+    "format": "arabic_llm.chat_template",
+    "framing": "bos_once; independent_bpe_header; independent_bpe_content; eos_per_completed_message; no_pad",
+    "headers": {
+      "assistant": {
+        "ids": [
+          91,
+          384,
+          361,
+          330,
+          285,
+          116,
+          93,
+          10
+        ],
+        "text": "[assistant]\n"
+      },
+      "system": {
+        "ids": [
+          91,
+          839,
+          793,
+          109,
+          93,
+          10
+        ],
+        "text": "[system]\n"
+      },
+      "user": {
+        "ids": [
+          91,
+          416,
+          280,
+          93,
+          10
+        ],
+        "text": "[user]\n"
+      }
+    },
+    "max_tokens_includes_all_framing": true,
+    "prompt": "system? (user assistant)* user; append assistant header only",
+    "span_order": "absolute half-open [start,end); bos, header, content, eos",
+    "special_ids": {
+      "bos": 257,
+      "eos": 258,
+      "pad": 256
+    },
+    "tokenizer_merges_sha256": "d5849a14dc6b3857d0d3e917e6dfe119529561cf54eb6e73deb6b27c3417a922",
+    "version": 1,
+    "vocab_size": 1024
+  },
+  "template_sha256": "7af85786d058c7b7ca3e5380b4c215ae244cfbfe6fa8deb713424a32f1f2d606",
+  "version": 1
+}

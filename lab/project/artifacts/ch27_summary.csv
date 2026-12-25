@@ -1,0 +1,13 @@
+model,split,method,prompts,attempts,correct,reward_mean,reason_correct,reason_incorrect,reason_malformed,reason_invalid_utf8,reason_incomplete,reason_invalid_tokens,mixed_groups,all_zero_groups,all_one_groups
+base,train,greedy,24,24,0,0.0,0,0,24,0,0,0,0,0,0
+base,train,sample,24,96,0,0.0,0,0,27,2,67,0,0,24,0
+base,val,greedy,8,8,0,0.0,0,0,8,0,0,0,0,0,0
+base,val,sample,8,32,0,0.0,0,0,15,0,17,0,0,8,0
+sft,train,greedy,24,24,0,0.0,0,4,20,0,0,0,0,0,0
+sft,train,sample,24,96,0,0.0,0,2,84,5,5,0,0,24,0
+sft,val,greedy,8,8,0,0.0,0,2,6,0,0,0,0,0,0
+sft,val,sample,8,32,0,0.0,0,1,26,3,2,0,0,8,0
+dpo,train,greedy,24,24,0,0.0,0,0,24,0,0,0,0,0,0
+dpo,train,sample,24,96,0,0.0,0,0,88,3,5,0,0,24,0
+dpo,val,greedy,8,8,0,0.0,0,0,8,0,0,0,0,0,0
+dpo,val,sample,8,32,0,0.0,0,0,30,0,2,0,0,8,0

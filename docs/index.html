@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LLM from Scratch — Dr. Amir Al-Herani</title>
+<meta name="description" content="A university textbook that builds a complete Arabic–English large language model from the first byte to a tuned model released with its own card. The reader wri">
+<meta property="og:title" content="LLM from Scratch — Dr. Amir Al-Herani"><meta property="og:image" content="https://amiralherani.github.io/llm-from-scratch-en/assets/cover_front_en.jpg">
+<link rel="alternate" hreflang="ar" href="https://amiralherani.github.io/llm-from-scratch/">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans+Arabic:wght@400;600;700&family=IBM+Plex+Sans:wght@400;600;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1f2d55;--amber:#d98a26;--paper:#f6f4ef;--card:#fff;--muted:#5a6680;--line:#dfe3ea;--wash:#eef1f6}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:#1d2733;font:400 17px/1.85 "IBM Plex Sans Arabic","IBM Plex Sans",system-ui,sans-serif}
+[lang=ar] body,body[dir=rtl]{font-family:"Noto Naskh Arabic","IBM Plex Sans Arabic",serif;font-size:18px}
+h1,h2,h3,.nav,.btn,.stat b,.eyebrow,th,.chip{font-family:"IBM Plex Sans Arabic","IBM Plex Sans",system-ui,sans-serif}
+a{color:var(--ink)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+header.top{position:sticky;top:0;z-index:5;background:rgba(246,244,239,.93);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.brand{font:700 16px "IBM Plex Sans Arabic",sans-serif;color:var(--ink);text-decoration:none}
+.brand span{font:500 15px "Cormorant Garamond",serif;color:var(--amber);letter-spacing:1px;margin-inline-start:8px}
+.nav a{margin-inline-start:22px;text-decoration:none;font-size:15px;color:var(--muted)}.nav a:hover{color:var(--ink)}
+.nav a.lang{color:var(--amber);font-weight:600}
+.hero{padding:64px 0 48px}.hero .wrap{display:grid;grid-template-columns:1.25fr .75fr;gap:56px;align-items:center}
+.eyebrow{color:var(--amber);font-weight:600;font-size:15px;letter-spacing:.3px}
+.llm{font:700 92px/1 "IBM Plex Sans",sans-serif;color:var(--amber);letter-spacing:4px;margin:14px 0 6px}
+.hero h1{font-size:40px;line-height:1.35;color:var(--ink);margin:6px 0 10px}
+.latin{font:500 21px "Cormorant Garamond",serif;color:var(--muted)}
+[dir=ltr] .latin{font-family:"Noto Naskh Arabic",serif;font-size:19px}
+.sub{font-weight:600;color:var(--ink);font-size:19px;margin:14px 0 6px}
+.lede{color:#36414f;margin:12px 0 26px}
+.btn{display:inline-block;padding:11px 22px;border-radius:8px;background:var(--ink);color:#fff;text-decoration:none;font-weight:600;font-size:15px;margin-inline-end:10px}
+.btn.alt{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.covers{position:relative;height:470px}
+.covers img{position:absolute;width:300px;border-radius:4px;box-shadow:0 18px 40px rgba(31,45,85,.22)}
+.covers .f{inset-inline-start:0;top:0;z-index:2}.covers .b{inset-inline-start:110px;top:44px;opacity:.95}
+.stats{background:var(--ink);color:#fff}.stats .wrap{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;padding-top:26px;padding-bottom:26px}
+.stat b{display:block;font-size:30px;color:var(--amber);line-height:1.2}.stat span{font-size:14px;opacity:.88;line-height:1.5;display:block}
+section{padding:64px 0}section.alt{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+h2{font-size:29px;color:var(--ink);margin:0 0 26px;position:relative;padding-bottom:12px}
+h2:after{content:"";position:absolute;inset-inline-start:0;bottom:0;width:56px;height:3px;background:var(--amber)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:22px 24px}
+section.alt .card{background:var(--paper)}
+.card h3{margin:0 0 8px;font-size:18px;color:var(--ink)}.card p{margin:0;font-size:16px;color:#3b4652}
+.stage{border:1px solid var(--line);border-radius:10px;background:var(--card);margin:0 0 12px;overflow:hidden}
+.stage summary{cursor:pointer;list-style:none;display:grid;grid-template-columns:120px 1fr 1.3fr;gap:16px;padding:16px 22px;align-items:baseline}
+.stage summary::-webkit-details-marker{display:none}
+.stage .rng{font:600 15px "IBM Plex Sans Arabic","IBM Plex Sans",sans-serif;color:var(--amber)}.stage .nm{font:700 18px "IBM Plex Sans Arabic",sans-serif;color:var(--ink)}
+.stage .out{color:var(--muted);font-size:16px}
+.stage ol{margin:0;padding:6px 22px 18px;list-style:none;columns:2;column-gap:36px;border-top:1px solid var(--line)}
+.stage li{padding:6px 0;break-inside:avoid;font-size:16px}.stage li i{font:400 13.5px "IBM Plex Sans Arabic","IBM Plex Sans",sans-serif;color:var(--muted);font-style:normal;margin-inline-end:10px}
+.note{color:var(--muted);font-size:16px;margin-top:16px}
+.figs{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px}
+figure img{width:100%;display:block}figcaption{font-size:14.5px;color:var(--muted);margin-top:10px;line-height:1.7}
+table{width:100%;border-collapse:collapse;font-size:16px}td{padding:11px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+td code{font:500 14px "IBM Plex Mono",monospace;color:var(--ink);white-space:nowrap;direction:ltr;unicode-bidi:isolate}
+pre{direction:ltr;text-align:left;background:#16203d;color:#e8ecf5;border-radius:10px;padding:18px 22px;font:400 14.5px/1.75 "IBM Plex Mono",monospace;overflow:auto}
+.labgrid{display:grid;grid-template-columns:1.6fr .7fr;gap:40px;align-items:start}.labgrid>*,.hero .wrap>*{min-width:0}
+.qr{text-align:center}.qr img{width:190px;background:#fff;padding:12px;border-radius:10px;border:1px solid var(--line)}.qr p{font-size:14px;color:var(--muted)}
+.qr a{font:500 12px "IBM Plex Mono",monospace;direction:ltr;unicode-bidi:isolate}
+.author p{max-width:820px}
+.cite{background:var(--card);border-inline-start:3px solid var(--amber);padding:16px 22px;border-radius:4px}
+footer{padding:30px 0 40px;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+@media(max-width:900px){body{overflow-x:hidden}.hero{padding-top:36px}.hero .wrap,.labgrid{grid-template-columns:1fr}.covers{height:auto;text-align:center}.covers .b{display:none}.covers .f{position:static;width:72%}.wrap{padding:0 20px}pre{font-size:12.5px}td code{white-space:normal;word-break:break-all}.stats .wrap{grid-template-columns:repeat(3,1fr)}.grid3{grid-template-columns:1fr}.figs{grid-template-columns:1fr}.stage summary{grid-template-columns:1fr}.stage ol{columns:1}.nav a:not(.lang){display:none}.llm{font-size:70px}.hero h1{font-size:32px}}
+</style>
+</head>
+<body dir="ltr">
+<header class="top"><div class="wrap"><a class="brand" href="#">Dr. Amir Al-Herani<span>LLM from Scratch</span></a>
+<nav class="nav"><a href="#book">The book</a><a href="#chapters">Chapters</a><a href="#lab">Lab</a><a href="#author">Author</a><a href="#cite">Citation</a><a class="lang" href="https://amiralherani.github.io/llm-from-scratch/">Arabic edition</a></nav></div></header>
+
+<div class="hero" id="book"><div class="wrap">
+<div><div class="eyebrow">English edition · Dar Al-Jundi for Publishing and Distribution</div><div class="llm">LLM</div><h1>from Scratch</h1><div class="sub">Building a Large Language Model, Byte by Byte</div>
+<p class="lede">A university textbook that builds a complete Arabic–English large language model from the first byte to a tuned model released with its own card. The reader writes every piece by hand: the tokenizer, attention, the modern transformer, pretraining on web text, instruction tuning, preference alignment, statistical evaluation, and the generation engine. Every number in the book was actually measured, on two machines.</p>
+<a class="btn" href="https://github.com/amiralherani/llm-from-scratch-en">Repository on GitHub</a><a class="btn alt" href="#lab">Start the lab</a></div>
+<div class="covers"><img class="b" src="assets/cover_back_en.jpg" alt="Back cover"><img class="f" src="assets/cover_front_en.jpg" alt="Front cover"></div>
+</div></div>
+
+<div class="stats"><div class="wrap"><div class="stat"><b>40</b><span>chapters</span></div><div class="stat"><b>457</b><span>pages</span></div><div class="stat"><b>76</b><span>figures</span></div><div class="stat"><b>320</b><span>exercises with answers</span></div><div class="stat"><b>79</b><span>references</span></div><div class="stat"><b>1.25M</b><span>parameters in the final model</span></div></div></div>
+
+<section><div class="wrap"><h2>What sets the book apart</h2><div class="grid3"><div class="card"><h3>Built, not described</h3><p>No ready-made library hides the part under study. We write each component, compare it with PyTorch&#x27;s, and move on only when they agree.</p></div><div class="card"><h3>Every number measured on two machines</h3><p>All examples were run on a cloud server and on an ordinary Windows PC. When the machines disagree, the book says why and learns from the difference.</p></div><div class="card"><h3>Terms first</h3><p>Each chapter opens with its key terms and what they mean, as students will hear them in lectures and read them in papers, and the book ends with a glossary.</p></div><div class="card"><h3>Honest results</h3><p>Measurement plans are written before experiments; real gains are separated from seed noise with significance tests and confidence intervals; what did not work is reported.</p></div><div class="card"><h3>One command rebuilds everything</h3><p>The last chapters assemble a fingerprinted pipeline that rebuilds the final model from raw web text and releases it with a model card and checksums.</p></div><div class="card"><h3>A lab for every chapter</h3><p>Code for every example, a notebook per chapter, and 320 exercises on three levels with answers and programmatic solutions, all in this repository.</p></div></div></div></section>
+
+<section class="alt" id="chapters"><div class="wrap"><h2>The forty chapters</h2><details class="stage" open><summary><span class="rng">1–11</span><span class="nm">From text to a first transformer</span><span class="out">A small, complete model you train and measure</span></summary><ol><li><i>Chapter 1</i>How Does a Computer Read Text?</li><li><i>Chapter 2</i>Data We Can Trust</li><li><i>Chapter 3</i>From IDs to Vectors</li><li><i>Chapter 4</i>A Map of the Model Before We Build It</li><li><i>Chapter 5</i>A First Language Model</li><li><i>Chapter 6</i>Normalization</li><li><i>Chapter 7</i>Attention</li><li><i>Chapter 8</i>Causal Multi-Head Attention</li><li><i>Chapter 9</i>The Feed-Forward Network</li><li><i>Chapter 10</i>A First Complete Transformer</li><li><i>Chapter 11</i>Real Training</li></ol></details><details class="stage"><summary><span class="rng">12–17</span><span class="nm">The modern model</span><span class="out">The components today&#x27;s large models are built from</span></summary><ol><li><i>Chapter 12</i>RMSNorm, and Normalizing Before or After the Sum</li><li><i>Chapter 13</i>Rotary Position Embedding (RoPE)</li><li><i>Chapter 14</i>Grouped-Query Attention (GQA)</li><li><i>Chapter 15</i>The Gated Feed-Forward Network (SwiGLU)</li><li><i>Chapter 16</i>The Complete Modern Model</li><li><i>Chapter 17</i>Fast Attention</li></ol></details><details class="stage"><summary><span class="rng">18–23</span><span class="nm">Pretraining</span><span class="out">A model that learned from Arabic and English web text</span></summary><ol><li><i>Chapter 18</i>The Training Data Engine</li><li><i>Chapter 19</i>The Learning Process</li><li><i>Chapter 20</i>Mixed Precision and Gradient Accumulation</li><li><i>Chapter 21</i>Saving and Resuming Training</li><li><i>Chapter 22</i>Monitoring Training</li><li><i>Chapter 23</i>Full Pretraining from Scratch</li></ol></details><details class="stage"><summary><span class="rng">24–29</span><span class="nm">Post-training</span><span class="out">A model that answers, and a way to tell whether it improved</span></summary><ol><li><i>Chapter 24</i>The Chat Format and Instruction Data</li><li><i>Chapter 25</i>Instruction Tuning</li><li><i>Chapter 26</i>Preference Alignment (DPO)</li><li><i>Chapter 27</i>Verifiable Rewards</li><li><i>Chapter 28</i>GRPO</li><li><i>Chapter 29</i>Post-Training Evaluation</li></ol></details><details class="stage"><summary><span class="rng">30–36</span><span class="nm">Generation and serving</span><span class="out">An engine that generates fast and serves many requests</span></summary><ol><li><i>Chapter 30</i>The Generation Engine</li><li><i>Chapter 31</i>The Key-Value Cache</li><li><i>Chapter 32</i>Quantization</li><li><i>Chapter 33</i>Speculative Decoding</li><li><i>Chapter 34</i>The Evaluation Suite</li><li><i>Chapter 35</i>Tool Calling</li><li><i>Chapter 36</i>The Serving Engine</li></ol></details><details class="stage"><summary><span class="rng">37–40</span><span class="nm">The full pipeline</span><span class="out">A released final model, rebuilt by one command</span></summary><ol><li><i>Chapter 37</i>The Full Pipeline</li><li><i>Chapter 38</i>The Final Pretraining</li><li><i>Chapter 39</i>Comparative Tuning and Evaluation</li><li><i>Chapter 40</i>The Birth of the Final Model</li></ol></details><p class="note">Chapter 40 is followed by two short sections, “What we did not build, and where to start” and “The limits of models, and using them responsibly”, then an appendix on Python, a glossary, and 79 references.</p></div></section>
+
+<section><div class="wrap"><h2>Three ways to read the book</h2><div class="grid3"><div class="card"><h3>The full path</h3><p>Chapters 1 to 40 in order, with each chapter&#x27;s exercises after it.</p></div><div class="card"><h3>The university course</h3><p>A semester of about fourteen weeks: chapters 1–11, 16, 19–25, 30, 34 and 38–40 in class, the rest as self-study.</p></div><div class="card"><h3>The fast path</h3><p>For readers who know Python and neural-network basics: chapters 1, 4, 10, 11, 16, 23, 24, 25, 30, then 37–40.</p></div></div></div></section>
+
+<section class="alt"><div class="wrap"><h2>Figures from the book</h2><div class="figs"><figure><img src="assets/fig-1-2-en.jpg" alt="Figure 1.2: five characters in three layers: the character, its code point, and its UTF-8 bytes. This is where the book begins." loading="lazy"><figcaption>Figure 1.2: five characters in three layers: the character, its code point, and its UTF-8 bytes. This is where the book begins.</figcaption></figure><figure><img src="assets/fig-7-1-en.jpg" alt="Figure 7.1: attention for one position, with numbers small enough to compute by hand." loading="lazy"><figcaption>Figure 7.1: attention for one position, with numbers small enough to compute by hand.</figcaption></figure><figure><img src="assets/fig-38-1-en.jpg" alt="Figure 38.1: the validation loss of the base and the larger model, step by step, in the final pretraining." loading="lazy"><figcaption>Figure 38.1: the validation loss of the base and the larger model, step by step, in the final pretraining.</figcaption></figure><figure><img src="assets/fig-40-1-en.jpg" alt="Figure 40.1: the pipeline&#x27;s stages, and each stage&#x27;s chapter." loading="lazy"><figcaption>Figure 40.1: the pipeline&#x27;s stages, and each stage&#x27;s chapter.</figcaption></figure></div></div></section>
+
+<section id="lab"><div class="wrap"><h2>The companion lab</h2>
+<div class="labgrid"><div><p>This repository holds all the code the book builds. A QR code in the book leads here.</p><table><tr><td><code>lab/chapters/</code></td><td>Each chapter&#x27;s files and notebook, its exercises and answers (EXERCISES_EN.md), and programmatic solutions (solutions.py). The code, comments and messages are in English, and nothing asks you to type an Arabic letter.</td></tr><tr><td><code>lab/project/</code></td><td>The cumulative project: the arabic_llm package that grows chapter by chapter, with its tests and configs.</td></tr><tr><td><code>lab/lab_check.py</code></td><td>Checks that your environment is ready and that each chapter&#x27;s examples reproduce the book.</td></tr><tr><td><code>weights/</code></td><td>The book&#x27;s trained weights, provided only as a convenience, to continue a chapter without waiting for the training before it.</td></tr><tr><td><code>docs/</code></td><td>This website.</td></tr></table><p class="note">Datasets are not stored in the repository; readers download and build them by running the chapters. Code and weights are released under the MIT License.</p>
+<h3>Running it</h3><p>Chapter 1 needs only Python 3.10 or newer. From chapter 3 on, PyTorch is needed; a CPU is enough.</p>
+<pre>git clone https://github.com/amiralherani/llm-from-scratch-en.git
+cd llm-from-scratch-en/lab
+python lab_check.py
+python chapters/ch01/real_text.py</pre></div>
+<div class="qr"><img src="assets/qr_en.svg" alt="QR"><p>This code is printed in the book and leads to the repository.</p><a href="https://github.com/amiralherani/llm-from-scratch-en">github.com/amiralherani/<br>llm-from-scratch-en</a></div></div>
+</div></section>
+
+<section class="alt" id="author"><div class="wrap author"><h2>The author</h2><p>Dr. Amir Al-Herani is the author of the five-part series “Mathematics of Artificial Intelligence and Modern Models”, published by Dar Al-Jundi for Publishing and Distribution in Jerusalem in 2026. This book is its practical companion: what the series builds mathematically, this book builds as working code and as a model that is trained and measured.</p><p><a href="https://amiralherani.github.io/math-ai-labs/">The mathematics series website</a></p></div></section>
+
+<section id="cite"><div class="wrap"><h2>Citing the book</h2><p class="cite">Al-Herani, A. (2026). <i>LLM from Scratch: Building a Large Language Model, Byte by Byte</i> (2nd ed., translated from the Arabic <i>Sina'at al-Namadhij al-Lughawiya al-Kabira min al-Sifr</i>). Jerusalem: Dar Al-Jundi for Publishing and Distribution.</p></div></section>
+
+<footer><div class="wrap">The lab&#x27;s code and weights are released under the MIT License. The text of the book is © 2026 Dar Al-Jundi for Publishing and Distribution — Jerusalem, Palestine, all rights reserved.</div></footer>
+</body></html>

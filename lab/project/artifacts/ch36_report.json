@@ -1,0 +1,87 @@
+{
+  "batch_semantics": "serial ordered list, not batched tensors",
+  "budget": {
+    "expected_accepted": 8,
+    "expected_context_rejections": 2,
+    "external_tool_calls": 0,
+    "historical_test_forwards": 0,
+    "model_updates": 0,
+    "requests": 10
+  },
+  "chapter": 36,
+  "config_sha256": "07f6b36d60bad02615f416eff215fb11aa9a7323f441a76f39fb2ebcd078606d",
+  "http_status_counts": {
+    "200": 8,
+    "422": 2
+  },
+  "limitations": [
+    "Serial list of requests, not tensor batching; no throughput benchmark.",
+    "Wall timeout and recovery verified only against a synthetic sleeping backend.",
+    "No model selection, training, historical test forwards or tool calls.",
+    "No model quality conclusion; requests are original synthetic routing fixtures.",
+    "Timing/PIDs are observations in a separate artifact, not deterministic evidence."
+  ],
+  "max_peak_cache_bytes": 63488,
+  "model": {
+    "context_length": 128,
+    "kv_bytes_per_position": 512,
+    "model_sha256": "a6b0647be7ce7ef6c3bb426f076d626252180bcc3e5a4cfa0436eae4fd730ab5",
+    "name": "grpo",
+    "parameters": 147776,
+    "vocab_size": 768
+  },
+  "model_checkpoint_sha256": "b45c65dcfa22110d801929eb63f02fe7384491b38f3845737f7c94271ab3e1a5",
+  "model_worker_clean_shutdown": true,
+  "model_worker_reuse": true,
+  "prompt_framing": "CH24 user-only, no system, unfinished assistant header",
+  "repeat_identical": true,
+  "runs_sha256": "c06c38e8a3d9b28889c7f6fb2a09e2910be07867e938fdd74bc370ce98105e8c",
+  "status": "PASS",
+  "stop_reason_counts": {
+    "eos": 8
+  },
+  "summary_sha256": "0f16cad8afd736b811028f0576bd90bb155505e7fdbf923abc377d2d8df2a29c",
+  "synthetic_timeout_fixture": {
+    "clean_shutdown": true,
+    "generation_deadline_s": 0.25,
+    "new_pid_on_recovery": true,
+    "old_reaped": true,
+    "rows": [
+      {
+        "error": null,
+        "http_status": 200,
+        "id": "fixture-0",
+        "status": "ok"
+      },
+      {
+        "error": {
+          "code": "generation_timeout",
+          "message": "Generation deadline exceeded; worker stopped."
+        },
+        "http_status": 504,
+        "id": "fixture-1",
+        "status": "error"
+      },
+      {
+        "error": null,
+        "http_status": 200,
+        "id": "fixture-2",
+        "status": "ok"
+      }
+    ],
+    "synthetic_delay_s": 5.0
+  },
+  "totals": {
+    "decode_calls": 10,
+    "decode_token_positions": 10,
+    "forward_calls": 18,
+    "forward_token_positions": 319,
+    "generated_tokens": 18,
+    "prefill_calls": 8,
+    "prefill_token_positions": 309,
+    "prompt_tokens": 309
+  },
+  "transport": "HTTP/1.1 loopback, POST /v1/generate",
+  "utf8_valid_count": 8,
+  "version": 1
+}

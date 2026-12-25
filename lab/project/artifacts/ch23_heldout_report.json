@@ -1,0 +1,57 @@
+{
+  "chapter": 23,
+  "evaluation_passes": 1,
+  "frozen_data_contract_sha256": "c2ec6bf14083aa42b80bb01e0a058d51bc1cd44249d4617506fb09e5ce2953a7",
+  "metrics": {
+    "batches": 4,
+    "by_language": {
+      "ar": {
+        "mean_nll": 5.171949617523055,
+        "perplexity": 176.25813867806042,
+        "sum_nll": 3703.1159261465073,
+        "target_count": 716
+      },
+      "en": {
+        "mean_nll": 5.325061771745847,
+        "perplexity": 205.42104928972194,
+        "sum_nll": 3999.121390581131,
+        "target_count": 751
+      }
+    },
+    "content_bpb": {
+      "bits_per_byte": 2.812958329546566,
+      "content_target_count": 1453,
+      "sum_nll": 7684.138686656952,
+      "utf8_bytes": 3941
+    },
+    "fingerprint": "0cb42d2b61267be8f8d6fded3bfd052a29b9c2a039530470f6fa90c59e23ee84",
+    "mean_nll": 5.250332185908411,
+    "perplexity": 190.6295824030482,
+    "split": "test",
+    "sum_nll": 7702.237316727638,
+    "target_count": 1467
+  },
+  "model_sha256_after": "f756c10c47e81f90e1cfeb643345e89da63e0260fdb17f69a77fcf720429946e",
+  "model_sha256_before": "f756c10c47e81f90e1cfeb643345e89da63e0260fdb17f69a77fcf720429946e",
+  "packed_rows": 14,
+  "scope": "One fixed-weight complete held-out pass of the previously selected checkpoint. Test does not participate in tuning, updates, selection or generation probes.",
+  "selected_checkpoint": {
+    "bytes": 1808097,
+    "filename": "ch23_pretrained.ckpt",
+    "sha256": "6ba366c843259fc90214cd70d19788e6af9e768edb67bd388f79dc9538fe13d5"
+  },
+  "selected_epoch": 12,
+  "selected_val_nll": 5.177596881369914,
+  "selection_rule": "minimum validation NLL over epochs 1..12, earliest tie; no test metric used",
+  "split": "test",
+  "status": "PASS",
+  "test_document_count": 14,
+  "test_document_ids_sha256": "6e50cd1a1014b0077bb8eee08b9ad67428dcc1d4502ff6961339ab2edf18254e",
+  "test_group_count": 14,
+  "training_report": {
+    "bytes": 56388,
+    "filename": "ch23_train_report.json",
+    "sha256": "3b48b38fdd2630a0176605162bffd352cff980af03481bb5617ea482d0c7fa3b"
+  },
+  "weights_unchanged": true
+}

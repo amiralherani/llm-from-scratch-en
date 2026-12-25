@@ -1,0 +1,2483 @@
+{
+  "absolute_relative_tolerance": 0.0001,
+  "byte_identical_files": 0,
+  "chapter": 40,
+  "mean_nll_absolute_tolerance": 0.0001,
+  "scope": "same frozen weights evaluated in current locked CPU runtime; no new training; no selection. Numeric tolerance is CH40 engineering check, not the original strict replay contract.",
+  "stages": {
+    "base": {
+      "byte_equal": false,
+      "current_sha256": "b53c07f458565f91795f7d22afebbc6294970b4c9561e4869a2fd5c997d060e3",
+      "diff_paths": [
+        {
+          "abs_delta": 1.7778010175106829e-09,
+          "path": "/ch38_reserved/by_language/ar/content_bits_per_byte",
+          "rel_delta": 8.12397512110229e-10
+        },
+        {
+          "abs_delta": 3.996704300845977e-09,
+          "path": "/ch38_reserved/by_language/ar/mean_nll",
+          "rel_delta": 7.17515189554926e-10
+        },
+        {
+          "abs_delta": 1.0490830391063355e-06,
+          "path": "/ch38_reserved/by_language/ar/perplexity",
+          "rel_delta": 3.996704330930974e-09
+        },
+        {
+          "abs_delta": 4.168562554696109e-06,
+          "path": "/ch38_reserved/by_language/ar/sum_nll",
+          "rel_delta": 7.17515184204196e-10
+        },
+        {
+          "abs_delta": 1.7628769555244617e-09,
+          "path": "/ch38_reserved/by_language/en/content_bits_per_byte",
+          "rel_delta": 5.10978717476252e-10
+        },
+        {
+          "abs_delta": 2.2596715609779494e-09,
+          "path": "/ch38_reserved/by_language/en/mean_nll",
+          "rel_delta": 3.884178263478187e-10
+        },
+        {
+          "abs_delta": 7.596444220325793e-07,
+          "path": "/ch38_reserved/by_language/en/perplexity",
+          "rel_delta": 2.2596716754204944e-09
+        },
+        {
+          "abs_delta": 2.5240533432224765e-06,
+          "path": "/ch38_reserved/by_language/en/sum_nll",
+          "rel_delta": 3.884178586039947e-10
+        },
+        {
+          "abs_delta": 7.226981324492954e-08,
+          "path": "/ch38_reserved/records/0/content_sum_nll",
+          "rel_delta": 8.318201112246591e-11
+        },
+        {
+          "abs_delta": 8.877111667970894e-08,
+          "path": "/ch38_reserved/records/0/sum_nll",
+          "rel_delta": 1.0211306107624638e-10
+        },
+        {
+          "abs_delta": 1.5412524589919485e-08,
+          "path": "/ch38_reserved/records/1/content_sum_nll",
+          "rel_delta": 1.742119849476937e-11
+        },
+        {
+          "abs_delta": 1.868246499725501e-07,
+          "path": "/ch38_reserved/records/1/sum_nll",
+          "rel_delta": 2.1106278395135382e-10
+        },
+        {
+          "abs_delta": 1.1805884696514113e-06,
+          "path": "/ch38_reserved/records/2/content_sum_nll",
+          "rel_delta": 1.4969393006413365e-09
+        },
+        {
+          "abs_delta": 8.089544962786022e-07,
+          "path": "/ch38_reserved/records/2/sum_nll",
+          "rel_delta": 1.025047151710258e-09
+        },
+        {
+          "abs_delta": 1.2100134654247086e-06,
+          "path": "/ch38_reserved/records/3/content_sum_nll",
+          "rel_delta": 1.3523978763044598e-09
+        },
+        {
+          "abs_delta": 1.3564124401455047e-06,
+          "path": "/ch38_reserved/records/3/sum_nll",
+          "rel_delta": 1.5152749951091307e-09
+        },
+        {
+          "abs_delta": 4.851850917475531e-06,
+          "path": "/ch38_reserved/records/4/content_sum_nll",
+          "rel_delta": 6.114553806300446e-09
+        },
+        {
+          "abs_delta": 4.835431809624424e-06,
+          "path": "/ch38_reserved/records/4/sum_nll",
+          "rel_delta": 6.090684933685241e-09
+        },
+        {
+          "abs_delta": 1.9905539829778718e-06,
+          "path": "/ch38_reserved/records/5/content_sum_nll",
+          "rel_delta": 2.260588123526867e-09
+        },
+        {
+          "abs_delta": 1.6884781643966562e-06,
+          "path": "/ch38_reserved/records/5/sum_nll",
+          "rel_delta": 1.9165609557714382e-09
+        },
+        {
+          "abs_delta": 6.759563916602929e-06,
+          "path": "/ch38_reserved/records/6/content_sum_nll",
+          "rel_delta": 8.660625388806243e-09
+        },
+        {
+          "abs_delta": 6.600950996471511e-06,
+          "path": "/ch38_reserved/records/6/sum_nll",
+          "rel_delta": 8.453405287417789e-09
+        },
+        {
+          "abs_delta": 3.2165306720344233e-06,
+          "path": "/ch38_reserved/records/7/content_sum_nll",
+          "rel_delta": 3.7645778166438975e-09
+        },
+        {
+          "abs_delta": 3.0339069780893624e-06,
+          "path": "/ch38_reserved/records/7/sum_nll",
+          "rel_delta": 3.548762423561548e-09
+        },
+        {
+          "abs_delta": 3.026909098480246e-06,
+          "path": "/ch38_reserved/records/8/content_sum_nll",
+          "rel_delta": 3.4165598484619007e-09
+        },
+        {
+          "abs_delta": 2.904199504882854e-06,
+          "path": "/ch38_reserved/records/8/sum_nll",
+          "rel_delta": 3.276663302567044e-09
+        },
+        {
+          "abs_delta": 1.6790954759926535e-07,
+          "path": "/ch38_reserved/records/9/content_sum_nll",
+          "rel_delta": 1.7123088177456138e-10
+        },
+        {
+          "abs_delta": 3.7248253192956327e-07,
+          "path": "/ch38_reserved/records/9/sum_nll",
+          "rel_delta": 3.7967411367410105e-10
+        },
+        {
+          "abs_delta": 9.886982752504991e-07,
+          "path": "/ch38_reserved/records/10/content_sum_nll",
+          "rel_delta": 1.1805550880641965e-09
+        },
+        {
+          "abs_delta": 8.341670536538004e-07,
+          "path": "/ch38_reserved/records/10/sum_nll",
+          "rel_delta": 9.955621808212262e-10
+        },
+        {
+          "abs_delta": 7.2264256232301705e-06,
+          "path": "/ch38_reserved/records/11/content_sum_nll",
+          "rel_delta": 7.292898756330109e-09
+        },
+        {
+          "abs_delta": 7.0626801971229725e-06,
+          "path": "/ch38_reserved/records/11/sum_nll",
+          "rel_delta": 7.123677559684466e-09
+        },
+        {
+          "abs_delta": 1.1204648899365566e-05,
+          "path": "/ch38_reserved/records/12/content_sum_nll",
+          "rel_delta": 1.3157805774982053e-08
+        },
+        {
+          "abs_delta": 1.0968852734549728e-05,
+          "path": "/ch38_reserved/records/12/sum_nll",
+          "rel_delta": 1.2871090495702185e-08
+        },
+        {
+          "abs_delta": 3.7402943462438998e-06,
+          "path": "/ch38_reserved/records/13/content_sum_nll",
+          "rel_delta": 3.7067217427684268e-09
+        },
+        {
+          "abs_delta": 3.968335704485071e-06,
+          "path": "/ch38_reserved/records/13/sum_nll",
+          "rel_delta": 3.930743469034582e-09
+        },
+        {
+          "abs_delta": 1.771607305300904e-09,
+          "path": "/ch38_reserved/summary/content_bits_per_byte",
+          "rel_delta": 6.532536032037917e-10
+        },
+        {
+          "abs_delta": 3.098433509762799e-09,
+          "path": "/ch38_reserved/summary/mean_nll",
+          "rel_delta": 5.437608647293339e-10
+        },
+        {
+          "abs_delta": 9.243135536962654e-07,
+          "path": "/ch38_reserved/summary/perplexity",
+          "rel_delta": 3.0984335882258888e-09
+        },
+        {
+          "abs_delta": 6.6926168074132875e-06,
+          "path": "/ch38_reserved/summary/sum_nll",
+          "rel_delta": 5.437608993673867e-10
+        },
+        {
+          "abs_delta": 2.713288109745804e-07,
+          "path": "/evaluation/by_kind/arithmetic/teacher_forced_mean_nll",
+          "rel_delta": 3.585539896844638e-08
+        },
+        {
+          "abs_delta": 0.0005247295453045808,
+          "path": "/evaluation/by_kind/arithmetic/teacher_forced_perplexity",
+          "rel_delta": 2.7132877420999634e-07
+        },
+        {
+          "abs_delta": 3.798603358973196e-06,
+          "path": "/evaluation/by_kind/arithmetic/teacher_forced_sum_nll",
+          "rel_delta": 3.5855399018748006e-08
+        },
+        {
+          "abs_delta": 1.1825285195499191e-07,
+          "path": "/evaluation/by_kind/context/teacher_forced_mean_nll",
+          "rel_delta": 1.6684845589306044e-08
+        },
+        {
+          "abs_delta": 0.00014152981498227746,
+          "path": "/evaluation/by_kind/context/teacher_forced_perplexity",
+          "rel_delta": 1.1825284487432282e-07
+        },
+        {
+          "abs_delta": 1.4190342199071893e-06,
+          "path": "/evaluation/by_kind/context/teacher_forced_sum_nll",
+          "rel_delta": 1.6684845547533635e-08
+        },
+        {
+          "abs_delta": 4.571187339763583e-08,
+          "path": "/evaluation/by_kind/format/teacher_forced_mean_nll",
+          "rel_delta": 6.172760907276691e-09
+        },
+        {
+          "abs_delta": 7.519017412960238e-05,
+          "path": "/evaluation/by_kind/format/teacher_forced_perplexity",
+          "rel_delta": 4.571187241724073e-08
+        },
+        {
+          "abs_delta": 8.228137176047312e-07,
+          "path": "/evaluation/by_kind/format/teacher_forced_sum_nll",
+          "rel_delta": 6.17276088062418e-09
+        },
+        {
+          "abs_delta": 5.158039773078826e-08,
+          "path": "/evaluation/by_kind/tool/teacher_forced_mean_nll",
+          "rel_delta": 6.46261711147162e-09
+        },
+        {
+          "abs_delta": 0.00015091769955688505,
+          "path": "/evaluation/by_kind/tool/teacher_forced_perplexity",
+          "rel_delta": 5.158039650999237e-08
+        },
+        {
+          "abs_delta": 1.568044081068365e-05,
+          "path": "/evaluation/by_kind/tool/teacher_forced_sum_nll",
+          "rel_delta": 6.462617070473079e-09
+        },
+        {
+          "abs_delta": 7.871054386043852e-08,
+          "path": "/evaluation/by_language/ar/teacher_forced_mean_nll",
+          "rel_delta": 1.0149790265180946e-08
+        },
+        {
+          "abs_delta": 0.00018362863556831144,
+          "path": "/evaluation/by_language/ar/teacher_forced_perplexity",
+          "rel_delta": 7.871054083921925e-08
+        },
+        {
+          "abs_delta": 1.3695634606847307e-05,
+          "path": "/evaluation/by_language/ar/teacher_forced_sum_nll",
+          "rel_delta": 1.0149790246750615e-08
+        },
+        {
+          "abs_delta": 3.666453807227299e-08,
+          "path": "/evaluation/by_language/en/teacher_forced_mean_nll",
+          "rel_delta": 4.5527565016094036e-09
+        },
+        {
+          "abs_delta": 0.00011527448350534542,
+          "path": "/evaluation/by_language/en/teacher_forced_perplexity",
+          "rel_delta": 3.666453738570441e-08
+        },
+        {
+          "abs_delta": 6.37962989458174e-06,
+          "path": "/evaluation/by_language/en/teacher_forced_sum_nll",
+          "rel_delta": 4.5527566942965554e-09
+        },
+        {
+          "abs_delta": 2.384185791015625e-07,
+          "path": "/evaluation/oracle/cases/0/min_top1_top2_margin",
+          "rel_delta": 2.169875659615077e-07
+        },
+        {
+          "abs_delta": 7.152557373046875e-07,
+          "path": "/evaluation/oracle/cases/1/min_top1_top2_margin",
+          "rel_delta": 1.9443652295647215e-05
+        },
+        {
+          "abs_delta": 4.76837158203125e-07,
+          "path": "/evaluation/oracle/cases/2/min_top1_top2_margin",
+          "rel_delta": 3.3365686927757615e-07
+        },
+        {
+          "abs_delta": 1.2852254485551387e-07,
+          "path": "/evaluation/oracle/max_abs_teacher_forced_nll_ch25_delta",
+          "rel_delta": 0.21269199474032502
+        },
+        {
+          "abs_delta": 1.2804741267302688e-08,
+          "path": "/evaluation/records/0/teacher_forced/max_abs_mean_nll_ch25_delta",
+          "rel_delta": 0.2343665347214043
+        },
+        {
+          "abs_delta": 9.408695751389473e-07,
+          "path": "/evaluation/records/0/teacher_forced/mean_nll",
+          "rel_delta": 1.2870618402958828e-07
+        },
+        {
+          "abs_delta": 0.0014070652512145898,
+          "path": "/evaluation/records/0/teacher_forced/perplexity",
+          "rel_delta": 9.408691325461985e-07
+        },
+        {
+          "abs_delta": 1.8817391502778946e-06,
+          "path": "/evaluation/records/0/teacher_forced/sum_nll",
+          "rel_delta": 1.2870618402958828e-07
+        },
+        {
+          "abs_delta": 1.3293533740466046e-07,
+          "path": "/evaluation/records/1/teacher_forced/max_abs_mean_nll_ch25_delta",
+          "rel_delta": 0.6179112263354735
+        },
+        {
+          "abs_delta": 1.3293533740466046e-07,
+          "path": "/evaluation/records/1/teacher_forced/mean_nll",
+          "rel_delta": 1.7807294800010062e-08
+        },
+        {
+          "abs_delta": 0.000232136477734457,
+          "path": "/evaluation/records/1/teacher_forced/perplexity",
+          "rel_delta": 1.329353285974949e-07
+        },
+        {
+          "abs_delta": 2.658706748093209e-07,
+          "path": "/evaluation/records/1/teacher_forced/sum_nll",
+          "rel_delta": 1.7807294800010062e-08
+        },
+        {
+          "abs_delta": 4.7356525538606754e-08,
+          "path": "/evaluation/records/2/teacher_forced/max_abs_mean_nll_ch25_delta",
+          "rel_delta": 0.7398098489337335
+        },
+        {
+          "abs_delta": 4.7356525811892425e-08,
+          "path": "/evaluation/records/2/teacher_forced/mean_nll",
+          "rel_delta": 6.086932300265653e-09
+        },
+        {
+          "abs_delta": 0.00011329340486554429,
+          "path": "/evaluation/records/2/teacher_forced/perplexity",
+          "rel_delta": 4.735652473406791e-08
+        },
+        {
+          "abs_delta": 2.4625393280075514e-06,
+          "path": "/evaluation/records/2/teacher_forced/sum_nll",
+          "rel_delta": 6.0869322651391035e-09
+        },
+        {
+          "abs_delta": 2.6043754858689613e-07,
+          "path": "/evaluation/records/3/teacher_forced/max_abs_mean_nll_ch25_delta",
+          "rel_delta": 0.6296038588400789
+        },
+        {
+          "abs_delta": 2.0007975720659488e-08,
+          "path": "/evaluation/records/3/teacher_forced/mean_nll",
+          "rel_delta": 2.4600313043900053e-09
+        },
+        {
+          "abs_delta": 6.814212929384666e-05,
+          "path": "/evaluation/records/3/teacher_forced/perplexity",
+          "rel_delta": 2.0007975599144297e-08
+        },
+        {
+          "abs_delta": 1.0404147587905754e-06,
+          "path": "/evaluation/records/3/teacher_forced/sum_nll",
+          "rel_delta": 2.4600313547917533e-09
+        },
+        {
+          "abs_delta": 2.6330386504014314e-07,
+          "path": "/evaluation/records/4/teacher_forced/max_abs_mean_nll_ch25_delta",
+          "rel_delta": 0.5534576500922525
+        },
+        {
+          "abs_delta": 7.783151989571024e-08,
+          "path": "/evaluation/records/4/teacher_forced/mean_nll",
+          "rel_delta": 9.961224585138211e-09
+        },
+        {
+          "abs_delta": 0.0001925277183545404,
+          "path": "/evaluation/records/4/teacher_forced/perplexity",
+          "rel_delta": 7.783151698012563e-08
+        },
+        {
+          "abs_delta": 3.891576000114583e-06,
+          "path": "/evaluation/records/4/teacher_forced/sum_nll",
+          "rel_delta": 9.961224598778975e-09
+        },
+        {
+          "abs_delta": 7.585235266560631e-08,
+          "path": "/evaluation/records/5/teacher_forced/max_abs_mean_nll_ch25_delta",
+          "rel_delta": 0.18007509730347884
+        },
+        {
+          "abs_delta": 7.585235195506357e-08,
+          "path": "/evaluation/records/5/teacher_forced/mean_nll",
+          "rel_delta": 9.275797784895604e-09
+        },
+        {
+          "abs_delta": 0.00027001598755305167,
+          "path": "/evaluation/records/5/teacher_forced/perplexity",
+          "rel_delta": 7.585234902357521e-08
+        },
+        {
+          "abs_delta": 3.792617633280315e-06,
+          "path": "/evaluation/records/5/teacher_forced/sum_nll",
+          "rel_delta": 9.27579787178613e-09
+        },
+        {
+          "abs_delta": 5.385020585890742e-08,
+          "path": "/evaluation/records/6/teacher_forced/max_abs_mean_nll_ch25_delta",
+          "rel_delta": 0.18932703922240782
+        },
+        {
+          "abs_delta": 9.534265466015768e-08,
+          "path": "/evaluation/records/6/teacher_forced/mean_nll",
+          "rel_delta": 1.2225660121804278e-08
+        },
+        {
+          "abs_delta": 0.0002323607259313576,
+          "path": "/evaluation/records/6/teacher_forced/perplexity",
+          "rel_delta": 9.534265001056411e-08
+        },
+        {
+          "abs_delta": 4.7671327365605976e-06,
+          "path": "/evaluation/records/6/teacher_forced/sum_nll",
+          "rel_delta": 1.2225660130915472e-08
+        },
+        {
+          "abs_delta": 5.620406784601073e-07,
+          "path": "/evaluation/records/7/teacher_forced/max_abs_mean_nll_ch25_delta",
+          "rel_delta": 0.9301212729741344
+        },
+        {
+          "abs_delta": 3.613979693284364e-08,
+          "path": "/evaluation/records/7/teacher_forced/mean_nll",
+          "rel_delta": 4.414101924683035e-09
+        },
+        {
+          "abs_delta": 0.00012992914525966626,
+          "path": "/evaluation/records/7/teacher_forced/perplexity",
+          "rel_delta": 3.61397962968208e-08
+        },
+        {
+          "abs_delta": 1.8069898146677588e-06,
+          "path": "/evaluation/records/7/teacher_forced/sum_nll",
+          "rel_delta": 4.4141018465761415e-09
+        },
+        {
+          "abs_delta": 6.244463968130276e-08,
+          "path": "/evaluation/records/8/teacher_forced/max_abs_mean_nll_ch25_delta",
+          "rel_delta": 0.1321884789715608
+        },
+        {
+          "abs_delta": 7.133707846662674e-08,
+          "path": "/evaluation/records/8/teacher_forced/mean_nll",
+          "rel_delta": 8.69760608582747e-09
+        },
+        {
+          "abs_delta": 0.00026023419241028023,
+          "path": "/evaluation/records/8/teacher_forced/perplexity",
+          "rel_delta": 7.13370759486967e-08
+        },
+        {
+          "abs_delta": 2.8534831386650694e-07,
+          "path": "/evaluation/records/8/teacher_forced/sum_nll",
+          "rel_delta": 8.69760608582747e-09
+        },
+        {
+          "abs_delta": 5.737095776225942e-08,
+          "path": "/evaluation/records/9/teacher_forced/max_abs_mean_nll_ch25_delta",
+          "rel_delta": 0.5204779956363748
+        },
+        {
+          "abs_delta": 3.1375323317206494e-07,
+          "path": "/evaluation/records/9/teacher_forced/mean_nll",
+          "rel_delta": 4.121046894780255e-08
+        },
+        {
+          "abs_delta": 0.0006354202032525791,
+          "path": "/evaluation/records/9/teacher_forced/perplexity",
+          "rel_delta": 3.1375318389096465e-07
+        },
+        {
+          "abs_delta": 1.2550129326882598e-06,
+          "path": "/evaluation/records/9/teacher_forced/sum_nll",
+          "rel_delta": 4.121046894780255e-08
+        },
+        {
+          "abs_delta": 2.1158018981282112e-07,
+          "path": "/evaluation/records/10/teacher_forced/max_abs_mean_nll_ch25_delta",
+          "rel_delta": 0.7980430845234276
+        },
+        {
+          "abs_delta": 3.186673467325818e-07,
+          "path": "/evaluation/records/10/teacher_forced/mean_nll",
+          "rel_delta": 4.6227570004255405e-08
+        },
+        {
+          "abs_delta": 0.00031414047225553077,
+          "path": "/evaluation/records/10/teacher_forced/perplexity",
+          "rel_delta": 3.1866729597681546e-07
+        },
+        {
+          "abs_delta": 6.373346934651636e-07,
+          "path": "/evaluation/records/10/teacher_forced/sum_nll",
+          "rel_delta": 4.6227570004255405e-08
+        },
+        {
+          "abs_delta": 7.521424993939263e-08,
+          "path": "/evaluation/records/11/teacher_forced/max_abs_mean_nll_ch25_delta",
+          "rel_delta": 0.5269630646965999
+        },
+        {
+          "abs_delta": 2.665883274133307e-07,
+          "path": "/evaluation/records/11/teacher_forced/mean_nll",
+          "rel_delta": 3.874171658784254e-08
+        },
+        {
+          "abs_delta": 0.00025959427716770733,
+          "path": "/evaluation/records/11/teacher_forced/perplexity",
+          "rel_delta": 2.6658829186312816e-07
+        },
+        {
+          "abs_delta": 5.331766548266614e-07,
+          "path": "/evaluation/records/11/teacher_forced/sum_nll",
+          "rel_delta": 3.874171658784254e-08
+        },
+        {
+          "abs_delta": 1.1977479896785326e-07,
+          "path": "/evaluation/records/12/teacher_forced/max_abs_mean_nll_ch25_delta",
+          "rel_delta": 0.8101747330521496
+        },
+        {
+          "abs_delta": 1.1977479896785326e-07,
+          "path": "/evaluation/records/12/teacher_forced/mean_nll",
+          "rel_delta": 1.775573990614344e-08
+        },
+        {
+          "abs_delta": 0.00010185523842665134,
+          "path": "/evaluation/records/12/teacher_forced/perplexity",
+          "rel_delta": 1.1977479172204896e-07
+        },
+        {
+          "abs_delta": 2.395495979357065e-07,
+          "path": "/evaluation/records/12/teacher_forced/sum_nll",
+          "rel_delta": 1.775573990614344e-08
+        },
+        {
+          "abs_delta": 9.810241774488304e-08,
+          "path": "/evaluation/records/13/teacher_forced/max_abs_mean_nll_ch25_delta",
+          "rel_delta": 0.7307723339784723
+        },
+        {
+          "abs_delta": 9.810241774488304e-08,
+          "path": "/evaluation/records/13/teacher_forced/mean_nll",
+          "rel_delta": 1.3379316029901373e-08
+        },
+        {
+          "abs_delta": 0.00015000232156126003,
+          "path": "/evaluation/records/13/teacher_forced/perplexity",
+          "rel_delta": 9.810241294901358e-08
+        },
+        {
+          "abs_delta": 1.9620483548976608e-07,
+          "path": "/evaluation/records/13/teacher_forced/sum_nll",
+          "rel_delta": 1.3379316029901373e-08
+        },
+        {
+          "abs_delta": 1.2782612124340176e-07,
+          "path": "/evaluation/records/14/teacher_forced/max_abs_mean_nll_ch25_delta",
+          "rel_delta": 0.6277573563889758
+        },
+        {
+          "abs_delta": 2.794207869527554e-07,
+          "path": "/evaluation/records/14/teacher_forced/mean_nll",
+          "rel_delta": 3.615435581785468e-08
+        },
+        {
+          "abs_delta": 0.000634929861917044,
+          "path": "/evaluation/records/14/teacher_forced/perplexity",
+          "rel_delta": 2.794207480935433e-07
+        },
+        {
+          "abs_delta": 5.588415739055108e-07,
+          "path": "/evaluation/records/14/teacher_forced/sum_nll",
+          "rel_delta": 3.615435581785468e-08
+        },
+        {
+          "abs_delta": 4.875540673410228e-07,
+          "path": "/evaluation/records/15/teacher_forced/max_abs_mean_nll_ch25_delta",
+          "rel_delta": 0.836030862066676
+        },
+        {
+          "abs_delta": 4.875540673410228e-07,
+          "path": "/evaluation/records/15/teacher_forced/mean_nll",
+          "rel_delta": 6.846094304199855e-08
+        },
+        {
+          "abs_delta": 0.0006038246681328019,
+          "path": "/evaluation/records/15/teacher_forced/perplexity",
+          "rel_delta": 4.875539484568002e-07
+        },
+        {
+          "abs_delta": 9.751081346820456e-07,
+          "path": "/evaluation/records/15/teacher_forced/sum_nll",
+          "rel_delta": 6.846094304199855e-08
+        },
+        {
+          "abs_delta": 1.4788836940245648e-07,
+          "path": "/evaluation/records/16/teacher_forced/max_abs_mean_nll_ch25_delta",
+          "rel_delta": 0.6880660906867553
+        },
+        {
+          "abs_delta": 1.4788836910639702e-07,
+          "path": "/evaluation/records/16/teacher_forced/mean_nll",
+          "rel_delta": 2.1603717460818678e-08
+        },
+        {
+          "abs_delta": 0.0001389630381254392,
+          "path": "/evaluation/records/16/teacher_forced/perplexity",
+          "rel_delta": 1.4788835818580137e-07
+        },
+        {
+          "abs_delta": 4.436651082073695e-07,
+          "path": "/evaluation/records/16/teacher_forced/sum_nll",
+          "rel_delta": 2.1603717504067416e-08
+        },
+        {
+          "abs_delta": 1.2833047572750425e-07,
+          "path": "/evaluation/records/17/teacher_forced/max_abs_mean_nll_ch25_delta",
+          "rel_delta": 0.7131679794819077
+        },
+        {
+          "abs_delta": 2.3155801986973756e-07,
+          "path": "/evaluation/records/17/teacher_forced/mean_nll",
+          "rel_delta": 3.164752405761205e-08
+        },
+        {
+          "abs_delta": 0.00034857611535699107,
+          "path": "/evaluation/records/17/teacher_forced/perplexity",
+          "rel_delta": 2.315579930242533e-07
+        },
+        {
+          "abs_delta": 6.946740604973911e-07,
+          "path": "/evaluation/records/17/teacher_forced/sum_nll",
+          "rel_delta": 3.164752409807512e-08
+        },
+        {
+          "abs_delta": 3.789915036615336e-07,
+          "path": "/evaluation/records/18/teacher_forced/max_abs_mean_nll_ch25_delta",
+          "rel_delta": 0.9406418130090811
+        },
+        {
+          "abs_delta": 2.5679137394263307e-07,
+          "path": "/evaluation/records/18/teacher_forced/mean_nll",
+          "rel_delta": 3.1253474841809944e-08
+        },
+        {
+          "abs_delta": 0.0009504341842330177,
+          "path": "/evaluation/records/18/teacher_forced/perplexity",
+          "rel_delta": 2.5679134096818206e-07
+        },
+        {
+          "abs_delta": 7.703741218278992e-07,
+          "path": "/evaluation/records/18/teacher_forced/sum_nll",
+          "rel_delta": 3.1253474841809944e-08
+        },
+        {
+          "abs_delta": 6.671906760402635e-08,
+          "path": "/evaluation/records/19/teacher_forced/max_abs_mean_nll_ch25_delta",
+          "rel_delta": 0.1827609358536515
+        },
+        {
+          "abs_delta": 6.671906760402635e-08,
+          "path": "/evaluation/records/19/teacher_forced/mean_nll",
+          "rel_delta": 8.33689626317015e-09
+        },
+        {
+          "abs_delta": 0.00019945765234297141,
+          "path": "/evaluation/records/19/teacher_forced/perplexity",
+          "rel_delta": 6.671906535926443e-08
+        },
+        {
+          "abs_delta": 2.0015720281207905e-07,
+          "path": "/evaluation/records/19/teacher_forced/sum_nll",
+          "rel_delta": 8.336896263170151e-09
+        },
+        {
+          "abs_delta": 3.2171509012357546e-08,
+          "path": "/evaluation/records/20/teacher_forced/max_abs_mean_nll_ch25_delta",
+          "rel_delta": 0.35343397503280877
+        },
+        {
+          "abs_delta": 8.03794798720503e-07,
+          "path": "/evaluation/records/20/teacher_forced/mean_nll",
+          "rel_delta": 1.1196935914665916e-07
+        },
+        {
+          "abs_delta": 0.001053940786050589,
+          "path": "/evaluation/records/20/teacher_forced/perplexity",
+          "rel_delta": 8.037944756563664e-07
+        },
+        {
+          "abs_delta": 1.607589597441006e-06,
+          "path": "/evaluation/records/20/teacher_forced/sum_nll",
+          "rel_delta": 1.1196935914665916e-07
+        },
+        {
+          "abs_delta": 1.2542798089043572e-07,
+          "path": "/evaluation/records/21/teacher_forced/max_abs_mean_nll_ch25_delta",
+          "rel_delta": 0.7568806918056329
+        },
+        {
+          "abs_delta": 6.022651390935607e-07,
+          "path": "/evaluation/records/21/teacher_forced/mean_nll",
+          "rel_delta": 9.106820498361544e-08
+        },
+        {
+          "abs_delta": 0.0004486682254309926,
+          "path": "/evaluation/records/21/teacher_forced/perplexity",
+          "rel_delta": 6.022649576868995e-07
+        },
+        {
+          "abs_delta": 1.2045302781871214e-06,
+          "path": "/evaluation/records/21/teacher_forced/sum_nll",
+          "rel_delta": 9.106820498361544e-08
+        },
+        {
+          "abs_delta": 4.5636828538420104e-08,
+          "path": "/evaluation/records/22/teacher_forced/max_abs_mean_nll_ch25_delta",
+          "rel_delta": 0.8337745838348096
+        },
+        {
+          "abs_delta": 4.5636828538420104e-08,
+          "path": "/evaluation/records/22/teacher_forced/mean_nll",
+          "rel_delta": 6.302429617799873e-09
+        },
+        {
+          "abs_delta": 6.369513539539184e-05,
+          "path": "/evaluation/records/22/teacher_forced/perplexity",
+          "rel_delta": 4.5636827377082274e-08
+        },
+        {
+          "abs_delta": 9.127365707684021e-08,
+          "path": "/evaluation/records/22/teacher_forced/sum_nll",
+          "rel_delta": 6.302429617799873e-09
+        },
+        {
+          "abs_delta": 2.748024821030981e-07,
+          "path": "/evaluation/records/23/teacher_forced/max_abs_mean_nll_ch25_delta",
+          "rel_delta": 0.7627769214714926
+        },
+        {
+          "abs_delta": 3.1107924236550843e-08,
+          "path": "/evaluation/records/23/teacher_forced/mean_nll",
+          "rel_delta": 4.837953320197465e-09
+        },
+        {
+          "abs_delta": 1.9291862827230943e-05,
+          "path": "/evaluation/records/23/teacher_forced/perplexity",
+          "rel_delta": 3.1107923690123325e-08
+        },
+        {
+          "abs_delta": 6.221584847310169e-08,
+          "path": "/evaluation/records/23/teacher_forced/sum_nll",
+          "rel_delta": 4.837953320197465e-09
+        },
+        {
+          "abs_delta": 5.7687542742712594e-08,
+          "path": "/evaluation/summary/teacher_forced_mean_nll",
+          "rel_delta": 7.29845358153929e-09
+        },
+        {
+          "abs_delta": 0.00015623533772668452,
+          "path": "/evaluation/summary/teacher_forced_perplexity",
+          "rel_delta": 5.768754106342608e-08
+        },
+        {
+          "abs_delta": 2.0075264728802722e-05,
+          "path": "/evaluation/summary/teacher_forced_sum_nll",
+          "rel_delta": 7.298453528583479e-09
+        }
+      ],
+      "errors": [],
+      "exact_successes": 0,
+      "float_changes": 161,
+      "greedy_decisions": 454,
+      "historical_sha256": "b09b640eff32191601c796b38115e38ed8abec0bc727629249abfec9a9a3498b",
+      "max_abs_float_delta": 0.0014070652512145898,
+      "max_mean_nll_abs_delta": 9.408695751389473e-07,
+      "max_rel_float_delta": 0.9406418130090811,
+      "passed": true,
+      "task_records": 24
+    },
+    "dpo": {
+      "byte_equal": false,
+      "current_sha256": "8721ad8263749453ab123d40ccce1a6e9d505d04170257669839d31cac020b15",
+      "diff_paths": [
+        {
+          "abs_delta": 3.744115684156668e-09,
+          "path": "/ch38_reserved/by_language/ar/content_bits_per_byte",
+          "rel_delta": 1.3243079579065181e-09
+        },
+        {
+          "abs_delta": 1.0109049597417652e-08,
+          "path": "/ch38_reserved/by_language/ar/mean_nll",
+          "rel_delta": 1.4048765790433467e-09
+        },
+        {
+          "abs_delta": 1.3482073654813576e-05,
+          "path": "/ch38_reserved/by_language/ar/perplexity",
+          "rel_delta": 1.0109049490808485e-08
+        },
+        {
+          "abs_delta": 1.0543738426349591e-05,
+          "path": "/ch38_reserved/by_language/ar/sum_nll",
+          "rel_delta": 1.404876538569931e-09
+        },
+        {
+          "abs_delta": 6.343804592745528e-09,
+          "path": "/ch38_reserved/by_language/en/content_bits_per_byte",
+          "rel_delta": 1.586587407603959e-09
+        },
+        {
+          "abs_delta": 1.2576065522296176e-08,
+          "path": "/ch38_reserved/by_language/en/mean_nll",
+          "rel_delta": 1.8655572813721245e-09
+        },
+        {
+          "abs_delta": 1.0646428677318909e-05,
+          "path": "/ch38_reserved/by_language/en/perplexity",
+          "rel_delta": 1.2576065498232238e-08
+        },
+        {
+          "abs_delta": 1.40474658110179e-05,
+          "path": "/ch38_reserved/by_language/en/sum_nll",
+          "rel_delta": 1.86555736405753e-09
+        },
+        {
+          "abs_delta": 2.9312700462469365e-06,
+          "path": "/ch38_reserved/records/0/content_sum_nll",
+          "rel_delta": 2.5908767178024234e-09
+        },
+        {
+          "abs_delta": 2.940232661785558e-06,
+          "path": "/ch38_reserved/records/0/sum_nll",
+          "rel_delta": 2.596795794776223e-09
+        },
+        {
+          "abs_delta": 1.7199904505105224e-06,
+          "path": "/ch38_reserved/records/1/content_sum_nll",
+          "rel_delta": 1.6768876318715416e-09
+        },
+        {
+          "abs_delta": 3.5911214126826962e-06,
+          "path": "/ch38_reserved/records/1/sum_nll",
+          "rel_delta": 3.497339182811134e-09
+        },
+        {
+          "abs_delta": 4.78726747132896e-07,
+          "path": "/ch38_reserved/records/2/content_sum_nll",
+          "rel_delta": 4.74065068315523e-10
+        },
+        {
+          "abs_delta": 4.098648105355096e-07,
+          "path": "/ch38_reserved/records/2/sum_nll",
+          "rel_delta": 4.0578450675190156e-10
+        },
+        {
+          "abs_delta": 2.0128718460910022e-06,
+          "path": "/ch38_reserved/records/3/content_sum_nll",
+          "rel_delta": 1.948022530075379e-09
+        },
+        {
+          "abs_delta": 2.1073303742014105e-06,
+          "path": "/ch38_reserved/records/3/sum_nll",
+          "rel_delta": 2.0390661659813558e-09
+        },
+        {
+          "abs_delta": 3.009797183040064e-06,
+          "path": "/ch38_reserved/records/4/content_sum_nll",
+          "rel_delta": 2.951550628586237e-09
+        },
+        {
+          "abs_delta": 2.730536039052822e-06,
+          "path": "/ch38_reserved/records/4/sum_nll",
+          "rel_delta": 2.6756516553877392e-09
+        },
+        {
+          "abs_delta": 3.4880474686360685e-07,
+          "path": "/ch38_reserved/records/5/content_sum_nll",
+          "rel_delta": 3.5457941032745866e-10
+        },
+        {
+          "abs_delta": 6.335039870464243e-08,
+          "path": "/ch38_reserved/records/5/sum_nll",
+          "rel_delta": 6.438887159845474e-11
+        },
+        {
+          "abs_delta": 3.603657546591421e-06,
+          "path": "/ch38_reserved/records/6/content_sum_nll",
+          "rel_delta": 3.550607952110874e-09
+        },
+        {
+          "abs_delta": 3.6196115615894087e-06,
+          "path": "/ch38_reserved/records/6/sum_nll",
+          "rel_delta": 3.5653932507076824e-09
+        },
+        {
+          "abs_delta": 1.0097388553731435e-05,
+          "path": "/ch38_reserved/records/7/content_sum_nll",
+          "rel_delta": 1.015168932594682e-08
+        },
+        {
+          "abs_delta": 1.010155324365769e-05,
+          "path": "/ch38_reserved/records/7/sum_nll",
+          "rel_delta": 1.015374364937055e-08
+        },
+        {
+          "abs_delta": 4.386513637655298e-06,
+          "path": "/ch38_reserved/records/8/content_sum_nll",
+          "rel_delta": 3.947908524455209e-09
+        },
+        {
+          "abs_delta": 3.872814886562992e-06,
+          "path": "/ch38_reserved/records/8/sum_nll",
+          "rel_delta": 3.4846033468915694e-09
+        },
+        {
+          "abs_delta": 2.788085566862719e-07,
+          "path": "/ch38_reserved/records/9/content_sum_nll",
+          "rel_delta": 2.416935299722472e-10
+        },
+        {
+          "abs_delta": 6.468419542215997e-07,
+          "path": "/ch38_reserved/records/9/sum_nll",
+          "rel_delta": 5.604643599919886e-10
+        },
+        {
+          "abs_delta": 4.915769522995106e-06,
+          "path": "/ch38_reserved/records/10/content_sum_nll",
+          "rel_delta": 4.519460898162179e-09
+        },
+        {
+          "abs_delta": 4.914832970825955e-06,
+          "path": "/ch38_reserved/records/10/sum_nll",
+          "rel_delta": 4.518149659619253e-09
+        },
+        {
+          "abs_delta": 4.639946382667404e-06,
+          "path": "/ch38_reserved/records/11/content_sum_nll",
+          "rel_delta": 3.971068149619953e-09
+        },
+        {
+          "abs_delta": 4.866136123382603e-06,
+          "path": "/ch38_reserved/records/11/sum_nll",
+          "rel_delta": 4.164227814532121e-09
+        },
+        {
+          "abs_delta": 7.5465745794645045e-06,
+          "path": "/ch38_reserved/records/12/content_sum_nll",
+          "rel_delta": 6.696237419117944e-09
+        },
+        {
+          "abs_delta": 7.860427785999491e-06,
+          "path": "/ch38_reserved/records/12/sum_nll",
+          "rel_delta": 6.969295560444632e-09
+        },
+        {
+          "abs_delta": 1.8320706203667214e-05,
+          "path": "/ch38_reserved/records/13/content_sum_nll",
+          "rel_delta": 1.5685913071282876e-08
+        },
+        {
+          "abs_delta": 1.850928401836427e-05,
+          "path": "/ch38_reserved/records/13/sum_nll",
+          "rel_delta": 1.5844235561773388e-08
+        },
+        {
+          "abs_delta": 4.4274184318737753e-10,
+          "path": "/ch38_reserved/summary/content_bits_per_byte",
+          "rel_delta": 1.336255024798272e-10
+        },
+        {
+          "abs_delta": 1.6220962351098933e-09,
+          "path": "/ch38_reserved/summary/mean_nll",
+          "rel_delta": 2.330380627860352e-10
+        },
+        {
+          "abs_delta": 1.710204969640472e-06,
+          "path": "/ch38_reserved/summary/perplexity",
+          "rel_delta": 1.622096064162053e-09
+        },
+        {
+          "abs_delta": 3.503728294163011e-06,
+          "path": "/ch38_reserved/summary/sum_nll",
+          "rel_delta": 2.3303809114157684e-10
+        },
+        {
+          "abs_delta": 1.0501131519902174e-07,
+          "path": "/evaluation/by_kind/arithmetic/teacher_forced_mean_nll",
+          "rel_delta": 1.554528629647127e-08
+        },
+        {
+          "abs_delta": 9.015223417918605e-05,
+          "path": "/evaluation/by_kind/arithmetic/teacher_forced_perplexity",
+          "rel_delta": 1.0501130976478921e-07
+        },
+        {
+          "abs_delta": 1.4701584092335906e-06,
+          "path": "/evaluation/by_kind/arithmetic/teacher_forced_sum_nll",
+          "rel_delta": 1.554528625890528e-08
+        },
+        {
+          "abs_delta": 2.10530363808914e-07,
+          "path": "/evaluation/by_kind/context/teacher_forced_mean_nll",
+          "rel_delta": 4.0903571302034306e-08
+        },
+        {
+          "abs_delta": 3.6193036493159525e-05,
+          "path": "/evaluation/by_kind/context/teacher_forced_perplexity",
+          "rel_delta": 2.1053034170814724e-07
+        },
+        {
+          "abs_delta": 2.526364362154254e-06,
+          "path": "/evaluation/by_kind/context/teacher_forced_sum_nll",
+          "rel_delta": 4.090357124451344e-08
+        },
+        {
+          "abs_delta": 1.4425981920140885e-07,
+          "path": "/evaluation/by_kind/format/teacher_forced_mean_nll",
+          "rel_delta": 1.8683161085343395e-08
+        },
+        {
+          "abs_delta": 0.00032546091642871033,
+          "path": "/evaluation/by_kind/format/teacher_forced_perplexity",
+          "rel_delta": 1.4425980887198518e-07
+        },
+        {
+          "abs_delta": 2.5966767509544297e-06,
+          "path": "/evaluation/by_kind/format/teacher_forced_sum_nll",
+          "rel_delta": 1.8683161123686204e-08
+        },
+        {
+          "abs_delta": 1.6268048685930125e-08,
+          "path": "/evaluation/by_kind/tool/teacher_forced_mean_nll",
+          "rel_delta": 9.106424460557522e-09
+        },
+        {
+          "abs_delta": 9.709010129199669e-08,
+          "path": "/evaluation/by_kind/tool/teacher_forced_perplexity",
+          "rel_delta": 1.6268048439485168e-08
+        },
+        {
+          "abs_delta": 4.9454868076281855e-06,
+          "path": "/evaluation/by_kind/tool/teacher_forced_sum_nll",
+          "rel_delta": 9.106424473641177e-09
+        },
+        {
+          "abs_delta": 4.577802581451351e-09,
+          "path": "/evaluation/by_language/ar/teacher_forced_mean_nll",
+          "rel_delta": 1.9733805854179893e-09
+        },
+        {
+          "abs_delta": 4.657183438894208e-08,
+          "path": "/evaluation/by_language/ar/teacher_forced_perplexity",
+          "rel_delta": 4.577802615316042e-09
+        },
+        {
+          "abs_delta": 7.965376767060661e-07,
+          "path": "/evaluation/by_language/ar/teacher_forced_sum_nll",
+          "rel_delta": 1.97338065363088e-09
+        },
+        {
+          "abs_delta": 4.4838113666401114e-08,
+          "path": "/evaluation/by_language/en/teacher_forced_mean_nll",
+          "rel_delta": 1.7945273859269788e-08
+        },
+        {
+          "abs_delta": 5.454774285595931e-07,
+          "path": "/evaluation/by_language/en/teacher_forced_perplexity",
+          "rel_delta": 4.4838112661678994e-08
+        },
+        {
+          "abs_delta": 7.801831770848366e-06,
+          "path": "/evaluation/by_language/en/teacher_forced_sum_nll",
+          "rel_delta": 1.794527384292634e-08
+        },
+        {
+          "abs_delta": 9.5367431640625e-07,
+          "path": "/evaluation/oracle/cases/0/min_top1_top2_margin",
+          "rel_delta": 2.3900473647636513e-06
+        },
+        {
+          "abs_delta": 7.152557373046875e-07,
+          "path": "/evaluation/oracle/cases/1/min_top1_top2_margin",
+          "rel_delta": 0.00024368450978799449
+        },
+        {
+          "abs_delta": 7.152557373046875e-07,
+          "path": "/evaluation/oracle/cases/2/min_top1_top2_margin",
+          "rel_delta": 0.00012304158805676317
+        },
+        {
+          "abs_delta": 9.5367431640625e-07,
+          "path": "/evaluation/oracle/cases/3/min_top1_top2_margin",
+          "rel_delta": 9.59841664519021e-07
+        },
+        {
+          "abs_delta": 6.369809568695928e-09,
+          "path": "/evaluation/oracle/max_abs_teacher_forced_nll_ch25_delta",
+          "rel_delta": 0.009084734261267366
+        },
+        {
+          "abs_delta": 4.4309037328105205e-08,
+          "path": "/evaluation/records/0/teacher_forced/max_abs_mean_nll_ch25_delta",
+          "rel_delta": 0.6172702363381799
+        },
+        {
+          "abs_delta": 4.4309037328105205e-08,
+          "path": "/evaluation/records/0/teacher_forced/mean_nll",
+          "rel_delta": 2.6741053542420373e-08
+        },
+        {
+          "abs_delta": 2.3232921897431424e-07,
+          "path": "/evaluation/records/0/teacher_forced/perplexity",
+          "rel_delta": 4.430903626253028e-08
+        },
+        {
+          "abs_delta": 8.861807465621041e-08,
+          "path": "/evaluation/records/0/teacher_forced/sum_nll",
+          "rel_delta": 2.6741053542420373e-08
+        },
+        {
+          "abs_delta": 9.871796713412095e-09,
+          "path": "/evaluation/records/1/teacher_forced/max_abs_mean_nll_ch25_delta",
+          "rel_delta": 0.21050879651993443
+        },
+        {
+          "abs_delta": 3.4775607193893165e-07,
+          "path": "/evaluation/records/1/teacher_forced/mean_nll",
+          "rel_delta": 1.867561486040838e-07
+        },
+        {
+          "abs_delta": 2.2385585891626647e-06,
+          "path": "/evaluation/records/1/teacher_forced/perplexity",
+          "rel_delta": 3.4775601154823654e-07
+        },
+        {
+          "abs_delta": 6.955121438778633e-07,
+          "path": "/evaluation/records/1/teacher_forced/sum_nll",
+          "rel_delta": 1.867561486040838e-07
+        },
+        {
+          "abs_delta": 3.856610511285488e-08,
+          "path": "/evaluation/records/2/teacher_forced/max_abs_mean_nll_ch25_delta",
+          "rel_delta": 0.9138101892562676
+        },
+        {
+          "abs_delta": 4.5841150653203044e-08,
+          "path": "/evaluation/records/2/teacher_forced/mean_nll",
+          "rel_delta": 2.72058247286121e-08
+        },
+        {
+          "abs_delta": 2.4719011637586163e-07,
+          "path": "/evaluation/records/2/teacher_forced/perplexity",
+          "rel_delta": 4.584114955101121e-08
+        },
+        {
+          "abs_delta": 2.3837398259729525e-06,
+          "path": "/evaluation/records/2/teacher_forced/sum_nll",
+          "rel_delta": 2.72058246373804e-08
+        },
+        {
+          "abs_delta": 1.8147931813727015e-07,
+          "path": "/evaluation/records/3/teacher_forced/max_abs_mean_nll_ch25_delta",
+          "rel_delta": 0.9583394584491914
+        },
+        {
+          "abs_delta": 3.47601925021479e-08,
+          "path": "/evaluation/records/3/teacher_forced/mean_nll",
+          "rel_delta": 2.0753291580231278e-08
+        },
+        {
+          "abs_delta": 1.8556349701270847e-07,
+          "path": "/evaluation/records/3/teacher_forced/perplexity",
+          "rel_delta": 3.476019183390958e-08
+        },
+        {
+          "abs_delta": 1.8075300118880477e-06,
+          "path": "/evaluation/records/3/teacher_forced/sum_nll",
+          "rel_delta": 2.0753291600626653e-08
+        },
+        {
+          "abs_delta": 2.5119211954915933e-08,
+          "path": "/evaluation/records/4/teacher_forced/max_abs_mean_nll_ch25_delta",
+          "rel_delta": 0.16992391843176932
+        },
+        {
+          "abs_delta": 2.511921182168919e-08,
+          "path": "/evaluation/records/4/teacher_forced/mean_nll",
+          "rel_delta": 1.545921445661974e-08
+        },
+        {
+          "abs_delta": 1.2754928313540859e-07,
+          "path": "/evaluation/records/4/teacher_forced/perplexity",
+          "rel_delta": 2.5119211503073698e-08
+        },
+        {
+          "abs_delta": 1.2559605977457977e-06,
+          "path": "/evaluation/records/4/teacher_forced/sum_nll",
+          "rel_delta": 1.5459214538612007e-08
+        },
+        {
+          "abs_delta": 1.0956408686979554e-08,
+          "path": "/evaluation/records/5/teacher_forced/max_abs_mean_nll_ch25_delta",
+          "rel_delta": 0.11633320485292133
+        },
+        {
+          "abs_delta": 1.0956408669215989e-08,
+          "path": "/evaluation/records/5/teacher_forced/mean_nll",
+          "rel_delta": 5.3266510431821325e-09
+        },
+        {
+          "abs_delta": 8.569790121981669e-08,
+          "path": "/evaluation/records/5/teacher_forced/perplexity",
+          "rel_delta": 1.0956408703102202e-08
+        },
+        {
+          "abs_delta": 5.478204343489779e-07,
+          "path": "/evaluation/records/5/teacher_forced/sum_nll",
+          "rel_delta": 5.326651051818204e-09
+        },
+        {
+          "abs_delta": 8.814090733721969e-08,
+          "path": "/evaluation/records/6/teacher_forced/max_abs_mean_nll_ch25_delta",
+          "rel_delta": 0.9539638535602949
+        },
+        {
+          "abs_delta": 5.59400201716187e-08,
+          "path": "/evaluation/records/6/teacher_forced/mean_nll",
+          "rel_delta": 3.079648883285207e-08
+        },
+        {
+          "abs_delta": 3.4402747228767794e-07,
+          "path": "/evaluation/records/6/teacher_forced/perplexity",
+          "rel_delta": 5.594001869308007e-08
+        },
+        {
+          "abs_delta": 2.797001002363686e-06,
+          "path": "/evaluation/records/6/teacher_forced/sum_nll",
+          "rel_delta": 3.0796488764396807e-08
+        },
+        {
+          "abs_delta": 4.5487911108921255e-08,
+          "path": "/evaluation/records/7/teacher_forced/max_abs_mean_nll_ch25_delta",
+          "rel_delta": 0.4365756983699303
+        },
+        {
+          "abs_delta": 1.0709997955160588e-07,
+          "path": "/evaluation/records/7/teacher_forced/mean_nll",
+          "rel_delta": 5.7302662854456144e-08
+        },
+        {
+          "abs_delta": 6.942176069557604e-07,
+          "path": "/evaluation/records/7/teacher_forced/perplexity",
+          "rel_delta": 1.070999737959822e-07
+        },
+        {
+          "abs_delta": 5.354998975803937e-06,
+          "path": "/evaluation/records/7/teacher_forced/sum_nll",
+          "rel_delta": 5.7302662835447745e-08
+        },
+        {
+          "abs_delta": 2.394731373200898e-07,
+          "path": "/evaluation/records/8/teacher_forced/max_abs_mean_nll_ch25_delta",
+          "rel_delta": 0.5661465503871077
+        },
+        {
+          "abs_delta": 2.373640208830352e-07,
+          "path": "/evaluation/records/8/teacher_forced/mean_nll",
+          "rel_delta": 3.281195913751197e-08
+        },
+        {
+          "abs_delta": 0.0003289513517756859,
+          "path": "/evaluation/records/8/teacher_forced/perplexity",
+          "rel_delta": 2.37363992662146e-07
+        },
+        {
+          "abs_delta": 9.494560835321408e-07,
+          "path": "/evaluation/records/8/teacher_forced/sum_nll",
+          "rel_delta": 3.281195913751197e-08
+        },
+        {
+          "abs_delta": 2.1755931189915145e-07,
+          "path": "/evaluation/records/9/teacher_forced/max_abs_mean_nll_ch25_delta",
+          "rel_delta": 0.7520769897148601
+        },
+        {
+          "abs_delta": 2.5927784630397355e-07,
+          "path": "/evaluation/records/9/teacher_forced/mean_nll",
+          "rel_delta": 3.390182767882822e-08
+        },
+        {
+          "abs_delta": 0.0005435091634353739,
+          "path": "/evaluation/records/9/teacher_forced/perplexity",
+          "rel_delta": 2.592778127286706e-07
+        },
+        {
+          "abs_delta": 1.0371113852158942e-06,
+          "path": "/evaluation/records/9/teacher_forced/sum_nll",
+          "rel_delta": 3.390182767882822e-08
+        },
+        {
+          "abs_delta": 4.067266345941789e-07,
+          "path": "/evaluation/records/10/teacher_forced/max_abs_mean_nll_ch25_delta",
+          "rel_delta": 0.5853988615058525
+        },
+        {
+          "abs_delta": 4.067266345941789e-07,
+          "path": "/evaluation/records/10/teacher_forced/mean_nll",
+          "rel_delta": 4.520282810336487e-08
+        },
+        {
+          "abs_delta": 0.003288542407062778,
+          "path": "/evaluation/records/10/teacher_forced/perplexity",
+          "rel_delta": 4.0672655182209124e-07
+        },
+        {
+          "abs_delta": 8.134532691883578e-07,
+          "path": "/evaluation/records/10/teacher_forced/sum_nll",
+          "rel_delta": 4.520282810336487e-08
+        },
+        {
+          "abs_delta": 6.446409184235335e-07,
+          "path": "/evaluation/records/11/teacher_forced/max_abs_mean_nll_ch25_delta",
+          "rel_delta": 0.9193981978045378
+        },
+        {
+          "abs_delta": 7.57669679884998e-07,
+          "path": "/evaluation/records/11/teacher_forced/mean_nll",
+          "rel_delta": 8.237938855540753e-08
+        },
+        {
+          "abs_delta": 0.0074786894547287375,
+          "path": "/evaluation/records/11/teacher_forced/perplexity",
+          "rel_delta": 7.576693929107716e-07
+        },
+        {
+          "abs_delta": 1.515339359769996e-06,
+          "path": "/evaluation/records/11/teacher_forced/sum_nll",
+          "rel_delta": 8.237938855540753e-08
+        },
+        {
+          "abs_delta": 1.509254232701096e-08,
+          "path": "/evaluation/records/12/teacher_forced/max_abs_mean_nll_ch25_delta",
+          "rel_delta": 0.043873527952942436
+        },
+        {
+          "abs_delta": 2.2332603677455154e-07,
+          "path": "/evaluation/records/12/teacher_forced/mean_nll",
+          "rel_delta": 6.188588009865535e-08
+        },
+        {
+          "abs_delta": 8.244550997460465e-06,
+          "path": "/evaluation/records/12/teacher_forced/perplexity",
+          "rel_delta": 2.2332601177180465e-07
+        },
+        {
+          "abs_delta": 4.466520735491031e-07,
+          "path": "/evaluation/records/12/teacher_forced/sum_nll",
+          "rel_delta": 6.188588009865535e-08
+        },
+        {
+          "abs_delta": 1.8063516904476273e-07,
+          "path": "/evaluation/records/13/teacher_forced/max_abs_mean_nll_ch25_delta",
+          "rel_delta": 0.6412882300170561
+        },
+        {
+          "abs_delta": 1.3363901043561555e-06,
+          "path": "/evaluation/records/13/teacher_forced/mean_nll",
+          "rel_delta": 2.5448634104093854e-07
+        },
+        {
+          "abs_delta": 0.0002550079862828625,
+          "path": "/evaluation/records/13/teacher_forced/perplexity",
+          "rel_delta": 1.3363892114659206e-06
+        },
+        {
+          "abs_delta": 2.672780208712311e-06,
+          "path": "/evaluation/records/13/teacher_forced/sum_nll",
+          "rel_delta": 2.5448634104093854e-07
+        },
+        {
+          "abs_delta": 9.189922423047392e-08,
+          "path": "/evaluation/records/14/teacher_forced/max_abs_mean_nll_ch25_delta",
+          "rel_delta": 0.7213274049739609
+        },
+        {
+          "abs_delta": 7.907676824459031e-07,
+          "path": "/evaluation/records/14/teacher_forced/mean_nll",
+          "rel_delta": 8.935331690855831e-08
+        },
+        {
+          "abs_delta": 0.00551455311870086,
+          "path": "/evaluation/records/14/teacher_forced/perplexity",
+          "rel_delta": 7.907673697317641e-07
+        },
+        {
+          "abs_delta": 1.5815353648918062e-06,
+          "path": "/evaluation/records/14/teacher_forced/sum_nll",
+          "rel_delta": 8.935331690855831e-08
+        },
+        {
+          "abs_delta": 2.807694698958585e-07,
+          "path": "/evaluation/records/15/teacher_forced/max_abs_mean_nll_ch25_delta",
+          "rel_delta": 0.5606759175302993
+        },
+        {
+          "abs_delta": 2.807694698958585e-07,
+          "path": "/evaluation/records/15/teacher_forced/mean_nll",
+          "rel_delta": 3.281027540001553e-08
+        },
+        {
+          "abs_delta": 0.0014613888542953646,
+          "path": "/evaluation/records/15/teacher_forced/perplexity",
+          "rel_delta": 2.8076943055422513e-07
+        },
+        {
+          "abs_delta": 5.61538939791717e-07,
+          "path": "/evaluation/records/15/teacher_forced/sum_nll",
+          "rel_delta": 3.281027540001553e-08
+        },
+        {
+          "abs_delta": 3.610565061743879e-07,
+          "path": "/evaluation/records/16/teacher_forced/max_abs_mean_nll_ch25_delta",
+          "rel_delta": 0.9154477153472573
+        },
+        {
+          "abs_delta": 4.277520737616669e-07,
+          "path": "/evaluation/records/16/teacher_forced/mean_nll",
+          "rel_delta": 4.8792218802054744e-08
+        },
+        {
+          "abs_delta": 0.0027451678233774146,
+          "path": "/evaluation/records/16/teacher_forced/perplexity",
+          "rel_delta": 4.277519822000796e-07
+        },
+        {
+          "abs_delta": 1.2832562212850007e-06,
+          "path": "/evaluation/records/16/teacher_forced/sum_nll",
+          "rel_delta": 4.879221880205474e-08
+        },
+        {
+          "abs_delta": 6.520443089167807e-08,
+          "path": "/evaluation/records/17/teacher_forced/max_abs_mean_nll_ch25_delta",
+          "rel_delta": 0.40067561639730165
+        },
+        {
+          "abs_delta": 7.009873090879637e-07,
+          "path": "/evaluation/records/17/teacher_forced/mean_nll",
+          "rel_delta": 1.2542799389905978e-07
+        },
+        {
+          "abs_delta": 0.00018744715674756662,
+          "path": "/evaluation/records/17/teacher_forced/perplexity",
+          "rel_delta": 7.009870634309908e-07
+        },
+        {
+          "abs_delta": 2.1029619254875342e-06,
+          "path": "/evaluation/records/17/teacher_forced/sum_nll",
+          "rel_delta": 1.2542799379311168e-07
+        },
+        {
+          "abs_delta": 1.1115913404561678e-07,
+          "path": "/evaluation/records/18/teacher_forced/max_abs_mean_nll_ch25_delta",
+          "rel_delta": 0.4615677052687109
+        },
+        {
+          "abs_delta": 1.1115913434167624e-07,
+          "path": "/evaluation/records/18/teacher_forced/mean_nll",
+          "rel_delta": 1.567847812414399e-08
+        },
+        {
+          "abs_delta": 0.0001333698539838224,
+          "path": "/evaluation/records/18/teacher_forced/perplexity",
+          "rel_delta": 1.1115912819911804e-07
+        },
+        {
+          "abs_delta": 3.334774021368503e-07,
+          "path": "/evaluation/records/18/teacher_forced/sum_nll",
+          "rel_delta": 1.5678478082386183e-08
+        },
+        {
+          "abs_delta": 1.6718851488424964e-08,
+          "path": "/evaluation/records/19/teacher_forced/max_abs_mean_nll_ch25_delta",
+          "rel_delta": 0.6550590215077282
+        },
+        {
+          "abs_delta": 6.01456400239897e-07,
+          "path": "/evaluation/records/19/teacher_forced/mean_nll",
+          "rel_delta": 8.316277837469473e-08
+        },
+        {
+          "abs_delta": 0.0008320373096921685,
+          "path": "/evaluation/records/19/teacher_forced/perplexity",
+          "rel_delta": 6.01456219439624e-07
+        },
+        {
+          "abs_delta": 1.8043692016078694e-06,
+          "path": "/evaluation/records/19/teacher_forced/sum_nll",
+          "rel_delta": 8.316277841563057e-08
+        },
+        {
+          "abs_delta": 5.255965085382286e-08,
+          "path": "/evaluation/records/20/teacher_forced/max_abs_mean_nll_ch25_delta",
+          "rel_delta": 0.617500033208797
+        },
+        {
+          "abs_delta": 1.2074455213451074e-07,
+          "path": "/evaluation/records/20/teacher_forced/mean_nll",
+          "rel_delta": 5.626561550320964e-08
+        },
+        {
+          "abs_delta": 1.0324100347958165e-06,
+          "path": "/evaluation/records/20/teacher_forced/perplexity",
+          "rel_delta": 1.207445447605059e-07
+        },
+        {
+          "abs_delta": 2.414891042690215e-07,
+          "path": "/evaluation/records/20/teacher_forced/sum_nll",
+          "rel_delta": 5.626561550320964e-08
+        },
+        {
+          "abs_delta": 4.289534505375059e-08,
+          "path": "/evaluation/records/21/teacher_forced/max_abs_mean_nll_ch25_delta",
+          "rel_delta": 0.18840273311119413
+        },
+        {
+          "abs_delta": 5.197325032568756e-07,
+          "path": "/evaluation/records/21/teacher_forced/mean_nll",
+          "rel_delta": 8.31601532262868e-08
+        },
+        {
+          "abs_delta": 0.0002691682932436379,
+          "path": "/evaluation/records/21/teacher_forced/perplexity",
+          "rel_delta": 5.197323681582317e-07
+        },
+        {
+          "abs_delta": 1.0394650065137512e-06,
+          "path": "/evaluation/records/21/teacher_forced/sum_nll",
+          "rel_delta": 8.31601532262868e-08
+        },
+        {
+          "abs_delta": 4.2225821417218867e-07,
+          "path": "/evaluation/records/22/teacher_forced/max_abs_mean_nll_ch25_delta",
+          "rel_delta": 0.8374892649124526
+        },
+        {
+          "abs_delta": 3.6754178012188277e-07,
+          "path": "/evaluation/records/22/teacher_forced/mean_nll",
+          "rel_delta": 4.3414485713242174e-08
+        },
+        {
+          "abs_delta": 0.0017457865405958728,
+          "path": "/evaluation/records/22/teacher_forced/perplexity",
+          "rel_delta": 3.675417124768838e-07
+        },
+        {
+          "abs_delta": 7.350835602437655e-07,
+          "path": "/evaluation/records/22/teacher_forced/sum_nll",
+          "rel_delta": 4.3414485713242174e-08
+        },
+        {
+          "abs_delta": 2.720106309084258e-07,
+          "path": "/evaluation/records/23/teacher_forced/max_abs_mean_nll_ch25_delta",
+          "rel_delta": 0.6183897839193169
+        },
+        {
+          "abs_delta": 2.720106309084258e-07,
+          "path": "/evaluation/records/23/teacher_forced/mean_nll",
+          "rel_delta": 2.7100727048874706e-08
+        },
+        {
+          "abs_delta": 0.006217412555997726,
+          "path": "/evaluation/records/23/teacher_forced/perplexity",
+          "rel_delta": 2.720105939637833e-07
+        },
+        {
+          "abs_delta": 5.440212618168516e-07,
+          "path": "/evaluation/records/23/teacher_forced/sum_nll",
+          "rel_delta": 2.7100727048874706e-08
+        },
+        {
+          "abs_delta": 2.4707958345970837e-08,
+          "path": "/evaluation/summary/teacher_forced_mean_nll",
+          "rel_delta": 1.0255712321871691e-08
+        },
+        {
+          "abs_delta": 2.748746723568729e-07,
+          "path": "/evaluation/summary/teacher_forced_perplexity",
+          "rel_delta": 2.4707957954341776e-08
+        },
+        {
+          "abs_delta": 8.598369504397851e-06,
+          "path": "/evaluation/summary/teacher_forced_sum_nll",
+          "rel_delta": 1.025571232187169e-08
+        }
+      ],
+      "errors": [],
+      "exact_successes": 0,
+      "float_changes": 162,
+      "greedy_decisions": 528,
+      "historical_sha256": "4af587092379298026c25c434d00715ee2e39c58fa9722b27c9d33ef284a62e4",
+      "max_abs_float_delta": 0.0074786894547287375,
+      "max_mean_nll_abs_delta": 1.3363901043561555e-06,
+      "max_rel_float_delta": 0.9583394584491914,
+      "passed": true,
+      "task_records": 24
+    },
+    "sft": {
+      "byte_equal": false,
+      "current_sha256": "62b5f8d661d4a1367517e578061d8ed588667845cf3664a0d271d5922138b308",
+      "diff_paths": [
+        {
+          "abs_delta": 2.1322885235264266e-08,
+          "path": "/ch38_reserved/by_language/ar/content_bits_per_byte",
+          "rel_delta": 6.900327610564691e-09
+        },
+        {
+          "abs_delta": 5.41921503227627e-08,
+          "path": "/ch38_reserved/by_language/ar/mean_nll",
+          "rel_delta": 6.8922926593276645e-09
+        },
+        {
+          "abs_delta": 0.00014082222696742974,
+          "path": "/ch38_reserved/by_language/ar/perplexity",
+          "rel_delta": 5.419214875404561e-08
+        },
+        {
+          "abs_delta": 5.652241270581726e-05,
+          "path": "/ch38_reserved/by_language/ar/sum_nll",
+          "rel_delta": 6.892292649472029e-09
+        },
+        {
+          "abs_delta": 8.91594309493371e-09,
+          "path": "/ch38_reserved/by_language/en/content_bits_per_byte",
+          "rel_delta": 2.327671778008708e-09
+        },
+        {
+          "abs_delta": 1.4642526302566239e-08,
+          "path": "/ch38_reserved/by_language/en/mean_nll",
+          "rel_delta": 2.2676762428186415e-09
+        },
+        {
+          "abs_delta": 9.33001717839943e-06,
+          "path": "/ch38_reserved/by_language/en/perplexity",
+          "rel_delta": 1.4642526135151729e-08
+        },
+        {
+          "abs_delta": 1.6355701518477872e-05,
+          "path": "/ch38_reserved/by_language/en/sum_nll",
+          "rel_delta": 2.2676761926991693e-09
+        },
+        {
+          "abs_delta": 1.6355809748347383e-05,
+          "path": "/ch38_reserved/records/0/content_sum_nll",
+          "rel_delta": 1.3189971049751383e-08
+        },
+        {
+          "abs_delta": 1.605207012289611e-05,
+          "path": "/ch38_reserved/records/0/sum_nll",
+          "rel_delta": 1.294117933882576e-08
+        },
+        {
+          "abs_delta": 4.1344446799485013e-07,
+          "path": "/ch38_reserved/records/1/content_sum_nll",
+          "rel_delta": 4.2098236537180204e-10
+        },
+        {
+          "abs_delta": 7.627335207871511e-07,
+          "path": "/ch38_reserved/records/1/sum_nll",
+          "rel_delta": 7.762215478499006e-10
+        },
+        {
+          "abs_delta": 1.2337218095126445e-05,
+          "path": "/ch38_reserved/records/2/content_sum_nll",
+          "rel_delta": 1.1112978120685664e-08
+        },
+        {
+          "abs_delta": 1.2487509593483992e-05,
+          "path": "/ch38_reserved/records/2/sum_nll",
+          "rel_delta": 1.1246685282753202e-08
+        },
+        {
+          "abs_delta": 5.146958983459626e-07,
+          "path": "/ch38_reserved/records/3/content_sum_nll",
+          "rel_delta": 5.23525652529341e-10
+        },
+        {
+          "abs_delta": 5.229688895269646e-07,
+          "path": "/ch38_reserved/records/3/sum_nll",
+          "rel_delta": 5.318788717067078e-10
+        },
+        {
+          "abs_delta": 4.068381713295821e-06,
+          "path": "/ch38_reserved/records/4/content_sum_nll",
+          "rel_delta": 3.6042777268354993e-09
+        },
+        {
+          "abs_delta": 4.071912371728104e-06,
+          "path": "/ch38_reserved/records/4/sum_nll",
+          "rel_delta": 3.606483373813169e-09
+        },
+        {
+          "abs_delta": 5.847574016115686e-06,
+          "path": "/ch38_reserved/records/5/content_sum_nll",
+          "rel_delta": 6.110172025098561e-09
+        },
+        {
+          "abs_delta": 5.942774350842228e-06,
+          "path": "/ch38_reserved/records/5/sum_nll",
+          "rel_delta": 6.208947002875377e-09
+        },
+        {
+          "abs_delta": 1.9160121155437082e-05,
+          "path": "/ch38_reserved/records/6/content_sum_nll",
+          "rel_delta": 1.715029292035618e-08
+        },
+        {
+          "abs_delta": 1.9150561911374098e-05,
+          "path": "/ch38_reserved/records/6/sum_nll",
+          "rel_delta": 1.7139583878860514e-08
+        },
+        {
+          "abs_delta": 4.617807121576334e-06,
+          "path": "/ch38_reserved/records/7/content_sum_nll",
+          "rel_delta": 4.869122963938079e-09
+        },
+        {
+          "abs_delta": 4.6034547267481685e-06,
+          "path": "/ch38_reserved/records/7/sum_nll",
+          "rel_delta": 4.853387758238558e-09
+        },
+        {
+          "abs_delta": 2.0198256152070826e-05,
+          "path": "/ch38_reserved/records/8/content_sum_nll",
+          "rel_delta": 1.685078889090137e-08
+        },
+        {
+          "abs_delta": 2.028996254921367e-05,
+          "path": "/ch38_reserved/records/8/sum_nll",
+          "rel_delta": 1.6924473518500523e-08
+        },
+        {
+          "abs_delta": 2.000030463022995e-06,
+          "path": "/ch38_reserved/records/9/content_sum_nll",
+          "rel_delta": 1.8154235639477059e-09
+        },
+        {
+          "abs_delta": 1.9989529391750693e-06,
+          "path": "/ch38_reserved/records/9/sum_nll",
+          "rel_delta": 1.8138707802719495e-09
+        },
+        {
+          "abs_delta": 2.4490786927344743e-06,
+          "path": "/ch38_reserved/records/10/content_sum_nll",
+          "rel_delta": 2.064575372130933e-09
+        },
+        {
+          "abs_delta": 2.4542662231397117e-06,
+          "path": "/ch38_reserved/records/10/sum_nll",
+          "rel_delta": 2.068777929947886e-09
+        },
+        {
+          "abs_delta": 1.856078824857832e-06,
+          "path": "/ch38_reserved/records/11/content_sum_nll",
+          "rel_delta": 1.665255722100283e-09
+        },
+        {
+          "abs_delta": 1.785708946044906e-06,
+          "path": "/ch38_reserved/records/11/sum_nll",
+          "rel_delta": 1.6020124442534097e-09
+        },
+        {
+          "abs_delta": 9.854654081209446e-06,
+          "path": "/ch38_reserved/records/12/content_sum_nll",
+          "rel_delta": 8.089431429698324e-09
+        },
+        {
+          "abs_delta": 9.84004623205692e-06,
+          "path": "/ch38_reserved/records/12/sum_nll",
+          "rel_delta": 8.075362115541667e-09
+        },
+        {
+          "abs_delta": 7.103853477019584e-06,
+          "path": "/ch38_reserved/records/13/content_sum_nll",
+          "rel_delta": 6.3191900047374995e-09
+        },
+        {
+          "abs_delta": 6.881930630697752e-06,
+          "path": "/ch38_reserved/records/13/sum_nll",
+          "rel_delta": 6.120920359654032e-09
+        },
+        {
+          "abs_delta": 8.772662152267685e-09,
+          "path": "/ch38_reserved/summary/content_bits_per_byte",
+          "rel_delta": 2.582190372101005e-09
+        },
+        {
+          "abs_delta": 1.8595699202705873e-08,
+          "path": "/ch38_reserved/summary/mean_nll",
+          "rel_delta": 2.6059684090585816e-09
+        },
+        {
+          "abs_delta": 2.335909653083945e-05,
+          "path": "/ch38_reserved/summary/perplexity",
+          "rel_delta": 1.8595698931539015e-08
+        },
+        {
+          "abs_delta": 4.016671118733939e-05,
+          "path": "/ch38_reserved/summary/sum_nll",
+          "rel_delta": 2.6059684680655164e-09
+        },
+        {
+          "abs_delta": 1.2081404232588966e-07,
+          "path": "/evaluation/by_kind/arithmetic/teacher_forced_mean_nll",
+          "rel_delta": 3.0530235546041253e-08
+        },
+        {
+          "abs_delta": 6.319818211864003e-06,
+          "path": "/evaluation/by_kind/arithmetic/teacher_forced_perplexity",
+          "rel_delta": 1.2081403504313167e-07
+        },
+        {
+          "abs_delta": 1.6913965907860984e-06,
+          "path": "/evaluation/by_kind/arithmetic/teacher_forced_sum_nll",
+          "rel_delta": 3.0530235513977456e-08
+        },
+        {
+          "abs_delta": 9.161007730185133e-08,
+          "path": "/evaluation/by_kind/context/teacher_forced_mean_nll",
+          "rel_delta": 2.5685136940704407e-08
+        },
+        {
+          "abs_delta": 3.2428192895395114e-06,
+          "path": "/evaluation/by_kind/context/teacher_forced_perplexity",
+          "rel_delta": 9.161007293348131e-08
+        },
+        {
+          "abs_delta": 1.0993209258458592e-06,
+          "path": "/evaluation/by_kind/context/teacher_forced_sum_nll",
+          "rel_delta": 2.5685136899200633e-08
+        },
+        {
+          "abs_delta": 7.672517998713602e-08,
+          "path": "/evaluation/by_kind/format/teacher_forced_mean_nll",
+          "rel_delta": 1.3830772110680098e-08
+        },
+        {
+          "abs_delta": 1.9685853487771965e-05,
+          "path": "/evaluation/by_kind/format/teacher_forced_perplexity",
+          "rel_delta": 7.672517705665237e-08
+        },
+        {
+          "abs_delta": 1.3810532379920915e-06,
+          "path": "/evaluation/by_kind/format/teacher_forced_sum_nll",
+          "rel_delta": 1.3830772092890495e-08
+        },
+        {
+          "abs_delta": 4.447519241779219e-09,
+          "path": "/evaluation/by_kind/tool/teacher_forced_mean_nll",
+          "rel_delta": 3.2670232219136236e-09
+        },
+        {
+          "abs_delta": 1.7351576175883565e-08,
+          "path": "/evaluation/by_kind/tool/teacher_forced_perplexity",
+          "rel_delta": 4.447519189820548e-09
+        },
+        {
+          "abs_delta": 1.3520458423954551e-06,
+          "path": "/evaluation/by_kind/tool/teacher_forced_sum_nll",
+          "rel_delta": 3.267023204744386e-09
+        },
+        {
+          "abs_delta": 5.6462201580842475e-09,
+          "path": "/evaluation/by_language/ar/teacher_forced_mean_nll",
+          "rel_delta": 3.3354849072084035e-09
+        },
+        {
+          "abs_delta": 3.068456422283816e-08,
+          "path": "/evaluation/by_language/ar/teacher_forced_perplexity",
+          "rel_delta": 5.646220169848612e-09
+        },
+        {
+          "abs_delta": 9.82442315944354e-07,
+          "path": "/evaluation/by_language/ar/teacher_forced_sum_nll",
+          "rel_delta": 3.3354849358551793e-09
+        },
+        {
+          "abs_delta": 5.977360606479465e-09,
+          "path": "/evaluation/by_language/en/teacher_forced_mean_nll",
+          "rel_delta": 3.277246638607138e-09
+        },
+        {
+          "abs_delta": 3.703547246658445e-08,
+          "path": "/evaluation/by_language/en/teacher_forced_perplexity",
+          "rel_delta": 5.977360478433979e-09
+        },
+        {
+          "abs_delta": 1.0400607379779103e-06,
+          "path": "/evaluation/by_language/en/teacher_forced_sum_nll",
+          "rel_delta": 3.277246614818501e-09
+        },
+        {
+          "abs_delta": 7.152557373046875e-07,
+          "path": "/evaluation/oracle/cases/0/min_top1_top2_margin",
+          "rel_delta": 1.5865100111425886e-06
+        },
+        {
+          "abs_delta": 9.5367431640625e-07,
+          "path": "/evaluation/oracle/cases/1/min_top1_top2_margin",
+          "rel_delta": 8.550187462860123e-06
+        },
+        {
+          "abs_delta": 2.384185791015625e-07,
+          "path": "/evaluation/oracle/cases/2/min_top1_top2_margin",
+          "rel_delta": 2.1977007654591764e-06
+        },
+        {
+          "abs_delta": 4.76837158203125e-07,
+          "path": "/evaluation/oracle/cases/3/min_top1_top2_margin",
+          "rel_delta": 1.182883206843689e-06
+        },
+        {
+          "abs_delta": 9.496120689789223e-08,
+          "path": "/evaluation/oracle/max_abs_teacher_forced_nll_ch25_delta",
+          "rel_delta": 0.21389604971197954
+        },
+        {
+          "abs_delta": 4.7135158443012415e-08,
+          "path": "/evaluation/records/0/teacher_forced/max_abs_mean_nll_ch25_delta",
+          "rel_delta": 0.281771617190468
+        },
+        {
+          "abs_delta": 2.855537375445749e-07,
+          "path": "/evaluation/records/0/teacher_forced/mean_nll",
+          "rel_delta": 1.6690023252116372e-07
+        },
+        {
+          "abs_delta": 1.5802760637839697e-06,
+          "path": "/evaluation/records/0/teacher_forced/perplexity",
+          "rel_delta": 2.855536967235497e-07
+        },
+        {
+          "abs_delta": 5.711074750891498e-07,
+          "path": "/evaluation/records/0/teacher_forced/sum_nll",
+          "rel_delta": 1.6690023252116372e-07
+        },
+        {
+          "abs_delta": 9.846526261014787e-08,
+          "path": "/evaluation/records/1/teacher_forced/max_abs_mean_nll_ch25_delta",
+          "rel_delta": 0.5425739446080222
+        },
+        {
+          "abs_delta": 2.1767455216092912e-07,
+          "path": "/evaluation/records/1/teacher_forced/mean_nll",
+          "rel_delta": 1.24136574901069e-07
+        },
+        {
+          "abs_delta": 1.2570331273664692e-06,
+          "path": "/evaluation/records/1/teacher_forced/perplexity",
+          "rel_delta": 2.1767452847962693e-07
+        },
+        {
+          "abs_delta": 4.3534910432185825e-07,
+          "path": "/evaluation/records/1/teacher_forced/sum_nll",
+          "rel_delta": 1.24136574901069e-07
+        },
+        {
+          "abs_delta": 1.215595350874292e-07,
+          "path": "/evaluation/records/2/teacher_forced/max_abs_mean_nll_ch25_delta",
+          "rel_delta": 0.6387075737426814
+        },
+        {
+          "abs_delta": 3.4355564171306696e-08,
+          "path": "/evaluation/records/2/teacher_forced/mean_nll",
+          "rel_delta": 2.549638103664998e-08
+        },
+        {
+          "abs_delta": 1.321889357974726e-07,
+          "path": "/evaluation/records/2/teacher_forced/perplexity",
+          "rel_delta": 3.435556354086267e-08
+        },
+        {
+          "abs_delta": 1.7864893351315914e-06,
+          "path": "/evaluation/records/2/teacher_forced/sum_nll",
+          "rel_delta": 2.5496381011298206e-08
+        },
+        {
+          "abs_delta": 5.707969481687332e-08,
+          "path": "/evaluation/records/3/teacher_forced/max_abs_mean_nll_ch25_delta",
+          "rel_delta": 0.600965316296546
+        },
+        {
+          "abs_delta": 5.70796947485519e-08,
+          "path": "/evaluation/records/3/teacher_forced/mean_nll",
+          "rel_delta": 4.205446531645743e-08
+        },
+        {
+          "abs_delta": 2.217894827793998e-07,
+          "path": "/evaluation/records/3/teacher_forced/perplexity",
+          "rel_delta": 5.707969315544537e-08
+        },
+        {
+          "abs_delta": 2.9681441304774125e-06,
+          "path": "/evaluation/records/3/teacher_forced/sum_nll",
+          "rel_delta": 4.2054465366794436e-08
+        },
+        {
+          "abs_delta": 8.930915612381796e-08,
+          "path": "/evaluation/records/4/teacher_forced/max_abs_mean_nll_ch25_delta",
+          "rel_delta": 0.9664046204173532
+        },
+        {
+          "abs_delta": 5.7069379000296294e-08,
+          "path": "/evaluation/records/4/teacher_forced/mean_nll",
+          "rel_delta": 4.550299163827766e-08
+        },
+        {
+          "abs_delta": 2.0002798395424293e-07,
+          "path": "/evaluation/records/4/teacher_forced/perplexity",
+          "rel_delta": 5.706937733400318e-08
+        },
+        {
+          "abs_delta": 2.853468942021209e-06,
+          "path": "/evaluation/records/4/teacher_forced/sum_nll",
+          "rel_delta": 4.550299151080721e-08
+        },
+        {
+          "abs_delta": 1.5141341634716808e-07,
+          "path": "/evaluation/records/5/teacher_forced/max_abs_mean_nll_ch25_delta",
+          "rel_delta": 0.9202156078754509
+        },
+        {
+          "abs_delta": 1.1744742955954734e-09,
+          "path": "/evaluation/records/5/teacher_forced/mean_nll",
+          "rel_delta": 7.942991114290088e-10
+        },
+        {
+          "abs_delta": 5.152337223535142e-09,
+          "path": "/evaluation/records/5/teacher_forced/perplexity",
+          "rel_delta": 1.1744743581648954e-09
+        },
+        {
+          "abs_delta": 5.872371389159525e-08,
+          "path": "/evaluation/records/5/teacher_forced/sum_nll",
+          "rel_delta": 7.942990994154752e-10
+        },
+        {
+          "abs_delta": 8.650970528378821e-08,
+          "path": "/evaluation/records/6/teacher_forced/max_abs_mean_nll_ch25_delta",
+          "rel_delta": 0.5471141358667576
+        },
+        {
+          "abs_delta": 6.607818536785715e-08,
+          "path": "/evaluation/records/6/teacher_forced/mean_nll",
+          "rel_delta": 4.828932216393922e-08
+        },
+        {
+          "abs_delta": 2.596201285065547e-07,
+          "path": "/evaluation/records/6/teacher_forced/perplexity",
+          "rel_delta": 6.60781831468517e-08
+        },
+        {
+          "abs_delta": 3.3039092670605896e-06,
+          "path": "/evaluation/records/6/teacher_forced/sum_nll",
+          "rel_delta": 4.8289322144467054e-08
+        },
+        {
+          "abs_delta": 6.085729353344504e-08,
+          "path": "/evaluation/records/7/teacher_forced/max_abs_mean_nll_ch25_delta",
+          "rel_delta": 0.9459279816916621
+        },
+        {
+          "abs_delta": 6.085729364890824e-08,
+          "path": "/evaluation/records/7/teacher_forced/mean_nll",
+          "rel_delta": 4.4656406581436334e-08
+        },
+        {
+          "abs_delta": 2.3777418167725273e-07,
+          "path": "/evaluation/records/7/teacher_forced/perplexity",
+          "rel_delta": 6.085729187446736e-08
+        },
+        {
+          "abs_delta": 3.0428646766722522e-06,
+          "path": "/evaluation/records/7/teacher_forced/sum_nll",
+          "rel_delta": 4.4656406496710725e-08
+        },
+        {
+          "abs_delta": 3.9609390078965134e-07,
+          "path": "/evaluation/records/8/teacher_forced/max_abs_mean_nll_ch25_delta",
+          "rel_delta": 0.8921845399986769
+        },
+        {
+          "abs_delta": 8.074325741347366e-08,
+          "path": "/evaluation/records/8/teacher_forced/mean_nll",
+          "rel_delta": 1.6666002191895128e-08
+        },
+        {
+          "abs_delta": 1.026056327191327e-05,
+          "path": "/evaluation/records/8/teacher_forced/perplexity",
+          "rel_delta": 8.074325408081357e-08
+        },
+        {
+          "abs_delta": 3.2297302965389463e-07,
+          "path": "/evaluation/records/8/teacher_forced/sum_nll",
+          "rel_delta": 1.6666002191895128e-08
+        },
+        {
+          "abs_delta": 3.6447271867245945e-09,
+          "path": "/evaluation/records/9/teacher_forced/max_abs_mean_nll_ch25_delta",
+          "rel_delta": 0.07569909539573808
+        },
+        {
+          "abs_delta": 9.265040468164898e-08,
+          "path": "/evaluation/records/9/teacher_forced/mean_nll",
+          "rel_delta": 1.4740380766066589e-08
+        },
+        {
+          "abs_delta": 4.972761689714389e-05,
+          "path": "/evaluation/records/9/teacher_forced/perplexity",
+          "rel_delta": 9.2650400456012e-08
+        },
+        {
+          "abs_delta": 3.706016187265959e-07,
+          "path": "/evaluation/records/9/teacher_forced/sum_nll",
+          "rel_delta": 1.4740380766066589e-08
+        },
+        {
+          "abs_delta": 6.246536621290488e-08,
+          "path": "/evaluation/records/10/teacher_forced/max_abs_mean_nll_ch25_delta",
+          "rel_delta": 0.9601573030768803
+        },
+        {
+          "abs_delta": 4.0918766508468707e-07,
+          "path": "/evaluation/records/10/teacher_forced/mean_nll",
+          "rel_delta": 7.780194873082255e-08
+        },
+        {
+          "abs_delta": 7.870984370583756e-05,
+          "path": "/evaluation/records/10/teacher_forced/perplexity",
+          "rel_delta": 4.091875813591049e-07
+        },
+        {
+          "abs_delta": 8.183753301693741e-07,
+          "path": "/evaluation/records/10/teacher_forced/sum_nll",
+          "rel_delta": 7.780194873082255e-08
+        },
+        {
+          "abs_delta": 4.1599758304755596e-08,
+          "path": "/evaluation/records/11/teacher_forced/max_abs_mean_nll_ch25_delta",
+          "rel_delta": 0.3925337833318991
+        },
+        {
+          "abs_delta": 4.1599758304755596e-08,
+          "path": "/evaluation/records/11/teacher_forced/mean_nll",
+          "rel_delta": 7.571351796512696e-09
+        },
+        {
+          "abs_delta": 1.0121910918314825e-05,
+          "path": "/evaluation/records/11/teacher_forced/perplexity",
+          "rel_delta": 4.159975746184533e-08
+        },
+        {
+          "abs_delta": 8.319951660951119e-08,
+          "path": "/evaluation/records/11/teacher_forced/sum_nll",
+          "rel_delta": 7.571351796512696e-09
+        },
+        {
+          "abs_delta": 2.8943924146318523e-08,
+          "path": "/evaluation/records/12/teacher_forced/max_abs_mean_nll_ch25_delta",
+          "rel_delta": 0.44381477471726094
+        },
+        {
+          "abs_delta": 2.67362503247881e-07,
+          "path": "/evaluation/records/12/teacher_forced/mean_nll",
+          "rel_delta": 9.191234464221702e-08
+        },
+        {
+          "abs_delta": 4.902453021315978e-06,
+          "path": "/evaluation/records/12/teacher_forced/perplexity",
+          "rel_delta": 2.6736246759991514e-07
+        },
+        {
+          "abs_delta": 5.34725006495762e-07,
+          "path": "/evaluation/records/12/teacher_forced/sum_nll",
+          "rel_delta": 9.191234464221702e-08
+        },
+        {
+          "abs_delta": 1.1710151914812172e-07,
+          "path": "/evaluation/records/13/teacher_forced/max_abs_mean_nll_ch25_delta",
+          "rel_delta": 0.7845323215678189
+        },
+        {
+          "abs_delta": 5.699442651163622e-08,
+          "path": "/evaluation/records/13/teacher_forced/mean_nll",
+          "rel_delta": 1.8687257903671082e-08
+        },
+        {
+          "abs_delta": 1.2033467875482984e-06,
+          "path": "/evaluation/records/13/teacher_forced/perplexity",
+          "rel_delta": 5.699442492095623e-08
+        },
+        {
+          "abs_delta": 1.1398885302327244e-07,
+          "path": "/evaluation/records/13/teacher_forced/sum_nll",
+          "rel_delta": 1.8687257903671082e-08
+        },
+        {
+          "abs_delta": 2.2078740613551417e-08,
+          "path": "/evaluation/records/14/teacher_forced/max_abs_mean_nll_ch25_delta",
+          "rel_delta": 0.11819383739275202
+        },
+        {
+          "abs_delta": 8.283606476311434e-07,
+          "path": "/evaluation/records/14/teacher_forced/mean_nll",
+          "rel_delta": 1.645927034004225e-07
+        },
+        {
+          "abs_delta": 0.00012703768271649096,
+          "path": "/evaluation/records/14/teacher_forced/perplexity",
+          "rel_delta": 8.283603045457074e-07
+        },
+        {
+          "abs_delta": 1.6567212952622867e-06,
+          "path": "/evaluation/records/14/teacher_forced/sum_nll",
+          "rel_delta": 1.645927034004225e-07
+        },
+        {
+          "abs_delta": 5.016662640855429e-09,
+          "path": "/evaluation/records/15/teacher_forced/max_abs_mean_nll_ch25_delta",
+          "rel_delta": 0.10331293301682888
+        },
+        {
+          "abs_delta": 3.847379517196714e-07,
+          "path": "/evaluation/records/15/teacher_forced/mean_nll",
+          "rel_delta": 7.102170774039885e-08
+        },
+        {
+          "abs_delta": 8.666023347814189e-05,
+          "path": "/evaluation/records/15/teacher_forced/perplexity",
+          "rel_delta": 3.847378777674289e-07
+        },
+        {
+          "abs_delta": 7.694759034393428e-07,
+          "path": "/evaluation/records/15/teacher_forced/sum_nll",
+          "rel_delta": 7.102170774039885e-08
+        },
+        {
+          "abs_delta": 2.2208773250061617e-07,
+          "path": "/evaluation/records/16/teacher_forced/max_abs_mean_nll_ch25_delta",
+          "rel_delta": 0.849059716089001
+        },
+        {
+          "abs_delta": 3.347325359115416e-07,
+          "path": "/evaluation/records/16/teacher_forced/mean_nll",
+          "rel_delta": 5.243152281566327e-08
+        },
+        {
+          "abs_delta": 0.00019829607856536313,
+          "path": "/evaluation/records/16/teacher_forced/perplexity",
+          "rel_delta": 3.347324799161322e-07
+        },
+        {
+          "abs_delta": 1.0041976068464464e-06,
+          "path": "/evaluation/records/16/teacher_forced/sum_nll",
+          "rel_delta": 5.243152276928939e-08
+        },
+        {
+          "abs_delta": 5.452432046600583e-08,
+          "path": "/evaluation/records/17/teacher_forced/max_abs_mean_nll_ch25_delta",
+          "rel_delta": 0.27344314133881387
+        },
+        {
+          "abs_delta": 2.633671183360775e-07,
+          "path": "/evaluation/records/17/teacher_forced/mean_nll",
+          "rel_delta": 5.384877232675112e-08
+        },
+        {
+          "abs_delta": 3.504592430658704e-05,
+          "path": "/evaluation/records/17/teacher_forced/perplexity",
+          "rel_delta": 2.6336708375583e-07
+        },
+        {
+          "abs_delta": 7.901013550082325e-07,
+          "path": "/evaluation/records/17/teacher_forced/sum_nll",
+          "rel_delta": 5.3848772326751114e-08
+        },
+        {
+          "abs_delta": 8.49742889386107e-08,
+          "path": "/evaluation/records/18/teacher_forced/max_abs_mean_nll_ch25_delta",
+          "rel_delta": 0.4094896965553021
+        },
+        {
+          "abs_delta": 3.300509954229369e-07,
+          "path": "/evaluation/records/18/teacher_forced/mean_nll",
+          "rel_delta": 7.876717010362211e-08
+        },
+        {
+          "abs_delta": 2.179546405045585e-05,
+          "path": "/evaluation/records/18/teacher_forced/perplexity",
+          "rel_delta": 3.3005094092717676e-07
+        },
+        {
+          "abs_delta": 9.901529871569892e-07,
+          "path": "/evaluation/records/18/teacher_forced/sum_nll",
+          "rel_delta": 7.876717017427715e-08
+        },
+        {
+          "abs_delta": 4.044555623750057e-08,
+          "path": "/evaluation/records/19/teacher_forced/max_abs_mean_nll_ch25_delta",
+          "rel_delta": 0.17361435474009512
+        },
+        {
+          "abs_delta": 4.044555623750057e-08,
+          "path": "/evaluation/records/19/teacher_forced/mean_nll",
+          "rel_delta": 8.525245108267735e-09
+        },
+        {
+          "abs_delta": 4.647883002917297e-06,
+          "path": "/evaluation/records/19/teacher_forced/perplexity",
+          "rel_delta": 4.044555538062344e-08
+        },
+        {
+          "abs_delta": 1.213366687125017e-07,
+          "path": "/evaluation/records/19/teacher_forced/sum_nll",
+          "rel_delta": 8.525245108267735e-09
+        },
+        {
+          "abs_delta": 1.0685013585032266e-07,
+          "path": "/evaluation/records/20/teacher_forced/max_abs_mean_nll_ch25_delta",
+          "rel_delta": 0.8885081572472674
+        },
+        {
+          "abs_delta": 1.0475289080602579e-07,
+          "path": "/evaluation/records/20/teacher_forced/mean_nll",
+          "rel_delta": 5.662240309897489e-08
+        },
+        {
+          "abs_delta": 6.662264473433765e-07,
+          "path": "/evaluation/records/20/teacher_forced/perplexity",
+          "rel_delta": 1.0475288524770868e-07
+        },
+        {
+          "abs_delta": 2.0950578161205158e-07,
+          "path": "/evaluation/records/20/teacher_forced/sum_nll",
+          "rel_delta": 5.662240309897489e-08
+        },
+        {
+          "abs_delta": 6.66578356955938e-08,
+          "path": "/evaluation/records/21/teacher_forced/max_abs_mean_nll_ch25_delta",
+          "rel_delta": 0.6736622743646941
+        },
+        {
+          "abs_delta": 1.717607434059687e-07,
+          "path": "/evaluation/records/21/teacher_forced/mean_nll",
+          "rel_delta": 8.593544881491341e-08
+        },
+        {
+          "abs_delta": 1.2675238743042883e-06,
+          "path": "/evaluation/records/21/teacher_forced/perplexity",
+          "rel_delta": 1.7176072872089255e-07
+        },
+        {
+          "abs_delta": 3.435214868119374e-07,
+          "path": "/evaluation/records/21/teacher_forced/sum_nll",
+          "rel_delta": 8.593544881491341e-08
+        },
+        {
+          "abs_delta": 5.5256353270749514e-08,
+          "path": "/evaluation/records/22/teacher_forced/max_abs_mean_nll_ch25_delta",
+          "rel_delta": 0.20717094502921168
+        },
+        {
+          "abs_delta": 1.343773980977403e-09,
+          "path": "/evaluation/records/22/teacher_forced/mean_nll",
+          "rel_delta": 3.0822578218496005e-10
+        },
+        {
+          "abs_delta": 1.0512904680126667e-07,
+          "path": "/evaluation/records/22/teacher_forced/perplexity",
+          "rel_delta": 1.343773900832704e-09
+        },
+        {
+          "abs_delta": 2.687547961954806e-09,
+          "path": "/evaluation/records/22/teacher_forced/sum_nll",
+          "rel_delta": 3.0822578218496005e-10
+        },
+        {
+          "abs_delta": 2.601811885938332e-07,
+          "path": "/evaluation/records/23/teacher_forced/max_abs_mean_nll_ch25_delta",
+          "rel_delta": 0.7455082486830531
+        },
+        {
+          "abs_delta": 6.934931278124168e-07,
+          "path": "/evaluation/records/23/teacher_forced/mean_nll",
+          "rel_delta": 9.104533090278373e-08
+        },
+        {
+          "abs_delta": 0.0014095065480432822,
+          "path": "/evaluation/records/23/teacher_forced/perplexity",
+          "rel_delta": 6.934928872926341e-07
+        },
+        {
+          "abs_delta": 1.3869862556248336e-06,
+          "path": "/evaluation/records/23/teacher_forced/sum_nll",
+          "rel_delta": 9.104533090278373e-08
+        },
+        {
+          "abs_delta": 1.655702241976087e-10,
+          "path": "/evaluation/summary/teacher_forced_mean_nll",
+          "rel_delta": 9.416305821577029e-11
+        },
+        {
+          "abs_delta": 9.607656892285377e-10,
+          "path": "/evaluation/summary/teacher_forced_perplexity",
+          "rel_delta": 1.6557020641345365e-10
+        },
+        {
+          "abs_delta": 5.761842203355627e-08,
+          "path": "/evaluation/summary/teacher_forced_sum_nll",
+          "rel_delta": 9.416303208863488e-11
+        }
+      ],
+      "errors": [],
+      "exact_successes": 0,
+      "float_changes": 162,
+      "greedy_decisions": 336,
+      "historical_sha256": "1c827bb2c7036ec454ff73a4e8edfebe1c2d500cbde2cd9a4635682bddde3d8a",
+      "max_abs_float_delta": 0.0014095065480432822,
+      "max_mean_nll_abs_delta": 8.283606476311434e-07,
+      "max_rel_float_delta": 0.9664046204173532,
+      "passed": true,
+      "task_records": 24
+    }
+  },
+  "status": "PASS_NUMERIC_AND_SEMANTIC"
+}

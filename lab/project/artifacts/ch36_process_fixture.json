@@ -1,0 +1,289 @@
+{
+  "chapter": 36,
+  "version": 1,
+  "fixture_only": true,
+  "status": "PASS",
+  "runtime": {
+    "python": "3.12.16",
+    "system": "Linux",
+    "start_method": "spawn"
+  },
+  "fixture_limits": {
+    "sleep_s": 30,
+    "generation_timeout_s": 0.4,
+    "startup_timeout_s": 0.75,
+    "queue_max_pending": 2,
+    "queue_generation_timeout_s": 10
+  },
+  "assertions": {
+    "generation": {
+      "initial_success": true,
+      "generation_timeout_error": true,
+      "expired_same_pid": true,
+      "generation_timeout_precedes_fixture_sleep": true,
+      "old_pid_reaped_before_retry": true,
+      "recovery_success": true,
+      "new_worker_pid": true,
+      "recovery_fresh_backend": true,
+      "recovery_worker_reaped_on_close": true
+    },
+    "startup": {
+      "startup_timeout_error": true,
+      "startup_timeout_precedes_fixture_sleep": true,
+      "no_generation_after_startup_timeout": true,
+      "startup_pid_reaped_before_close": true
+    },
+    "queue_and_close": {
+      "queue_full_error": true,
+      "queue_full_does_not_dispatch": true,
+      "max_two_pending_one_active": true,
+      "fifo_completion_indices": true,
+      "queue_same_pid": true,
+      "close_rejects_pending": true,
+      "close_rejects_new": true,
+      "pending_rejected_before_active_finishes": true,
+      "close_current_active_completes": true,
+      "close_reaps_pid": true,
+      "close_state_empty": true
+    }
+  },
+  "assertion_count": 24,
+  "observed": {
+    "generation": {
+      "initial": {
+        "version": 1,
+        "request_id": "initial",
+        "status": "ok",
+        "timing": {
+          "queue_s": 4.259799970895983e-05,
+          "startup_s": 0.08170602999962284,
+          "generation_s": 0.0004379820020403713
+        },
+        "worker_pid": 8,
+        "result": {
+          "text": "بديل محلي",
+          "call_index": 1,
+          "pid": 8
+        }
+      },
+      "initial_submit_wall_s": 0.08256835299835075,
+      "timeout": {
+        "version": 1,
+        "request_id": "hang",
+        "status": "error",
+        "timing": {
+          "queue_s": 3.51269991369918e-05,
+          "startup_s": 0.0,
+          "generation_s": 0.40091611399839167
+        },
+        "worker_pid": 8,
+        "error": {
+          "code": "generation_timeout",
+          "message": "Generation deadline exceeded; worker stopped."
+        }
+      },
+      "timeout_submit_wall_s": 0.4010836469969945,
+      "old_pid_check_before_retry": {
+        "valid_pid": true,
+        "absent_from_active_children": true,
+        "posix_pid_missing": true
+      },
+      "recovery": {
+        "version": 1,
+        "request_id": "after-timeout",
+        "status": "ok",
+        "timing": {
+          "queue_s": 4.100200021639466e-05,
+          "startup_s": 0.08620337699903757,
+          "generation_s": 0.00045512400174629875
+        },
+        "worker_pid": 12,
+        "result": {
+          "text": "بديل محلي",
+          "call_index": 1,
+          "pid": 12
+        }
+      },
+      "recovery_submit_wall_s": 0.08687953600019682,
+      "new_pid_check_after_close": {
+        "valid_pid": true,
+        "absent_from_active_children": true,
+        "posix_pid_missing": true
+      }
+    },
+    "startup": {
+      "timeout": {
+        "version": 1,
+        "request_id": "startup-hang",
+        "status": "error",
+        "timing": {
+          "queue_s": 2.778499765554443e-05,
+          "startup_s": 0.7509625070015318,
+          "generation_s": 0.0
+        },
+        "worker_pid": 16,
+        "error": {
+          "code": "startup_timeout",
+          "message": "Worker startup deadline exceeded."
+        }
+      },
+      "submit_wall_s": 0.7515026940018288,
+      "pid_check_after_timeout": {
+        "valid_pid": true,
+        "absent_from_active_children": true,
+        "posix_pid_missing": true
+      }
+    },
+    "queue_and_close": {
+      "initial": {
+        "version": 1,
+        "request_id": "queue-initial",
+        "status": "ok",
+        "timing": {
+          "queue_s": 9.037899872055277e-05,
+          "startup_s": 0.09156503700069152,
+          "generation_s": 0.0005571490000875201
+        },
+        "worker_pid": 19,
+        "result": {
+          "text": "بديل محلي",
+          "call_index": 1,
+          "pid": 19
+        }
+      },
+      "active": {
+        "version": 1,
+        "request_id": "active",
+        "status": "ok",
+        "timing": {
+          "queue_s": 6.38249985058792e-05,
+          "startup_s": 0.0,
+          "generation_s": 0.0050166879991593305
+        },
+        "worker_pid": 19,
+        "result": {
+          "text": "بديل محلي",
+          "call_index": 2,
+          "pid": 19
+        }
+      },
+      "pending_1": {
+        "version": 1,
+        "request_id": "pending-1",
+        "status": "ok",
+        "timing": {
+          "queue_s": 0.0021076020020700525,
+          "startup_s": 0.0,
+          "generation_s": 0.0008887730000424199
+        },
+        "worker_pid": 19,
+        "result": {
+          "text": "بديل محلي",
+          "call_index": 3,
+          "pid": 19
+        }
+      },
+      "pending_2": {
+        "version": 1,
+        "request_id": "pending-2",
+        "status": "ok",
+        "timing": {
+          "queue_s": 0.0025084230001084507,
+          "startup_s": 0.0,
+          "generation_s": 0.0005796119985461701
+        },
+        "worker_pid": 19,
+        "result": {
+          "text": "بديل محلي",
+          "call_index": 4,
+          "pid": 19
+        }
+      },
+      "overflow": {
+        "version": 1,
+        "request_id": "overflow",
+        "status": "error",
+        "timing": {
+          "queue_s": 0.0,
+          "startup_s": 0.0,
+          "generation_s": 0.0
+        },
+        "worker_pid": null,
+        "error": {
+          "code": "queue_full",
+          "message": "Serving queue is full."
+        }
+      },
+      "overflow_submit_wall_s": 2.9294002160895616e-05,
+      "full_snapshot": {
+        "pending": 2,
+        "active": true,
+        "closed": false,
+        "worker_pid": 19
+      },
+      "close_pending": {
+        "version": 1,
+        "request_id": "pending-close",
+        "status": "error",
+        "timing": {
+          "queue_s": 0.005885866001335671,
+          "startup_s": 0.0,
+          "generation_s": 0.0
+        },
+        "worker_pid": null,
+        "error": {
+          "code": "service_closed",
+          "message": "Serving supervisor is closed."
+        }
+      },
+      "close_new": {
+        "version": 1,
+        "request_id": "new-after-close",
+        "status": "error",
+        "timing": {
+          "queue_s": 0.0,
+          "startup_s": 0.0,
+          "generation_s": 0.0
+        },
+        "worker_pid": null,
+        "error": {
+          "code": "service_closed",
+          "message": "Serving supervisor is closed."
+        }
+      },
+      "close_active": {
+        "version": 1,
+        "request_id": "active-close",
+        "status": "ok",
+        "timing": {
+          "queue_s": 0.0023588110016135033,
+          "startup_s": 0.0,
+          "generation_s": 0.007467409999662777
+        },
+        "worker_pid": 19,
+        "result": {
+          "text": "بديل محلي",
+          "call_index": 5,
+          "pid": 19
+        }
+      },
+      "close_pid_check": {
+        "valid_pid": true,
+        "absent_from_active_children": true,
+        "posix_pid_missing": true
+      },
+      "closed_snapshot": {
+        "pending": 0,
+        "active": false,
+        "closed": true,
+        "worker_pid": null
+      }
+    }
+  },
+  "limitations": [
+    "PIDs and wall timings vary between runs; compare assertions, not measured values.",
+    "The backend is a local fixture, not a frozen language model or a production load test.",
+    "A timeout triggers terminate/join and if needed kill; OS scheduling and reaping add time.",
+    "Queue admission is bounded, not a separate queue-age deadline or tensor batching."
+  ]
+}

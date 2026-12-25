@@ -1,0 +1,195 @@
+{
+  "audit_test_model_evaluations": 0,
+  "chapter": 23,
+  "checkpoint": {
+    "attempted_windows": 94,
+    "completed_updates": 94,
+    "cursor": {
+      "epoch": 12,
+      "next_window": 0
+    },
+    "metadata_sha256": "2ef1c5f69ecb84974e7c9173021c2af2e974fe7099f76c5fed0e260a3123be25",
+    "model_parameters": 147776,
+    "model_sha256": "f756c10c47e81f90e1cfeb643345e89da63e0260fdb17f69a77fcf720429946e",
+    "model_tensors": 20,
+    "moments_first": 20,
+    "moments_second": 20,
+    "rng_bytes": 5056,
+    "tensor_payload_bytes": 1778368,
+    "tensors": 61,
+    "zip_members": 63
+  },
+  "epoch_rows": 13,
+  "files": [
+    {
+      "bytes": 56388,
+      "filename": "ch23_train_report.json",
+      "sha256": "3b48b38fdd2630a0176605162bffd352cff980af03481bb5617ea482d0c7fa3b"
+    },
+    {
+      "bytes": 14719,
+      "filename": "ch23_history.csv",
+      "sha256": "fd5611f3f7374f336e19b08aca328bbc149c4540b767c4f5c538aa04dfd2e0cd"
+    },
+    {
+      "bytes": 3778,
+      "filename": "ch23_epochs.csv",
+      "sha256": "fc36405ec78ac7a6d83740353241a9de3819b23351f8d69368e859a7b2dec1fe"
+    },
+    {
+      "bytes": 1808097,
+      "filename": "ch23_pretrained.ckpt",
+      "sha256": "6ba366c843259fc90214cd70d19788e6af9e768edb67bd388f79dc9538fe13d5"
+    },
+    {
+      "bytes": 9306,
+      "filename": "ch23_generations.json",
+      "sha256": "14103311f754cfd9b1b28936baae025d6765b7708fca2e8050fb3518354c756d"
+    },
+    {
+      "bytes": 2067,
+      "filename": "ch23_heldout_report.json",
+      "sha256": "32db82b45e46880ffb927744c49d2140dde1de45e3d8d9de8421183a4868a67f"
+    },
+    {
+      "bytes": 15826,
+      "filename": "ch23_resource_profile.json",
+      "sha256": "0b47b5b39750d551f3a349d1d7742a08787777fe21c69bf5fd7281fdb36c4cbb"
+    }
+  ],
+  "fixed_train_val_evaluations": 26,
+  "heldout": {
+    "budget": {
+      "content_target_count": 1453,
+      "documents": 14,
+      "fingerprint": "0cb42d2b61267be8f8d6fded3bfd052a29b9c2a039530470f6fa90c59e23ee84",
+      "language_target_counts": {
+        "ar": 716,
+        "en": 751
+      },
+      "target_count": 1467,
+      "utf8_bytes": 3941
+    },
+    "content_bits_per_byte": 2.812958329546566,
+    "independent_packed_rows": 14,
+    "mean_nll": 5.250332185908411,
+    "perplexity": 190.6295824030482,
+    "recorded_weights_unchanged": true,
+    "report_sha256": "32db82b45e46880ffb927744c49d2140dde1de45e3d8d9de8421183a4868a67f",
+    "reported_evaluation_passes": 1,
+    "selected_checkpoint_sha256": "6ba366c843259fc90214cd70d19788e6af9e768edb67bd388f79dc9538fe13d5"
+  },
+  "reader": "Python standard library only",
+  "resource_profile": {
+    "independent_micro_batches": 29,
+    "independent_padded_slots": 12575,
+    "independent_targets": 11522,
+    "repeats": 3,
+    "summary_min_median_max": {
+      "current_rss_kib_after_measurement": {
+        "max": 283856,
+        "median": 283580,
+        "min": 283412
+      },
+      "lifetime_peak_rss_kib_through_measurement": {
+        "max": 293836,
+        "median": 293344,
+        "min": 293176
+      },
+      "padded_slots_per_second": {
+        "max": 5905.6080640871005,
+        "median": 5453.341029625939,
+        "min": 4529.2066791341795
+      },
+      "process_cpu_time_seconds": {
+        "max": 2.764522298,
+        "median": 2.30299729,
+        "min": 2.127944475
+      },
+      "process_cpu_to_wall_ratio": {
+        "max": 0.9993483937566275,
+        "median": 0.998729989079471,
+        "min": 0.9957131496395205
+      },
+      "target_tokens_per_second": {
+        "max": 5411.086768541676,
+        "median": 4996.691478596427,
+        "min": 4149.941897175667
+      },
+      "updates_per_second": {
+        "max": 3.75704687973732,
+        "median": 3.4693223250105376,
+        "min": 2.8814038515366547
+      },
+      "wall_time_seconds": {
+        "max": 2.776424414,
+        "median": 2.305925841,
+        "min": 2.129331961
+      }
+    },
+    "timing_is_nondeterministic": true,
+    "trace_equals_main_epoch2": true
+  },
+  "scope": [
+    "Independently recomputes BPE tokens, document and byte budgets, fingerprints, packing, complete window plan, clocks and arithmetic.",
+    "Checks ZIP CRC and every raw tensor's size, hash, dtype, shape, finiteness, optimizer clocks and selected model weight digest.",
+    "Heldout test tokens recomputed only after final heldout report provenance is verified; no model inference in this audit.",
+    "Reported one-time heldout execution, unchanged weights and generation restoration are checked for evidence consistency; model execution is not repeated.",
+    "Discarded candidate checkpoint hashes are covered by recorded selection trace, not independently opened.",
+    "Throughput and RSS are reported separately and checked arithmetically; no performance timings are rerun here."
+  ],
+  "status": "PASS",
+  "terminal_checkpoint": null,
+  "train_val_token_budgets": {
+    "train": {
+      "content_target_count": 11406,
+      "documents": 116,
+      "fingerprint": "7ca78b26e8c529b8355bc418b3fe7690dafd768923e9d0488b111557f3d5d6b1",
+      "language_target_counts": {
+        "ar": 5683,
+        "en": 5839
+      },
+      "target_count": 11522,
+      "utf8_bytes": 32693
+    },
+    "val": {
+      "content_target_count": 1438,
+      "documents": 14,
+      "fingerprint": "4331b49b4b471f090243f31a8dc10d55e1004cce0f98ea1b4f18155880fd2aa3",
+      "language_target_counts": {
+        "ar": 712,
+        "en": 740
+      },
+      "target_count": 1452,
+      "utf8_bytes": 3911
+    }
+  },
+  "training": {
+    "approximate_training_flops_6PD": 122592605184,
+    "clipped_windows": 15,
+    "epochs": 12,
+    "independent_order_sha256": "f49718ad1c55d761f88bfd46cb023263d08bc6ffe38980b34648a049ec361275",
+    "selected_candidate_epochs": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      9,
+      10,
+      11,
+      12
+    ],
+    "selected_epoch": 12,
+    "selected_val_nll": 5.177596881369914,
+    "skipped_windows": 0,
+    "successful_updates": 94,
+    "updated_targets": 138264,
+    "windows": 94
+  },
+  "training_report_test_evaluations": 0,
+  "training_report_test_tokens_encoded": 0,
+  "window_rows": 94
+}

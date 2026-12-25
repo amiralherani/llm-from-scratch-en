@@ -1,0 +1,266 @@
+{
+  "backend": {
+    "cuda_available": false,
+    "device_used": "cpu",
+    "python": "3.12.16",
+    "torch_version": "2.5.1+cpu"
+  },
+  "batch": {
+    "embedding_dtype": "torch.float32",
+    "embedding_shape": [
+      2,
+      100,
+      64
+    ],
+    "id_dtype": "torch.int64",
+    "ignore_index": -100,
+    "input_shape": [
+      2,
+      100
+    ],
+    "label_dtype": "torch.int64",
+    "labels_shape": [
+      2,
+      100
+    ],
+    "lengths": [
+      100,
+      96
+    ],
+    "mask_dtype": "torch.bool",
+    "mask_shape": [
+      2,
+      100
+    ],
+    "pad_positions": 4,
+    "valid_positions": 196
+  },
+  "chapter": "CH03",
+  "config_sha256": "62924f6ffbe9676df83201a47ab42faff146d99c828f21aa9d747114774e1c73",
+  "data": {
+    "documents": [
+      {
+        "content_tokens": 99,
+        "id": "ch02-ar-001",
+        "language": "ar"
+      },
+      {
+        "content_tokens": 95,
+        "id": "ch02-en-001",
+        "language": "en"
+      }
+    ],
+    "source_sha256": "1c13ae907d5fddf900b63cc1eec81563329bb20108e20aebb9968e0917733f31",
+    "source_split": "train"
+  },
+  "embedding": {
+    "batch_output_bytes": 51200,
+    "grad_bytes_if_materialized": 196608,
+    "gradient_check": {
+      "exact": true,
+      "expected_per_dimension_a": 2.0,
+      "expected_per_dimension_b": 1.0,
+      "id_a": 605,
+      "id_b": 450,
+      "pad_abs_max": 0.0
+    },
+    "one_hot_lookup_max_abs_error": 0.0,
+    "parameters": 49152,
+    "shape": [
+      768,
+      64
+    ],
+    "weight_bytes": 196608
+  },
+  "implementation_sha256": {
+    "embedding.py": "b65125db21b26eceb959dbe77a08679f62bf1cf709b45ccfe8d6957b577a22d5",
+    "run_ch03.py": "f16281c183f07504cef8aa0c160975e4799af42d59883fa87796053a4cdd91fb",
+    "tensor_batch.py": "ae63d9b447784b2d7e2f3e9433218f62d3379bfc9c217b561394ef072ac445d7"
+  },
+  "schema_version": 1,
+  "synthetic_embedding_probe": {
+    "active_unique_input_ids": 143,
+    "final_loss": 1.208141803741455,
+    "initial_loss": 11.6900634765625,
+    "learning_rate": 4.0,
+    "loss_history": [
+      {
+        "loss": 11.6900634765625,
+        "step": 0
+      },
+      {
+        "loss": 11.045220375061035,
+        "step": 1
+      },
+      {
+        "loss": 10.435949325561523,
+        "step": 2
+      },
+      {
+        "loss": 9.860284805297852,
+        "step": 3
+      },
+      {
+        "loss": 9.316375732421875,
+        "step": 4
+      },
+      {
+        "loss": 8.802469253540039,
+        "step": 5
+      },
+      {
+        "loss": 8.316910743713379,
+        "step": 6
+      },
+      {
+        "loss": 7.858136177062988,
+        "step": 7
+      },
+      {
+        "loss": 7.424668788909912,
+        "step": 8
+      },
+      {
+        "loss": 7.015111923217773,
+        "step": 9
+      },
+      {
+        "loss": 6.628147602081299,
+        "step": 10
+      },
+      {
+        "loss": 6.262527942657471,
+        "step": 11
+      },
+      {
+        "loss": 5.917076587677002,
+        "step": 12
+      },
+      {
+        "loss": 5.590681552886963,
+        "step": 13
+      },
+      {
+        "loss": 5.282289981842041,
+        "step": 14
+      },
+      {
+        "loss": 4.990910053253174,
+        "step": 15
+      },
+      {
+        "loss": 4.715603828430176,
+        "step": 16
+      },
+      {
+        "loss": 4.455483436584473,
+        "step": 17
+      },
+      {
+        "loss": 4.209712028503418,
+        "step": 18
+      },
+      {
+        "loss": 3.9774973392486572,
+        "step": 19
+      },
+      {
+        "loss": 3.758092164993286,
+        "step": 20
+      },
+      {
+        "loss": 3.5507893562316895,
+        "step": 21
+      },
+      {
+        "loss": 3.35492205619812,
+        "step": 22
+      },
+      {
+        "loss": 3.1698591709136963,
+        "step": 23
+      },
+      {
+        "loss": 2.995004653930664,
+        "step": 24
+      },
+      {
+        "loss": 2.8297951221466064,
+        "step": 25
+      },
+      {
+        "loss": 2.673699140548706,
+        "step": 26
+      },
+      {
+        "loss": 2.5262138843536377,
+        "step": 27
+      },
+      {
+        "loss": 2.386863946914673,
+        "step": 28
+      },
+      {
+        "loss": 2.255200147628784,
+        "step": 29
+      },
+      {
+        "loss": 2.1307997703552246,
+        "step": 30
+      },
+      {
+        "loss": 2.013261318206787,
+        "step": 31
+      },
+      {
+        "loss": 1.9022067785263062,
+        "step": 32
+      },
+      {
+        "loss": 1.7972779273986816,
+        "step": 33
+      },
+      {
+        "loss": 1.6981370449066162,
+        "step": 34
+      },
+      {
+        "loss": 1.6044652462005615,
+        "step": 35
+      },
+      {
+        "loss": 1.5159603357315063,
+        "step": 36
+      },
+      {
+        "loss": 1.4323374032974243,
+        "step": 37
+      },
+      {
+        "loss": 1.3533273935317993,
+        "step": 38
+      },
+      {
+        "loss": 1.2786757946014404,
+        "step": 39
+      },
+      {
+        "loss": 1.208141803741455,
+        "step": 40
+      }
+    ],
+    "objective": "synthetic deterministic vector target per unique valid input id; half squared L2 averaged over unique rows",
+    "optimizer": "SGD",
+    "scope": "synthetic regression only; not LM training, no next-token loss, no semantic embedding or quality claim",
+    "steps": 40,
+    "weight_sha256_final_fp32_le": "28eeecdd4f2852bd0a86d0b2dbcf1ff2fc3dd6d20cf6c09a9c57b68c18d207db",
+    "weight_sha256_initial_fp32_le": "d473f89d6907129cfbae06c03850259fe1d4fd780f2a275f91fb9f869b8b5565"
+  },
+  "tokenizer": {
+    "bos_id": 257,
+    "eos_id": 258,
+    "pad_id": 256,
+    "sha256": "0da3c56f7b1f6990a00a3b5a0eb016caaca6052ccf47f273b4f6a087be7308a1",
+    "vocab_size": 768
+  }
+}

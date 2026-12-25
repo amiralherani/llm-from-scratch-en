@@ -1,0 +1,81 @@
+{
+  "artifact_sha256": {
+    "ch37/cli_smoke.json": "063b75ad24301c90a37d6ca03135a7c21933b5ca0e4708eb2d3a6fd453830797",
+    "ch37/data_manifest.json": "82abffd09a26b95b7cc875ae61241a53585eb423d06e7d424973f4a6fbce69e6",
+    "ch37/inference_report.json": "7e74cca953d1bcf88f819e8b5ef27ee00b372b1fffdf07faf307dbec9a7f78be",
+    "ch37/model_config.json": "d68ca6193585d645f41422cf5d05db52c3a1fa54b1d4c1a1260cd878a771b167",
+    "ch37/report.json": "53f196970c31fb56c09c5e7178adb14595864900c746734c5e59edcaa4b5c077",
+    "ch37/request_plan.json": "23f541738ffec1691883763c51b784bc1851ae813c182d121937e6cfa66bc379",
+    "ch37/run_manifest.json": "30947e9b9b9c35b6e944c9b1178f5a893c2320bdddddabaa27f4662c7c270de8",
+    "ch37/runs.jsonl": "ac148153e9acef2f42c48999b6b33f3f9e563a352eaf9afad3f75855e8501bfb",
+    "ch37/smoke_terminal.ckpt": "90f8e28e251bf3f2c121299149bc41a3604f62b18d729adb2304418061a58196",
+    "ch37/summary.csv": "6257703417f4e501a080ffb0f97d5edcfa20691913ec55eb827cb9f0e07fa6ac",
+    "ch37/timing.json": "a3afda5b507fac608a09f1a0210b9875383dd00d87d62981555b1d2982cc3566",
+    "ch37/tokenizer.json": "ad872e4e0c84c94d52bcfdee108787256f0bd7b22fca9646557fe912eae66dbd",
+    "ch37/training_report.json": "9f1e8d4410690b35ce054b923f86928105d5fab3da34bec2cc3172fcb6d3972e",
+    "ch37_audit.json": "028b4f53a71cfd942f42617c9035bca0dd15d00c36576e1581659ecc19fc5759",
+    "ch37_environment.json": "bdbd1d7513d12dbe460e7818483f691dde2a4b31f23084308fc9f11116a2707b",
+    "ch37_full_prefix_oracle.json": "3c679d371957f7704059c21dab66f0cac0b2e77d04c104e29c2e47d4f94c6da5"
+  },
+  "book_sanity_examples": "3/3 PASS",
+  "chapter": 37,
+  "cli_fresh_exact": true,
+  "date": "2026-12-23",
+  "deterministic_replay_files": 12,
+  "engineering_status": "PASS",
+  "environment": {
+    "fresh_venv": true,
+    "offline_hash_locked_wheels": 10,
+    "pip_check": "PASS",
+    "platform": "Linux x86_64",
+    "python": "3.12.16",
+    "torch": "2.5.1+cpu",
+    "wheel_binaries_in_zip": false
+  },
+  "frozen_config_before_training": true,
+  "full_prefix_greedy_decisions": 25,
+  "full_prefix_oracle": "PASS",
+  "historical_payload_changes": [
+    "CHANGELOG.md",
+    "README.md"
+  ],
+  "historical_weights_loaded": 0,
+  "independent_audit": "PASS",
+  "limitations": "CPU only; tiny original synthetic bilingual corpus; test visible but not tokenized/scored; no CH38 final training or SFT; serial local service; lock Linux py312 specific, wheels excluded.",
+  "live_http": {
+    "context_rejected": 2,
+    "repeat_exact": true,
+    "success": 4,
+    "utf8_valid": 3
+  },
+  "model": {
+    "context": 128,
+    "params": 131392,
+    "successful_updates": 14,
+    "trained_targets": 6144,
+    "vocab": 512
+  },
+  "nll_oracle": {
+    "max_abs_mean_nll_difference": 1.2413440941827503e-08,
+    "train_targets": 3072,
+    "val_targets": 725
+  },
+  "previous_manifest_verified": 887,
+  "quality_status": "weak text / 1 invalid UTF-8, not generalization benchmark",
+  "reload_exact_generation_cases": 4,
+  "reload_exact_logit_cases": 4,
+  "scope": "independent smoke, not CH38 final training",
+  "test_model_forwards": 0,
+  "test_tokens_encoded": 0,
+  "train_only_bpe": true,
+  "unit_tests": {
+    "data": 19,
+    "integration": 9,
+    "new": 37,
+    "passed": 1781,
+    "reason": "CUDA unavailable",
+    "skipped": 1,
+    "total": 1782,
+    "training": 9
+  }
+}

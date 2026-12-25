@@ -1,0 +1,179 @@
+{
+  "cached_full_prefix_equal_cases": 4,
+  "cached_positions": 172,
+  "checkpoint_sha256": "90f8e28e251bf3f2c121299149bc41a3604f62b18d729adb2304418061a58196",
+  "exact_reload_generation_cases": 4,
+  "exact_reload_logit_cases": 4,
+  "full_prefix_positions": 403,
+  "greedy_decisions": 25,
+  "model_sha256": "af3cdfd0699d3118d3e2e10fd06193f85d2443cfd071a6682ad5f06da0911c2f",
+  "prompt_framing": "BOS + byte_bpe(text); no EOS or chat role headers",
+  "records": [
+    {
+      "cached": {
+        "checkpoint_sha256": "90f8e28e251bf3f2c121299149bc41a3604f62b18d729adb2304418061a58196",
+        "decode_calls": 7,
+        "decode_token_positions": 7,
+        "forward_calls": 8,
+        "forward_token_positions": 14,
+        "generated_ids": [
+          46,
+          46,
+          46,
+          46,
+          265,
+          46,
+          265,
+          46
+        ],
+        "generated_tokens": 8,
+        "model_sha256": "af3cdfd0699d3118d3e2e10fd06193f85d2443cfd071a6682ad5f06da0911c2f",
+        "peak_cache_bytes": 7168,
+        "prefill_calls": 1,
+        "prefill_token_positions": 7,
+        "prompt_framing": "BOS + byte_bpe(text); no EOS or chat role headers",
+        "prompt_tokens": 7,
+        "stop_reason": "max_new_tokens",
+        "text": "....ي.ي.",
+        "utf8_valid": true
+      },
+      "cached_matches_full": true,
+      "full_prefix_forward_calls": 8,
+      "full_prefix_forward_positions": 84,
+      "logits_sha256_after_reload": "0a8eab740ca78eb76e2fa78fef653c71ffff5b4caca09b8fbe8a34ff52c24d5b",
+      "logits_sha256_before_reload": "0a8eab740ca78eb76e2fa78fef653c71ffff5b4caca09b8fbe8a34ff52c24d5b",
+      "logits_shape": [
+        1,
+        7,
+        512
+      ],
+      "max_abs_logit_difference": 0.0,
+      "reload_exact_generation": true,
+      "reload_exact_logits": true,
+      "request_id": "smoke-ar"
+    },
+    {
+      "cached": {
+        "checkpoint_sha256": "90f8e28e251bf3f2c121299149bc41a3604f62b18d729adb2304418061a58196",
+        "decode_calls": 7,
+        "decode_token_positions": 7,
+        "forward_calls": 8,
+        "forward_token_positions": 17,
+        "generated_ids": [
+          369,
+          112,
+          112,
+          336,
+          112,
+          336,
+          112,
+          336
+        ],
+        "generated_tokens": 8,
+        "model_sha256": "af3cdfd0699d3118d3e2e10fd06193f85d2443cfd071a6682ad5f06da0911c2f",
+        "peak_cache_bytes": 8704,
+        "prefill_calls": 1,
+        "prefill_token_positions": 10,
+        "prompt_framing": "BOS + byte_bpe(text); no EOS or chat role headers",
+        "prompt_tokens": 10,
+        "stop_reason": "max_new_tokens",
+        "text": "موppfipfipfi",
+        "utf8_valid": true
+      },
+      "cached_matches_full": true,
+      "full_prefix_forward_calls": 8,
+      "full_prefix_forward_positions": 108,
+      "logits_sha256_after_reload": "918f608b52bc2cdf757efabb3fe9f4f04e87152a83bbb9f394af3fc661ee4826",
+      "logits_sha256_before_reload": "918f608b52bc2cdf757efabb3fe9f4f04e87152a83bbb9f394af3fc661ee4826",
+      "logits_shape": [
+        1,
+        10,
+        512
+      ],
+      "max_abs_logit_difference": 0.0,
+      "reload_exact_generation": true,
+      "reload_exact_logits": true,
+      "request_id": "smoke-en"
+    },
+    {
+      "cached": {
+        "checkpoint_sha256": "90f8e28e251bf3f2c121299149bc41a3604f62b18d729adb2304418061a58196",
+        "decode_calls": 0,
+        "decode_token_positions": 0,
+        "forward_calls": 1,
+        "forward_token_positions": 127,
+        "generated_ids": [
+          205
+        ],
+        "generated_tokens": 1,
+        "model_sha256": "af3cdfd0699d3118d3e2e10fd06193f85d2443cfd071a6682ad5f06da0911c2f",
+        "peak_cache_bytes": 65024,
+        "prefill_calls": 1,
+        "prefill_token_positions": 127,
+        "prompt_framing": "BOS + byte_bpe(text); no EOS or chat role headers",
+        "prompt_tokens": 127,
+        "stop_reason": "context_limit",
+        "text": "�",
+        "utf8_valid": false
+      },
+      "cached_matches_full": true,
+      "full_prefix_forward_calls": 1,
+      "full_prefix_forward_positions": 127,
+      "logits_sha256_after_reload": "736eb63b7e4b0d77dd2df8e8d6d70cf3d48cf68f29c851ed3ba85768d30346c6",
+      "logits_sha256_before_reload": "736eb63b7e4b0d77dd2df8e8d6d70cf3d48cf68f29c851ed3ba85768d30346c6",
+      "logits_shape": [
+        1,
+        127,
+        512
+      ],
+      "max_abs_logit_difference": 0.0,
+      "reload_exact_generation": true,
+      "reload_exact_logits": true,
+      "request_id": "boundary-exact"
+    },
+    {
+      "cached": {
+        "checkpoint_sha256": "90f8e28e251bf3f2c121299149bc41a3604f62b18d729adb2304418061a58196",
+        "decode_calls": 7,
+        "decode_token_positions": 7,
+        "forward_calls": 8,
+        "forward_token_positions": 14,
+        "generated_ids": [
+          46,
+          46,
+          46,
+          46,
+          265,
+          46,
+          265,
+          46
+        ],
+        "generated_tokens": 8,
+        "model_sha256": "af3cdfd0699d3118d3e2e10fd06193f85d2443cfd071a6682ad5f06da0911c2f",
+        "peak_cache_bytes": 7168,
+        "prefill_calls": 1,
+        "prefill_token_positions": 7,
+        "prompt_framing": "BOS + byte_bpe(text); no EOS or chat role headers",
+        "prompt_tokens": 7,
+        "stop_reason": "max_new_tokens",
+        "text": "....ي.ي.",
+        "utf8_valid": true
+      },
+      "cached_matches_full": true,
+      "full_prefix_forward_calls": 8,
+      "full_prefix_forward_positions": 84,
+      "logits_sha256_after_reload": "0a8eab740ca78eb76e2fa78fef653c71ffff5b4caca09b8fbe8a34ff52c24d5b",
+      "logits_sha256_before_reload": "0a8eab740ca78eb76e2fa78fef653c71ffff5b4caca09b8fbe8a34ff52c24d5b",
+      "logits_shape": [
+        1,
+        7,
+        512
+      ],
+      "max_abs_logit_difference": 0.0,
+      "reload_exact_generation": true,
+      "reload_exact_logits": true,
+      "request_id": "repeat-ar"
+    }
+  ],
+  "status": "PASS"
+}

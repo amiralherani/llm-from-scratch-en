@@ -1,0 +1,106 @@
+{
+  "backend": "sdpa_math",
+  "batching": {
+    "accumulation_steps": 2,
+    "batch_size": 4,
+    "context_length": 128
+  },
+  "budget": {
+    "micro_batches_per_epoch": 7,
+    "total_attempted_windows": 64,
+    "total_train_targets": 2464,
+    "train_records": 28,
+    "train_targets_per_epoch": 154,
+    "windows_per_epoch": 4
+  },
+  "chapter": 25,
+  "data_order_seed": 202625,
+  "device": "cpu",
+  "epochs": 16,
+  "format": "arabic_llm.ch25_sft",
+  "generation": {
+    "max_new_tokens": 16,
+    "record_ids": [
+      "ch24-15-ar",
+      "ch24-15-en"
+    ],
+    "sampling": {
+      "seed": 202625,
+      "temperature": 0.8,
+      "top_k": 32
+    },
+    "split": "val"
+  },
+  "lr": {
+    "min_lr": 0.0001,
+    "peak_lr": 0.001
+  },
+  "max_grad_norm": 0.5,
+  "optimizer": {
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "fresh_state": true,
+    "name": "ReferenceAdamW",
+    "warmup_steps": 4,
+    "weight_decay": 0.01
+  },
+  "policies": {
+    "checkpoint": "Start exactly selected CH23 weights; discard old AdamW state. Save only weights + binding for earliest trained epoch attaining minimum val NLL; not a resumable checkpoint.",
+    "evaluation": "Fixed-order train and val at epoch 0 and all 16 completed epochs; only assistant content and EOS contribute to NLL and PPL.",
+    "scope": "Tiny Frozen educational model; no instruction-following or deployment claim. Fixed illustrative validation prompts not used for generation tuning.",
+    "shuffle": "Python random.Random(data_order_seed + epoch) with one-based epoch; every record exactly once per epoch, all tails included.",
+    "test": "Instruction test is schema/hash validated only; no tokenization, model forwarding, generation, scoring or selection on test. Pretraining test is not tokenized or evaluated."
+  },
+  "precision": "fp32",
+  "references": {
+    "base_checkpoint": {
+      "path": "artifacts/ch23_pretrained.ckpt",
+      "sha256": "6ba366c843259fc90214cd70d19788e6af9e768edb67bd388f79dc9538fe13d5"
+    },
+    "base_training_report": {
+      "path": "artifacts/ch23_train_report.json",
+      "sha256": "3b48b38fdd2630a0176605162bffd352cff980af03481bb5617ea482d0c7fa3b"
+    },
+    "ch24_config": {
+      "path": "configs/data/ch24.json",
+      "sha256": "278e72034ecb05bb4156b5d9a72b6ce4bf37770b84d0d775ac388d9e6f98bc0f"
+    },
+    "ch24_report": {
+      "path": "artifacts/ch24_report.json",
+      "sha256": "c4881cca0a2eefdcabedf79943d2905dd5e70bc25cad86798337565528edecad"
+    },
+    "ch24_train_encodings": {
+      "path": "artifacts/ch24_train_encodings.jsonl",
+      "sha256": "de3d8f1b5ed63f1db0948c9fbe92c0dccf6e5e971f52425a09539f2d3ede8bce"
+    },
+    "ch24_val_encodings": {
+      "path": "artifacts/ch24_val_encodings.jsonl",
+      "sha256": "ca6c370504189daf0ce1fecdb2877b6751c3def8ef52d38a5ba5c8277cd509ad"
+    },
+    "dataset_manifest": {
+      "path": "data/ch24/manifest.json",
+      "sha256": "16438c3b2a69c81f31f75aed3de6c1e7725e70cba5dd034f218911d477d1a30c"
+    },
+    "template": {
+      "path": "artifacts/ch24_chat_template.json",
+      "sha256": "e8feb105232563cf5565e773c33bd188e83817b077cf9c1ff8f58bbdc304ca36"
+    },
+    "tokenizer": {
+      "path": "artifacts/tokenizer_ch02.json",
+      "sha256": "0da3c56f7b1f6990a00a3b5a0eb016caaca6052ccf47f273b4f6a087be7308a1"
+    }
+  },
+  "seed": 202625,
+  "selection": {
+    "direction": "min",
+    "early_stopping": false,
+    "eligible_epochs": "1..16",
+    "metric": "val_mean_nll",
+    "ties": "earliest"
+  },
+  "threads": 1,
+  "version": 1
+}

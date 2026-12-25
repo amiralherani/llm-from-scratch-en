@@ -1,0 +1,7 @@
+request_id,language,http_status,prompt_tokens,requested,generated_tokens,forward_calls,cached_positions,peak_kv_bytes,stop_or_error
+smoke-ar,ar,200,7,8,8,8,14,7168,max_new_tokens
+smoke-en,en,200,10,8,8,8,17,8704,max_new_tokens
+boundary-exact,synthetic,200,127,1,1,1,127,65024,context_limit
+reject-reserve,synthetic,422,127,2,,,,,context_limit
+reject-length,synthetic,422,129,1,,,,,context_limit
+repeat-ar,ar,200,7,8,8,8,14,7168,max_new_tokens

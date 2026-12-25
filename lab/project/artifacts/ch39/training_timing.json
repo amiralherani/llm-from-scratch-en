@@ -1,0 +1,10 @@
+{
+  "dpo_seconds": 31.66376547999971,
+  "peak_process_rss_kib": 368472,
+  "prepare_seconds": 7.4252791610051645,
+  "scope": "local timing; excluded from deterministic comparison",
+  "seconds_total": 66.33161896600359,
+  "sft_seconds": 21.92711476200202,
+  "threads": 1,
+  "torch": "2.5.1+cpu"
+}

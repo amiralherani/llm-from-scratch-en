@@ -1,0 +1,797 @@
+{
+  "actual_train_embedding": {
+    "all_finite": true,
+    "input_shape": [
+      4,
+      108
+    ],
+    "output_shape": [
+      4,
+      108,
+      64
+    ],
+    "trainable_parameters": 49152,
+    "weight_shape": [
+      768,
+      64
+    ]
+  },
+  "artifact_sha256": {
+    "artifacts/tokenizer_ch02.json": "0da3c56f7b1f6990a00a3b5a0eb016caaca6052ccf47f273b4f6a087be7308a1",
+    "data/ch02/corpus.jsonl": "1a40039e1a063ccf1f7004a06e668cfb1def90c87551f24c2d5c14368024fccb",
+    "data/ch02/prepared/manifest.json": "ef02978d8668f2e988bf76cb0816730594377a7bde6e2f1c3ad8ae0c9d095f22",
+    "data/ch02/prepared/test.jsonl": "9d46ed17212f8502582576a8a882f2b18f73de9dddf6697d125abe51414eda88",
+    "data/ch02/prepared/train.jsonl": "1c13ae907d5fddf900b63cc1eec81563329bb20108e20aebb9968e0917733f31",
+    "data/ch02/prepared/val.jsonl": "e9b80d955e7d387aaad4ff95f0dc167f7a44d8b44266bcfd657ce4a0ee6c7d3b"
+  },
+  "batch_size": 4,
+  "data_split_stats": {
+    "test": {
+      "batches": 4,
+      "content_tokens": 1453,
+      "documents": 14,
+      "max_targets": 128,
+      "min_targets": 89,
+      "over_context_ids": [],
+      "padded_slots": 135,
+      "target_tokens": 1467,
+      "validated_targets": 1467
+    },
+    "train": {
+      "batches": 29,
+      "content_tokens": 11406,
+      "documents": 116,
+      "max_targets": 127,
+      "min_targets": 82,
+      "over_context_ids": [],
+      "padded_slots": 1130,
+      "target_tokens": 11522,
+      "validated_targets": 11522
+    },
+    "val": {
+      "batches": 4,
+      "content_tokens": 1438,
+      "documents": 14,
+      "max_targets": 115,
+      "min_targets": 94,
+      "over_context_ids": [],
+      "padded_slots": 100,
+      "target_tokens": 1452,
+      "validated_targets": 1452
+    }
+  },
+  "environment": {
+    "device": "cpu",
+    "python": "3.12.16",
+    "torch": "2.5.1+cpu"
+  },
+  "format": "arabic_llm.ch04_report",
+  "limitations": [
+    "No Transformer, language modelling training, GPU benchmark or weight checkpoint.",
+    "Parameter counts describe planned architecture; meta inventory validates shapes, not execution.",
+    "Static byte counts are not peak RAM/VRAM; FLOPs count matmuls only and are not timings.",
+    "Reference planned vocabulary 8192 is not trained; actual frozen vocabulary is 768.",
+    "Test access checks data integrity and lengths only, not quality or hyperparameter selection."
+  ],
+  "profiles": {
+    "reference_frozen": {
+      "config": {
+        "activation": "swiglu",
+        "attention": "causal_gqa",
+        "binding_mode": "frozen",
+        "context_length": 1024,
+        "d_model": 384,
+        "ffn_hidden_dim": 1024,
+        "head_dim": 64,
+        "linear_bias": false,
+        "n_kv_heads": 2,
+        "n_layers": 8,
+        "n_q_heads": 6,
+        "norm": "pre_rmsnorm_with_final_rmsnorm",
+        "position": "rope",
+        "profile": "reference_frozen",
+        "tie_embeddings": true,
+        "tokenizer_sha256": "0da3c56f7b1f6990a00a3b5a0eb016caaca6052ccf47f273b4f6a087be7308a1",
+        "vocab_size": 768
+      },
+      "config_sha256": "2253d87f271ebb2b891de5ca0f5e552835d5c8cf931449962964cc8c11186c26",
+      "dense_forward_matmul_flops": {
+        "all_blocks": 38654705664,
+        "attention_av_per_layer": 805306368,
+        "attention_mode": "dense",
+        "attention_out_projection_per_layer": 301989888,
+        "attention_pairs_per_sequence": 1048576,
+        "attention_qk_per_layer": 805306368,
+        "block_per_layer": 4831838208,
+        "ffn_per_layer": 2415919104,
+        "lm_head_projection": 603979776,
+        "qkv_projection_per_layer": 503316480,
+        "total": 39258685440
+      },
+      "fp32_static_bytes": {
+        "adam_first_moment": 51537408,
+        "adam_moments": 103074816,
+        "adam_second_moment": 51537408,
+        "gradients": 51537408,
+        "weights": 51537408,
+        "weights_gradients_moments": 206149632
+      },
+      "ideal_triangular_forward_matmul_flops": {
+        "all_blocks": 32218546176,
+        "attention_av_per_layer": 403046400,
+        "attention_mode": "triangular",
+        "attention_out_projection_per_layer": 301989888,
+        "attention_pairs_per_sequence": 524800,
+        "attention_qk_per_layer": 403046400,
+        "block_per_layer": 4027318272,
+        "ffn_per_layer": 2415919104,
+        "lm_head_projection": 603979776,
+        "qkv_projection_per_layer": 503316480,
+        "total": 32822525952
+      },
+      "illustrative_tokens_at_20_per_parameter": 257687040,
+      "meta_inventory_numel": 12884352,
+      "parameters": {
+        "all_blocks": 12589056,
+        "attention_per_layer": 393216,
+        "block_per_layer": 1573632,
+        "down_per_layer": 393216,
+        "embedding": 294912,
+        "ffn_per_layer": 1179648,
+        "final_rmsnorm": 384,
+        "gate_per_layer": 393216,
+        "k_per_layer": 49152,
+        "lm_head": 0,
+        "o_per_layer": 147456,
+        "q_per_layer": 147456,
+        "rmsnorm_1_per_layer": 384,
+        "rmsnorm_2_per_layer": 384,
+        "rmsnorm_per_layer": 768,
+        "rope_trainable": 0,
+        "total": 12884352,
+        "up_per_layer": 393216,
+        "v_per_layer": 49152
+      },
+      "tensor_memory": {
+        "activation_bytes_per_element": 2,
+        "batch_size": 1,
+        "cache_bytes_per_element": 2,
+        "sequence_length": 1024,
+        "tensors": {
+          "attention_output": {
+            "bytes": 786432,
+            "bytes_per_element": 2,
+            "elements": 393216,
+            "shape": [
+              1,
+              1024,
+              384
+            ]
+          },
+          "attention_scores_dense": {
+            "bytes": 12582912,
+            "bytes_per_element": 2,
+            "elements": 6291456,
+            "shape": [
+              1,
+              6,
+              1024,
+              1024
+            ]
+          },
+          "embedding_output": {
+            "bytes": 786432,
+            "bytes_per_element": 2,
+            "elements": 393216,
+            "shape": [
+              1,
+              1024,
+              384
+            ]
+          },
+          "expanded_key_reference": {
+            "bytes": 786432,
+            "bytes_per_element": 2,
+            "elements": 393216,
+            "shape": [
+              1,
+              6,
+              1024,
+              64
+            ]
+          },
+          "expanded_value_reference": {
+            "bytes": 786432,
+            "bytes_per_element": 2,
+            "elements": 393216,
+            "shape": [
+              1,
+              6,
+              1024,
+              64
+            ]
+          },
+          "ffn_gate": {
+            "bytes": 2097152,
+            "bytes_per_element": 2,
+            "elements": 1048576,
+            "shape": [
+              1,
+              1024,
+              1024
+            ]
+          },
+          "ffn_product": {
+            "bytes": 2097152,
+            "bytes_per_element": 2,
+            "elements": 1048576,
+            "shape": [
+              1,
+              1024,
+              1024
+            ]
+          },
+          "ffn_up": {
+            "bytes": 2097152,
+            "bytes_per_element": 2,
+            "elements": 1048576,
+            "shape": [
+              1,
+              1024,
+              1024
+            ]
+          },
+          "key": {
+            "bytes": 262144,
+            "bytes_per_element": 2,
+            "elements": 131072,
+            "shape": [
+              1,
+              2,
+              1024,
+              64
+            ]
+          },
+          "kv_cache_gqa": {
+            "bytes": 4194304,
+            "bytes_per_element": 2,
+            "elements": 2097152,
+            "shape": [
+              8,
+              2,
+              1,
+              2,
+              1024,
+              64
+            ]
+          },
+          "kv_cache_mha": {
+            "bytes": 12582912,
+            "bytes_per_element": 2,
+            "elements": 6291456,
+            "shape": [
+              8,
+              2,
+              1,
+              6,
+              1024,
+              64
+            ]
+          },
+          "logits": {
+            "bytes": 1572864,
+            "bytes_per_element": 2,
+            "elements": 786432,
+            "shape": [
+              1,
+              1024,
+              768
+            ]
+          },
+          "query": {
+            "bytes": 786432,
+            "bytes_per_element": 2,
+            "elements": 393216,
+            "shape": [
+              1,
+              6,
+              1024,
+              64
+            ]
+          },
+          "value": {
+            "bytes": 262144,
+            "bytes_per_element": 2,
+            "elements": 131072,
+            "shape": [
+              1,
+              2,
+              1024,
+              64
+            ]
+          }
+        }
+      }
+    },
+    "reference_planned": {
+      "config": {
+        "activation": "swiglu",
+        "attention": "causal_gqa",
+        "binding_mode": "design_only",
+        "context_length": 1024,
+        "d_model": 384,
+        "ffn_hidden_dim": 1024,
+        "head_dim": 64,
+        "linear_bias": false,
+        "n_kv_heads": 2,
+        "n_layers": 8,
+        "n_q_heads": 6,
+        "norm": "pre_rmsnorm_with_final_rmsnorm",
+        "position": "rope",
+        "profile": "reference_planned",
+        "tie_embeddings": true,
+        "tokenizer_sha256": null,
+        "vocab_size": 8192
+      },
+      "config_sha256": "4219236c5181bd0ec4484e36f568359038266f48b6747c03f7e49f4471afe2bf",
+      "dense_forward_matmul_flops": {
+        "all_blocks": 38654705664,
+        "attention_av_per_layer": 805306368,
+        "attention_mode": "dense",
+        "attention_out_projection_per_layer": 301989888,
+        "attention_pairs_per_sequence": 1048576,
+        "attention_qk_per_layer": 805306368,
+        "block_per_layer": 4831838208,
+        "ffn_per_layer": 2415919104,
+        "lm_head_projection": 6442450944,
+        "qkv_projection_per_layer": 503316480,
+        "total": 45097156608
+      },
+      "fp32_static_bytes": {
+        "adam_first_moment": 62940672,
+        "adam_moments": 125881344,
+        "adam_second_moment": 62940672,
+        "gradients": 62940672,
+        "weights": 62940672,
+        "weights_gradients_moments": 251762688
+      },
+      "ideal_triangular_forward_matmul_flops": {
+        "all_blocks": 32218546176,
+        "attention_av_per_layer": 403046400,
+        "attention_mode": "triangular",
+        "attention_out_projection_per_layer": 301989888,
+        "attention_pairs_per_sequence": 524800,
+        "attention_qk_per_layer": 403046400,
+        "block_per_layer": 4027318272,
+        "ffn_per_layer": 2415919104,
+        "lm_head_projection": 6442450944,
+        "qkv_projection_per_layer": 503316480,
+        "total": 38660997120
+      },
+      "illustrative_tokens_at_20_per_parameter": 314703360,
+      "meta_inventory_numel": 15735168,
+      "parameters": {
+        "all_blocks": 12589056,
+        "attention_per_layer": 393216,
+        "block_per_layer": 1573632,
+        "down_per_layer": 393216,
+        "embedding": 3145728,
+        "ffn_per_layer": 1179648,
+        "final_rmsnorm": 384,
+        "gate_per_layer": 393216,
+        "k_per_layer": 49152,
+        "lm_head": 0,
+        "o_per_layer": 147456,
+        "q_per_layer": 147456,
+        "rmsnorm_1_per_layer": 384,
+        "rmsnorm_2_per_layer": 384,
+        "rmsnorm_per_layer": 768,
+        "rope_trainable": 0,
+        "total": 15735168,
+        "up_per_layer": 393216,
+        "v_per_layer": 49152
+      },
+      "tensor_memory": {
+        "activation_bytes_per_element": 2,
+        "batch_size": 1,
+        "cache_bytes_per_element": 2,
+        "sequence_length": 1024,
+        "tensors": {
+          "attention_output": {
+            "bytes": 786432,
+            "bytes_per_element": 2,
+            "elements": 393216,
+            "shape": [
+              1,
+              1024,
+              384
+            ]
+          },
+          "attention_scores_dense": {
+            "bytes": 12582912,
+            "bytes_per_element": 2,
+            "elements": 6291456,
+            "shape": [
+              1,
+              6,
+              1024,
+              1024
+            ]
+          },
+          "embedding_output": {
+            "bytes": 786432,
+            "bytes_per_element": 2,
+            "elements": 393216,
+            "shape": [
+              1,
+              1024,
+              384
+            ]
+          },
+          "expanded_key_reference": {
+            "bytes": 786432,
+            "bytes_per_element": 2,
+            "elements": 393216,
+            "shape": [
+              1,
+              6,
+              1024,
+              64
+            ]
+          },
+          "expanded_value_reference": {
+            "bytes": 786432,
+            "bytes_per_element": 2,
+            "elements": 393216,
+            "shape": [
+              1,
+              6,
+              1024,
+              64
+            ]
+          },
+          "ffn_gate": {
+            "bytes": 2097152,
+            "bytes_per_element": 2,
+            "elements": 1048576,
+            "shape": [
+              1,
+              1024,
+              1024
+            ]
+          },
+          "ffn_product": {
+            "bytes": 2097152,
+            "bytes_per_element": 2,
+            "elements": 1048576,
+            "shape": [
+              1,
+              1024,
+              1024
+            ]
+          },
+          "ffn_up": {
+            "bytes": 2097152,
+            "bytes_per_element": 2,
+            "elements": 1048576,
+            "shape": [
+              1,
+              1024,
+              1024
+            ]
+          },
+          "key": {
+            "bytes": 262144,
+            "bytes_per_element": 2,
+            "elements": 131072,
+            "shape": [
+              1,
+              2,
+              1024,
+              64
+            ]
+          },
+          "kv_cache_gqa": {
+            "bytes": 4194304,
+            "bytes_per_element": 2,
+            "elements": 2097152,
+            "shape": [
+              8,
+              2,
+              1,
+              2,
+              1024,
+              64
+            ]
+          },
+          "kv_cache_mha": {
+            "bytes": 12582912,
+            "bytes_per_element": 2,
+            "elements": 6291456,
+            "shape": [
+              8,
+              2,
+              1,
+              6,
+              1024,
+              64
+            ]
+          },
+          "logits": {
+            "bytes": 16777216,
+            "bytes_per_element": 2,
+            "elements": 8388608,
+            "shape": [
+              1,
+              1024,
+              8192
+            ]
+          },
+          "query": {
+            "bytes": 786432,
+            "bytes_per_element": 2,
+            "elements": 393216,
+            "shape": [
+              1,
+              6,
+              1024,
+              64
+            ]
+          },
+          "value": {
+            "bytes": 262144,
+            "bytes_per_element": 2,
+            "elements": 131072,
+            "shape": [
+              1,
+              2,
+              1024,
+              64
+            ]
+          }
+        }
+      }
+    },
+    "tiny_frozen": {
+      "config": {
+        "activation": "swiglu",
+        "attention": "causal_gqa",
+        "binding_mode": "frozen",
+        "context_length": 128,
+        "d_model": 64,
+        "ffn_hidden_dim": 192,
+        "head_dim": 16,
+        "linear_bias": false,
+        "n_kv_heads": 2,
+        "n_layers": 2,
+        "n_q_heads": 4,
+        "norm": "pre_rmsnorm_with_final_rmsnorm",
+        "position": "rope",
+        "profile": "tiny_frozen",
+        "tie_embeddings": true,
+        "tokenizer_sha256": "0da3c56f7b1f6990a00a3b5a0eb016caaca6052ccf47f273b4f6a087be7308a1",
+        "vocab_size": 768
+      },
+      "config_sha256": "6cf47ef05c427b2a49ad6734b1f523b30ae035d49e818bfae6d977903a93597c",
+      "dense_forward_matmul_flops": {
+        "all_blocks": 33554432,
+        "attention_av_per_layer": 2097152,
+        "attention_mode": "dense",
+        "attention_out_projection_per_layer": 1048576,
+        "attention_pairs_per_sequence": 16384,
+        "attention_qk_per_layer": 2097152,
+        "block_per_layer": 16777216,
+        "ffn_per_layer": 9437184,
+        "lm_head_projection": 12582912,
+        "qkv_projection_per_layer": 2097152,
+        "total": 46137344
+      },
+      "fp32_static_bytes": {
+        "adam_first_moment": 591104,
+        "adam_moments": 1182208,
+        "adam_second_moment": 591104,
+        "gradients": 591104,
+        "weights": 591104,
+        "weights_gradients_moments": 2364416
+      },
+      "ideal_triangular_forward_matmul_flops": {
+        "all_blocks": 29392896,
+        "attention_av_per_layer": 1056768,
+        "attention_mode": "triangular",
+        "attention_out_projection_per_layer": 1048576,
+        "attention_pairs_per_sequence": 8256,
+        "attention_qk_per_layer": 1056768,
+        "block_per_layer": 14696448,
+        "ffn_per_layer": 9437184,
+        "lm_head_projection": 12582912,
+        "qkv_projection_per_layer": 2097152,
+        "total": 41975808
+      },
+      "illustrative_tokens_at_20_per_parameter": 2955520,
+      "meta_inventory_numel": 147776,
+      "parameters": {
+        "all_blocks": 98560,
+        "attention_per_layer": 12288,
+        "block_per_layer": 49280,
+        "down_per_layer": 12288,
+        "embedding": 49152,
+        "ffn_per_layer": 36864,
+        "final_rmsnorm": 64,
+        "gate_per_layer": 12288,
+        "k_per_layer": 2048,
+        "lm_head": 0,
+        "o_per_layer": 4096,
+        "q_per_layer": 4096,
+        "rmsnorm_1_per_layer": 64,
+        "rmsnorm_2_per_layer": 64,
+        "rmsnorm_per_layer": 128,
+        "rope_trainable": 0,
+        "total": 147776,
+        "up_per_layer": 12288,
+        "v_per_layer": 2048
+      },
+      "tensor_memory": {
+        "activation_bytes_per_element": 2,
+        "batch_size": 1,
+        "cache_bytes_per_element": 2,
+        "sequence_length": 128,
+        "tensors": {
+          "attention_output": {
+            "bytes": 16384,
+            "bytes_per_element": 2,
+            "elements": 8192,
+            "shape": [
+              1,
+              128,
+              64
+            ]
+          },
+          "attention_scores_dense": {
+            "bytes": 131072,
+            "bytes_per_element": 2,
+            "elements": 65536,
+            "shape": [
+              1,
+              4,
+              128,
+              128
+            ]
+          },
+          "embedding_output": {
+            "bytes": 16384,
+            "bytes_per_element": 2,
+            "elements": 8192,
+            "shape": [
+              1,
+              128,
+              64
+            ]
+          },
+          "expanded_key_reference": {
+            "bytes": 16384,
+            "bytes_per_element": 2,
+            "elements": 8192,
+            "shape": [
+              1,
+              4,
+              128,
+              16
+            ]
+          },
+          "expanded_value_reference": {
+            "bytes": 16384,
+            "bytes_per_element": 2,
+            "elements": 8192,
+            "shape": [
+              1,
+              4,
+              128,
+              16
+            ]
+          },
+          "ffn_gate": {
+            "bytes": 49152,
+            "bytes_per_element": 2,
+            "elements": 24576,
+            "shape": [
+              1,
+              128,
+              192
+            ]
+          },
+          "ffn_product": {
+            "bytes": 49152,
+            "bytes_per_element": 2,
+            "elements": 24576,
+            "shape": [
+              1,
+              128,
+              192
+            ]
+          },
+          "ffn_up": {
+            "bytes": 49152,
+            "bytes_per_element": 2,
+            "elements": 24576,
+            "shape": [
+              1,
+              128,
+              192
+            ]
+          },
+          "key": {
+            "bytes": 8192,
+            "bytes_per_element": 2,
+            "elements": 4096,
+            "shape": [
+              1,
+              2,
+              128,
+              16
+            ]
+          },
+          "kv_cache_gqa": {
+            "bytes": 32768,
+            "bytes_per_element": 2,
+            "elements": 16384,
+            "shape": [
+              2,
+              2,
+              1,
+              2,
+              128,
+              16
+            ]
+          },
+          "kv_cache_mha": {
+            "bytes": 65536,
+            "bytes_per_element": 2,
+            "elements": 32768,
+            "shape": [
+              2,
+              2,
+              1,
+              4,
+              128,
+              16
+            ]
+          },
+          "logits": {
+            "bytes": 196608,
+            "bytes_per_element": 2,
+            "elements": 98304,
+            "shape": [
+              1,
+              128,
+              768
+            ]
+          },
+          "query": {
+            "bytes": 16384,
+            "bytes_per_element": 2,
+            "elements": 8192,
+            "shape": [
+              1,
+              4,
+              128,
+              16
+            ]
+          },
+          "value": {
+            "bytes": 8192,
+            "bytes_per_element": 2,
+            "elements": 4096,
+            "shape": [
+              1,
+              2,
+              128,
+              16
+            ]
+          }
+        }
+      }
+    }
+  },
+  "status": "PASS",
+  "version": 1
+}

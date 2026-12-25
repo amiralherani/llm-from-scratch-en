@@ -1,0 +1,64 @@
+{
+  "batching": {
+    "chunk_length": 64,
+    "context_length": 128,
+    "pack": true
+  },
+  "chapter": 37,
+  "data": {
+    "datacard_path": "data/ch37/DATACARD_AR.md",
+    "datacard_sha256": "570fc875bfed1e4746cf2d51e178a9c646d63f324cc17c99c5d445bda04592d9",
+    "min_frequency": 2,
+    "path": "data/ch37/corpus.jsonl",
+    "ratios": [
+      70,
+      15,
+      15
+    ],
+    "sha256": "908aa1cb30e6d7d9557840f6d204688646500b0bc36da03faf882a8772d65bdc",
+    "split_policy": "group_stratified_hash_rank",
+    "split_seed": 202637,
+    "vocab_target": 512
+  },
+  "device": "cpu",
+  "format": "arabic_llm.ch37_capstone_smoke",
+  "generation": {
+    "max_new_tokens": 8,
+    "prompts": {
+      "ar": "في المختبر",
+      "en": "In the workshop"
+    }
+  },
+  "model": {
+    "context_length": 128,
+    "d_model": 64,
+    "ffn_hidden_dim": 192,
+    "head_dim": 16,
+    "n_kv_heads": 2,
+    "n_layers": 2,
+    "n_q_heads": 4,
+    "profile": "ch37_smoke_fresh"
+  },
+  "scope": "Independent CPU FP32 smoke from new original authored bilingual corpus. Train-only BPE; train/val only, no test tokenization or evaluation, no historical weight loading. Fixed training budget; not CH38 final model.",
+  "threads": 1,
+  "training": {
+    "accumulation_steps": 2,
+    "backend": "sdpa_math",
+    "batch_size": 2,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "data_order_seed": 3702,
+    "epochs": 2,
+    "eps": 1e-08,
+    "max_grad_norm": 1.0,
+    "min_lr": 0.0001,
+    "peak_lr": 0.001,
+    "precision": "fp32",
+    "seed": 3701,
+    "warmup_steps": 1,
+    "weight_decay": 0.01
+  },
+  "version": 1
+}

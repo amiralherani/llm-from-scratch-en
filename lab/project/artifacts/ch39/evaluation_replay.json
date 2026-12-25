@@ -1,0 +1,36 @@
+{
+  "chapter": 39,
+  "commands": [
+    "PYTHONPATH=src python scripts/evaluate_ch39.py --stage base --output-dir REPLAY",
+    "PYTHONPATH=src python scripts/evaluate_ch39.py --stage aligned --output-dir REPLAY"
+  ],
+  "files": {
+    "baseline_evaluation.json": {
+      "byte_exact": true,
+      "bytes": 85050,
+      "sha256": "b09b640eff32191601c796b38115e38ed8abec0bc727629249abfec9a9a3498b"
+    },
+    "comparison.csv": {
+      "byte_exact": true,
+      "bytes": 648,
+      "sha256": "e4e525c67ad6dd3e2d77e08cab33c2f92f8956ebc73a3dd65cc00821e4556856"
+    },
+    "comparison.json": {
+      "byte_exact": true,
+      "bytes": 21120,
+      "sha256": "d9917d4479d197cc03b95314e7399a9fe76f42a8c79fd2d7a088de7463501ce9"
+    },
+    "dpo_evaluation.json": {
+      "byte_exact": true,
+      "bytes": 86148,
+      "sha256": "4af587092379298026c25c434d00715ee2e39c58fa9722b27c9d33ef284a62e4"
+    },
+    "sft_evaluation.json": {
+      "byte_exact": true,
+      "bytes": 82355,
+      "sha256": "1c827bb2c7036ec454ff73a4e8edfebe1c2d500cbde2cd9a4635682bddde3d8a"
+    }
+  },
+  "scope": "fresh-process evaluation replay of the original checkpoints, separate output directory; excludes retraining",
+  "status": "PASS"
+}

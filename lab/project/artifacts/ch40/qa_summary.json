@@ -1,0 +1,119 @@
+{
+  "chapter": 40,
+  "current_pytorch_eval": {
+    "byte_identical_files": 0,
+    "greedy_decisions": 1318,
+    "max_mean_nll_abs_error": 1.3363901043561555e-06,
+    "status": "PASS_NUMERIC_AND_SEMANTIC",
+    "task_records": 72,
+    "tolerance": 0.0001,
+    "tolerance_scope": "CH40 engineering numeric check after observed baseline byte mismatch; historical strict contract unchanged",
+    "total_stage_files": 3
+  },
+  "environment": {
+    "gpu_or_windows_tested": false,
+    "hash_locked_install": true,
+    "numpy": "2.3.5 optional separate lock",
+    "python": "3.12.16",
+    "torch": "2.5.1+cpu"
+  },
+  "independent_numpy": {
+    "answer_targets": 1044,
+    "greedy_decisions": 1318,
+    "matching_sequences": 72,
+    "max_mean_nll_abs_error": 7.349998267791591e-06,
+    "records": 72,
+    "scope": "independent NumPy FP64 full-prefix vs recorded CH39 FP32; not retraining, not a new accuracy benchmark",
+    "status": "PASS"
+  },
+  "limitations": [
+    "educational release; not production or a reliable assistant",
+    "15.7M reference not fully trained",
+    "RLVR/GRPO, quantization and speculative decoding historical labs not applied to final weights",
+    "no new training in CH40",
+    "no cross-platform byte guarantee",
+    "no blind general evaluation"
+  ],
+  "quality_gate": "NOT_DEMONSTRATED: 0/24 exact and 0/6 tool schema per stage, no selected stage",
+  "release_audit": {
+    "chapter_count": 40,
+    "model_tensors_rehashed": 114,
+    "model_values_per_stage": 918656,
+    "parent_archive_verified": true,
+    "parent_immutable_verified_files": 1020,
+    "parent_inventory_files": 1022,
+    "promoted_stage": null,
+    "quality_gate": "not_demonstrated",
+    "release_manifest_sha256": "4de1618c2f69d72520de13e2917e19c834da51856b44806906f083baf74229dc",
+    "scope": "stdlib identity/structure and reported metrics, not numerical forward/retraining",
+    "sealed_files_verified": null,
+    "status": "PASS_ENGINEERING"
+  },
+  "runtime": {
+    "accepted_requests": 12,
+    "fresh_process_replay_byte_exact": true,
+    "load_sessions": 3,
+    "rejected_requests": 3,
+    "tool_demo": {
+      "allowed_tools": [
+        "add"
+      ],
+      "cases": [
+        {
+          "case": "allowed_add",
+          "host_authored_input": "{\"v\":1,\"type\":\"call\",\"tool\":\"add\",\"args\":{\"a\":3,\"b\":4}}",
+          "outcome": "executed",
+          "result": {
+            "tool": "add",
+            "type": "result",
+            "v": 1,
+            "value": 7
+          }
+        },
+        {
+          "case": "denied_mul",
+          "code": "denied",
+          "host_authored_input": "{\"v\":1,\"type\":\"call\",\"tool\":\"mul\",\"args\":{\"a\":3,\"b\":4}}",
+          "outcome": "rejected"
+        },
+        {
+          "case": "duplicate_key",
+          "code": "duplicate_key",
+          "host_authored_input": "{\"v\":1,\"v\":1,\"type\":\"call\",\"tool\":\"add\",\"args\":{\"a\":3,\"b\":4}}",
+          "outcome": "rejected"
+        },
+        {
+          "case": "bool_operand",
+          "code": "args",
+          "host_authored_input": "{\"v\":1,\"type\":\"call\",\"tool\":\"add\",\"args\":{\"a\":true,\"b\":4}}",
+          "outcome": "rejected"
+        }
+      ],
+      "executed_count": 1,
+      "model_outputs_consumed": 0,
+      "model_selected_actions": 0,
+      "scope": "CH35 deterministic host-only examples; no model, no automatic tools"
+    }
+  },
+  "status": "PASS_ENGINEERING_ONLY",
+  "strict_replay_attempt": {
+    "current_retraining_performed": false,
+    "historical_ch39_full_replay": "10/10 in prior environment verified from parent artifact",
+    "log": "logs/ch40_strict_replay_attempt.log",
+    "status": "FAIL_BYTE_IDENTITY_AT_BASELINE"
+  },
+  "tests": {
+    "by_new_suite": {
+      "audit": 10,
+      "numeric_replay": 6,
+      "numpy": 8,
+      "runtime": 16
+    },
+    "new": 40,
+    "passed": 1920,
+    "scope": "fresh extracted candidate; no source/test/data or measured-artifact changes after test; editorial docs/reports added",
+    "skip_reason": "CUDA unavailable",
+    "skipped": 1,
+    "total": 1921
+  }
+}

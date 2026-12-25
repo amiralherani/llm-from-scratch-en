@@ -1,0 +1,64 @@
+{
+  "actual_http": {
+    "cached_positions": 319,
+    "context_rejections": 2,
+    "forward_calls": 18,
+    "generated_tokens": 18,
+    "peak_stored_kv_bytes": 63488,
+    "requests": 10,
+    "success": 8
+  },
+  "artifact_sha256": {
+    "ch36_cli_smoke.json": "548cc311770ec3b67554e72c569c3360f50eb712593302f5b6faa9a607228af2",
+    "ch36_full_prefix_oracle.json": "49f754eda2eff0343d274eeaac91e84a4354149f9abce169fbb7bf7a495048af",
+    "ch36_independent_audit.json": "16cf2e73d37ada243ea0de67d7018f6f1a02ba62a7cab0a11e9d74ffadc54c96",
+    "ch36_process_fixture.json": "737f3e541552bde69b7b676e95a9904c7a20fb7b37ed5a4aef2d77d10dd3bb3d",
+    "ch36_report.json": "748ff05be4f5808e2a03adfdf06cc36d7e1788a8b08da00b2bd812f7d05e0d30",
+    "ch36_runs.jsonl": "c06c38e8a3d9b28889c7f6fb2a09e2910be07867e938fdd74bc370ce98105e8c",
+    "ch36_summary.csv": "0f16cad8afd736b811028f0576bd90bb155505e7fdbf923abc377d2d8df2a29c",
+    "ch36_timing.json": "9f577599cd9127125687d24030d4c44d5662abc18a836db3ab0402ac0a82a2d2"
+  },
+  "book_sanity_examples": "3/3 PASS",
+  "chapter": 36,
+  "cli_real_smoke": "PASS; deterministic result same as corresponding HTTP request",
+  "date": "2026-12-23",
+  "engineering_status": "PASS",
+  "environment": {
+    "cuda": false,
+    "numpy": "not installed; PyTorch emitted warning; no numpy needed",
+    "os": "Linux",
+    "python": "3.12.16",
+    "torch": "2.5.1+cpu"
+  },
+  "external_tool_calls": 0,
+  "frozen_data_before_forward": true,
+  "full_prefix_oracle": "PASS: 18/18 greedy decisions, 587 positions",
+  "historical_payload_changes": [
+    "README.md",
+    "CHANGELOG.md"
+  ],
+  "historical_test_forwards": 0,
+  "independent_audit": "PASS",
+  "limitations": "Serial queue (not tensor batch); timeout isolated synthetic fixtures; no queue-age or hard real-time guarantee; OS process isolation not sandbox; loopback local only; no production auth/TLS/GPU/Windows testing.",
+  "model_updates": 0,
+  "previous_manifest_verified": 854,
+  "quality_status": "Not benchmark; actual 8+9 -> 13 incorrect",
+  "replay_byte_identical": [
+    "ch36_report.json",
+    "ch36_runs.jsonl",
+    "ch36_summary.csv"
+  ],
+  "s06_closed": true,
+  "standalone_process_assertions": 24,
+  "synthetic_timeout_http": "200/504/200; timeout old worker reaped and new PID recovers",
+  "unit_tests": {
+    "model": 9,
+    "new": 60,
+    "passed": 1744,
+    "protocol_http": 38,
+    "skip_reason": "CUDA unavailable",
+    "skipped": 1,
+    "total": 1745,
+    "worker": 13
+  }
+}

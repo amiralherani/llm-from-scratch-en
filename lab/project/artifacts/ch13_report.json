@@ -1,0 +1,1124 @@
+{
+  "format": "arabic_llm.ch13_report",
+  "version": 1,
+  "status": "PASS",
+  "config": {
+    "format": "arabic_llm.rope_experiment",
+    "version": 1,
+    "chapter": "CH13",
+    "model": {
+      "vocab_size": 768,
+      "max_context": 128,
+      "embedding_dim": 64,
+      "num_heads": 4,
+      "hidden_dim": 256,
+      "num_layers": 2,
+      "pad_id": 256
+    },
+    "ch10_model_config_sha256": "d2e75cbe1a5a3ed51c53290bedd2c9b0ca17fb2867003c87a312bb370551a176",
+    "tokenizer_sha256": "0da3c56f7b1f6990a00a3b5a0eb016caaca6052ccf47f273b4f6a087be7308a1",
+    "data_contract_sha256": "c2ec6bf14083aa42b80bb01e0a058d51bc1cd44249d4617506fb09e5ce2953a7",
+    "train_documents": 116,
+    "val_documents": 14,
+    "train_targets_per_epoch": 11522,
+    "val_targets": 1452,
+    "batch_size": 8,
+    "optimizer": "AdamW",
+    "learning_rate": 0.001,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "weight_decay": 0.01,
+    "gradient_clip": 1.0,
+    "device": "cpu",
+    "dtype": "float32",
+    "torch_threads": 1,
+    "test_policy": "integrity and structural verification only; no test encoding, scoring, optimization or selection",
+    "purpose": "rope_scalar_reference_frozen_data_and_paired_seeds_position_ablation",
+    "seeds": [
+      2026,
+      2027,
+      2028
+    ],
+    "epochs": 2,
+    "eval_epochs": [
+      0,
+      1,
+      2
+    ],
+    "norm_epsilon": 1e-05,
+    "probe_batch_size": 4,
+    "parity_shape": [
+      2,
+      3,
+      7,
+      8
+    ],
+    "parity_tolerances": {
+      "float64": {
+        "atol": 1e-10,
+        "rtol": 1e-09
+      },
+      "float32": {
+        "atol": 2e-06,
+        "rtol": 2e-05
+      }
+    },
+    "comparison_policy": "paired seeds, common initial parameters bit-identical, RMSNorm in both arms, absolute position table removed and Q/K rotated in RoPE arm; fixed final epoch; no model selection or checkpoint; descriptive only",
+    "rope_base": 10000.0,
+    "probe_offset": 5
+  },
+  "config_sha256": "72be71536c6be01ba3d9ab8c457bd07c1925cdbde7cb61e403ab5dd7829e2999",
+  "artifact_sha256": {
+    "artifacts/tokenizer_ch02.json": "0da3c56f7b1f6990a00a3b5a0eb016caaca6052ccf47f273b4f6a087be7308a1",
+    "data/ch02/corpus.jsonl": "1a40039e1a063ccf1f7004a06e668cfb1def90c87551f24c2d5c14368024fccb",
+    "data/ch02/prepared/manifest.json": "ef02978d8668f2e988bf76cb0816730594377a7bde6e2f1c3ad8ae0c9d095f22",
+    "data/ch02/prepared/train.jsonl": "1c13ae907d5fddf900b63cc1eec81563329bb20108e20aebb9968e0917733f31",
+    "data/ch02/prepared/val.jsonl": "e9b80d955e7d387aaad4ff95f0dc167f7a44d8b44266bcfd657ce4a0ee6c7d3b",
+    "data/ch02/prepared/test.jsonl": "9d46ed17212f8502582576a8a882f2b18f73de9dddf6697d125abe51414eda88"
+  },
+  "environment": {
+    "python": "3.12.16",
+    "torch": "2.5.1+cpu",
+    "device": "cpu",
+    "training_dtype": "float32",
+    "torch_threads": 1,
+    "deterministic_algorithms": true
+  },
+  "reference_parity": {
+    "float64_offset_0": {
+      "output": {
+        "shape": [
+          2,
+          3,
+          7,
+          8
+        ],
+        "dtype": "torch.float64",
+        "atol": 1e-10,
+        "rtol": 1e-09,
+        "max_abs_error": 6.661338147750939e-16,
+        "allclose": true
+      },
+      "input_gradient": {
+        "shape": [
+          2,
+          3,
+          7,
+          8
+        ],
+        "dtype": "torch.float64",
+        "atol": 1e-10,
+        "rtol": 1e-09,
+        "max_abs_error": 4.440892098500626e-16,
+        "allclose": true
+      },
+      "norm": {
+        "shape": [
+          2,
+          3,
+          7
+        ],
+        "dtype": "torch.float64",
+        "atol": 1e-10,
+        "rtol": 1e-09,
+        "max_abs_error": 3.552713678800501e-15,
+        "allclose": true
+      }
+    },
+    "float64_offset_5": {
+      "output": {
+        "shape": [
+          2,
+          3,
+          7,
+          8
+        ],
+        "dtype": "torch.float64",
+        "atol": 1e-10,
+        "rtol": 1e-09,
+        "max_abs_error": 8.881784197001252e-16,
+        "allclose": true
+      },
+      "input_gradient": {
+        "shape": [
+          2,
+          3,
+          7,
+          8
+        ],
+        "dtype": "torch.float64",
+        "atol": 1e-10,
+        "rtol": 1e-09,
+        "max_abs_error": 8.881784197001252e-16,
+        "allclose": true
+      },
+      "norm": {
+        "shape": [
+          2,
+          3,
+          7
+        ],
+        "dtype": "torch.float64",
+        "atol": 1e-10,
+        "rtol": 1e-09,
+        "max_abs_error": 3.552713678800501e-15,
+        "allclose": true
+      }
+    },
+    "float32_offset_0": {
+      "output": {
+        "shape": [
+          2,
+          3,
+          7,
+          8
+        ],
+        "dtype": "torch.float32",
+        "atol": 2e-06,
+        "rtol": 2e-05,
+        "max_abs_error": 2.384185791015625e-07,
+        "allclose": true
+      },
+      "input_gradient": {
+        "shape": [
+          2,
+          3,
+          7,
+          8
+        ],
+        "dtype": "torch.float32",
+        "atol": 2e-06,
+        "rtol": 2e-05,
+        "max_abs_error": 2.384185791015625e-07,
+        "allclose": true
+      },
+      "norm": {
+        "shape": [
+          2,
+          3,
+          7
+        ],
+        "dtype": "torch.float32",
+        "atol": 2e-06,
+        "rtol": 2e-05,
+        "max_abs_error": 1.9073486328125e-06,
+        "allclose": true
+      }
+    },
+    "float32_offset_5": {
+      "output": {
+        "shape": [
+          2,
+          3,
+          7,
+          8
+        ],
+        "dtype": "torch.float32",
+        "atol": 2e-06,
+        "rtol": 2e-05,
+        "max_abs_error": 2.384185791015625e-07,
+        "allclose": true
+      },
+      "input_gradient": {
+        "shape": [
+          2,
+          3,
+          7,
+          8
+        ],
+        "dtype": "torch.float32",
+        "atol": 2e-06,
+        "rtol": 2e-05,
+        "max_abs_error": 2.384185791015625e-07,
+        "allclose": true
+      },
+      "norm": {
+        "shape": [
+          2,
+          3,
+          7
+        ],
+        "dtype": "torch.float32",
+        "atol": 2e-06,
+        "rtol": 2e-05,
+        "max_abs_error": 9.5367431640625e-07,
+        "allclose": true
+      }
+    }
+  },
+  "rotation_properties": {
+    "query_position": 3,
+    "key_position": 9,
+    "common_position_shift": 11,
+    "relative_dot": {
+      "shape": [
+        1,
+        2,
+        1
+      ],
+      "dtype": "torch.float64",
+      "atol": 1e-12,
+      "rtol": 1e-12,
+      "max_abs_error": 8.881784197001252e-16,
+      "allclose": true
+    },
+    "common_shift_dot": {
+      "shape": [
+        1,
+        2,
+        1
+      ],
+      "dtype": "torch.float64",
+      "atol": 1e-12,
+      "rtol": 1e-12,
+      "max_abs_error": 8.881784197001252e-16,
+      "allclose": true
+    },
+    "position_zero_identity": {
+      "shape": [
+        1,
+        2,
+        1,
+        8
+      ],
+      "dtype": "torch.float64",
+      "atol": 1e-12,
+      "rtol": 1e-12,
+      "max_abs_error": 0.0,
+      "allclose": true
+    },
+    "offset_slice": {
+      "shape": [
+        1,
+        2,
+        3,
+        8
+      ],
+      "dtype": "torch.float64",
+      "atol": 1e-12,
+      "rtol": 1e-12,
+      "max_abs_error": 0.0,
+      "allclose": true
+    },
+    "rotary_parameter_count": 0,
+    "note": "Adjacent pairs; relative dot-product identity at tested positions only; not length-extrapolation evidence."
+  },
+  "actual_train_first_batch": {
+    "input_shape": [
+      4,
+      108,
+      64
+    ],
+    "qkv_shape": [
+      4,
+      4,
+      108,
+      16
+    ],
+    "attention_weight_shape": [
+      4,
+      4,
+      108,
+      108
+    ],
+    "attention_output_shape": [
+      4,
+      108,
+      64
+    ],
+    "logits_shape": [
+      4,
+      108,
+      768
+    ],
+    "valid_targets": 403,
+    "padded": 29,
+    "offset": 5,
+    "manual_unrotated_v_output": {
+      "shape": [
+        4,
+        108,
+        64
+      ],
+      "dtype": "torch.float32",
+      "atol": 8e-06,
+      "rtol": 3e-05,
+      "max_abs_error": 5.21540641784668e-07,
+      "allclose": true
+    },
+    "manual_weight_reference": {
+      "shape": [
+        4,
+        4,
+        108,
+        108
+      ],
+      "dtype": "torch.float32",
+      "atol": 8e-06,
+      "rtol": 3e-05,
+      "max_abs_error": 2.8312206268310547e-07,
+      "allclose": true
+    },
+    "incorrect_rotated_v_max_difference": 2.388033866882324,
+    "common_shift_attention_output": {
+      "shape": [
+        4,
+        108,
+        64
+      ],
+      "dtype": "torch.float32",
+      "atol": 8e-06,
+      "rtol": 3e-05,
+      "max_abs_error": 8.344650268554688e-07,
+      "allclose": true
+    },
+    "common_shift_attention_weights": {
+      "shape": [
+        4,
+        4,
+        108,
+        108
+      ],
+      "dtype": "torch.float32",
+      "atol": 8e-06,
+      "rtol": 3e-05,
+      "max_abs_error": 2.086162567138672e-07,
+      "allclose": true
+    },
+    "future_mutation_prefix_output": {
+      "shape": [
+        4,
+        54,
+        64
+      ],
+      "dtype": "torch.float32",
+      "atol": 8e-06,
+      "rtol": 3e-05,
+      "max_abs_error": 0.0,
+      "allclose": true
+    },
+    "future_mutation_prefix_weights": {
+      "shape": [
+        4,
+        4,
+        54,
+        54
+      ],
+      "dtype": "torch.float32",
+      "atol": 8e-06,
+      "rtol": 3e-05,
+      "max_abs_error": 0.0,
+      "allclose": true
+    },
+    "prefix_attention_output": {
+      "shape": [
+        4,
+        54,
+        64
+      ],
+      "dtype": "torch.float32",
+      "atol": 8e-06,
+      "rtol": 3e-05,
+      "max_abs_error": 1.4901161193847656e-07,
+      "allclose": true
+    },
+    "prefix_attention_weights": {
+      "shape": [
+        4,
+        4,
+        54,
+        54
+      ],
+      "dtype": "torch.float32",
+      "atol": 8e-06,
+      "rtol": 3e-05,
+      "max_abs_error": 5.960464477539063e-08,
+      "allclose": true
+    },
+    "prefix_logits": {
+      "shape": [
+        4,
+        54,
+        768
+      ],
+      "dtype": "torch.float32",
+      "atol": 8e-06,
+      "rtol": 3e-05,
+      "max_abs_error": 2.980232238769531e-07,
+      "allclose": true
+    },
+    "forbidden_weight_nonzero_count": 0,
+    "pad_output_nonzero_count": 0,
+    "pad_logit_nonzero_count": 0,
+    "note": "Actual CH04 train batch, Q/K rotated, V not rotated. Offset probe at attention primitive, model prefix starts at 0."
+  },
+  "matched_ablation": {
+    "pairs": [
+      {
+        "seed": 2026,
+        "common_initial_tensors": 23,
+        "common_initial_elements": 197568,
+        "shared_initial_parameters_bit_identical": true,
+        "absolute_only_parameter_names": [
+          "position_weight"
+        ],
+        "arms": {
+          "rms_absolute": {
+            "parameters": 205760,
+            "weight_bytes": 823040,
+            "optimizer_steps": 30,
+            "target_exposures": 23044,
+            "changed_elements": 205696,
+            "all_parameters_finite": true,
+            "evaluations": [
+              {
+                "epoch": 0,
+                "train_eval": {
+                  "nll_sum": 76674.70385742188,
+                  "target_tokens": 11522,
+                  "mean_nll": 6.6546349468340456,
+                  "perplexity": 776.3744533969283,
+                  "top1_accuracy": 0.001128276340913036
+                },
+                "val_eval": {
+                  "nll_sum": 9658.00244140625,
+                  "target_tokens": 1452,
+                  "mean_nll": 6.651516832924415,
+                  "perplexity": 773.9573996974335,
+                  "top1_accuracy": 0.0013774104683195593
+                }
+              },
+              {
+                "epoch": 1,
+                "train_eval": {
+                  "nll_sum": 70960.52978515625,
+                  "target_tokens": 11522,
+                  "mean_nll": 6.158698991942046,
+                  "perplexity": 472.81254158829194,
+                  "top1_accuracy": 0.012931782676618642
+                },
+                "val_eval": {
+                  "nll_sum": 8911.881103515625,
+                  "target_tokens": 1452,
+                  "mean_nll": 6.137659162200844,
+                  "perplexity": 462.9685671240951,
+                  "top1_accuracy": 0.015151515151515152
+                }
+              },
+              {
+                "epoch": 2,
+                "train_eval": {
+                  "nll_sum": 66312.61767578125,
+                  "target_tokens": 11522,
+                  "mean_nll": 5.755304432891967,
+                  "perplexity": 315.86169157698515,
+                  "top1_accuracy": 0.02473528901232425
+                },
+                "val_eval": {
+                  "nll_sum": 8295.8310546875,
+                  "target_tokens": 1452,
+                  "mean_nll": 5.713382269068526,
+                  "perplexity": 302.89380607193266,
+                  "top1_accuracy": 0.01584022038567493
+                }
+              }
+            ],
+            "epoch_online_training": [
+              {
+                "epoch": 1,
+                "nll_sum": 74304.16015625,
+                "target_tokens": 11522,
+                "mean_nll": 6.448894302746919,
+                "optimizer_steps": 15,
+                "gradient_norm_max": 0.6400753855705261,
+                "gradient_norm_mean": 0.5565254370371501,
+                "clipped_steps": 0
+              },
+              {
+                "epoch": 2,
+                "nll_sum": 68836.64672851562,
+                "target_tokens": 11522,
+                "mean_nll": 5.974366145505609,
+                "optimizer_steps": 15,
+                "gradient_norm_max": 0.548734724521637,
+                "gradient_norm_mean": 0.47744782964388527,
+                "clipped_steps": 0
+              }
+            ],
+            "gradient_summary": {
+              "mean_preclip_norm": 0.5169866333405176,
+              "max_preclip_norm": 0.6400753855705261,
+              "clipped_steps": 0
+            }
+          },
+          "rms_rope": {
+            "parameters": 197568,
+            "weight_bytes": 790272,
+            "optimizer_steps": 30,
+            "target_exposures": 23044,
+            "changed_elements": 197504,
+            "all_parameters_finite": true,
+            "evaluations": [
+              {
+                "epoch": 0,
+                "train_eval": {
+                  "nll_sum": 76674.0966796875,
+                  "target_tokens": 11522,
+                  "mean_nll": 6.654582249582321,
+                  "perplexity": 776.3335416749019,
+                  "top1_accuracy": 0.0005207429265752473
+                },
+                "val_eval": {
+                  "nll_sum": 9656.75146484375,
+                  "target_tokens": 1452,
+                  "mean_nll": 6.65065527881801,
+                  "perplexity": 773.2908806838668,
+                  "top1_accuracy": 0.002066115702479339
+                }
+              },
+              {
+                "epoch": 1,
+                "train_eval": {
+                  "nll_sum": 70667.18408203125,
+                  "target_tokens": 11522,
+                  "mean_nll": 6.133239375284782,
+                  "perplexity": 460.926859987462,
+                  "top1_accuracy": 0.016403402187120292
+                },
+                "val_eval": {
+                  "nll_sum": 8878.6767578125,
+                  "target_tokens": 1452,
+                  "mean_nll": 6.114791155518251,
+                  "perplexity": 452.501535053771,
+                  "top1_accuracy": 0.01652892561983471
+                }
+              },
+              {
+                "epoch": 2,
+                "train_eval": {
+                  "nll_sum": 65873.45556640625,
+                  "target_tokens": 11522,
+                  "mean_nll": 5.717189339212485,
+                  "perplexity": 304.04914186458865,
+                  "top1_accuracy": 0.016837354625933
+                },
+                "val_eval": {
+                  "nll_sum": 8238.0810546875,
+                  "target_tokens": 1452,
+                  "mean_nll": 5.673609541795799,
+                  "perplexity": 291.0833178409961,
+                  "top1_accuracy": 0.01584022038567493
+                }
+              }
+            ],
+            "epoch_online_training": [
+              {
+                "epoch": 1,
+                "nll_sum": 74218.3369140625,
+                "target_tokens": 11522,
+                "mean_nll": 6.441445661696103,
+                "optimizer_steps": 15,
+                "gradient_norm_max": 0.6779594421386719,
+                "gradient_norm_mean": 0.5724673350652059,
+                "clipped_steps": 0
+              },
+              {
+                "epoch": 2,
+                "nll_sum": 68435.02368164062,
+                "target_tokens": 11522,
+                "mean_nll": 5.939509085370649,
+                "optimizer_steps": 15,
+                "gradient_norm_max": 0.5342317223548889,
+                "gradient_norm_mean": 0.46323315699895223,
+                "clipped_steps": 0
+              }
+            ],
+            "gradient_summary": {
+              "mean_preclip_norm": 0.5178502460320791,
+              "max_preclip_norm": 0.6779594421386719,
+              "clipped_steps": 0
+            }
+          }
+        },
+        "final_delta_rope_minus_absolute": {
+          "train_nll": -0.03811509367948229,
+          "val_nll": -0.03977272727272663,
+          "mean_preclip_norm": 0.0008636126915614328,
+          "max_preclip_norm": 0.03788405656814575,
+          "clipped_steps": 0
+        }
+      },
+      {
+        "seed": 2027,
+        "common_initial_tensors": 23,
+        "common_initial_elements": 197568,
+        "shared_initial_parameters_bit_identical": true,
+        "absolute_only_parameter_names": [
+          "position_weight"
+        ],
+        "arms": {
+          "rms_absolute": {
+            "parameters": 205760,
+            "weight_bytes": 823040,
+            "optimizer_steps": 30,
+            "target_exposures": 23044,
+            "changed_elements": 205696,
+            "all_parameters_finite": true,
+            "evaluations": [
+              {
+                "epoch": 0,
+                "train_eval": {
+                  "nll_sum": 76684.82153320312,
+                  "target_tokens": 11522,
+                  "mean_nll": 6.6555130648501235,
+                  "perplexity": 777.056501207087,
+                  "top1_accuracy": 0.002256552681826072
+                },
+                "val_eval": {
+                  "nll_sum": 9670.71826171875,
+                  "target_tokens": 1452,
+                  "mean_nll": 6.660274284930269,
+                  "perplexity": 780.765059850141,
+                  "top1_accuracy": 0.0048209366391184574
+                }
+              },
+              {
+                "epoch": 1,
+                "train_eval": {
+                  "nll_sum": 71178.12231445312,
+                  "target_tokens": 11522,
+                  "mean_nll": 6.1775839536932065,
+                  "perplexity": 481.8264339654149,
+                  "top1_accuracy": 0.02343343169588613
+                },
+                "val_eval": {
+                  "nll_sum": 8944.81005859375,
+                  "target_tokens": 1452,
+                  "mean_nll": 6.1603375059185606,
+                  "perplexity": 473.587886579292,
+                  "top1_accuracy": 0.01997245179063361
+                }
+              },
+              {
+                "epoch": 2,
+                "train_eval": {
+                  "nll_sum": 66730.53491210938,
+                  "target_tokens": 11522,
+                  "mean_nll": 5.791575673677259,
+                  "perplexity": 327.528696349288,
+                  "top1_accuracy": 0.025256031938899498
+                },
+                "val_eval": {
+                  "nll_sum": 8360.005615234375,
+                  "target_tokens": 1452,
+                  "mean_nll": 5.757579624817063,
+                  "perplexity": 316.58115569622663,
+                  "top1_accuracy": 0.014462809917355372
+                }
+              }
+            ],
+            "epoch_online_training": [
+              {
+                "epoch": 1,
+                "nll_sum": 74360.6572265625,
+                "target_tokens": 11522,
+                "mean_nll": 6.453797711036495,
+                "optimizer_steps": 15,
+                "gradient_norm_max": 0.6650930643081665,
+                "gradient_norm_mean": 0.5513570249080658,
+                "clipped_steps": 0
+              },
+              {
+                "epoch": 2,
+                "nll_sum": 69235.67211914062,
+                "target_tokens": 11522,
+                "mean_nll": 6.008997753787591,
+                "optimizer_steps": 15,
+                "gradient_norm_max": 0.6019012331962585,
+                "gradient_norm_mean": 0.4649727662404378,
+                "clipped_steps": 0
+              }
+            ],
+            "gradient_summary": {
+              "mean_preclip_norm": 0.5081648955742518,
+              "max_preclip_norm": 0.6650930643081665,
+              "clipped_steps": 0
+            }
+          },
+          "rms_rope": {
+            "parameters": 197568,
+            "weight_bytes": 790272,
+            "optimizer_steps": 30,
+            "target_exposures": 23044,
+            "changed_elements": 197504,
+            "all_parameters_finite": true,
+            "evaluations": [
+              {
+                "epoch": 0,
+                "train_eval": {
+                  "nll_sum": 76706.41064453125,
+                  "target_tokens": 11522,
+                  "mean_nll": 6.657386794352651,
+                  "perplexity": 778.513859820062,
+                  "top1_accuracy": 0.001128276340913036
+                },
+                "val_eval": {
+                  "nll_sum": 9662.87841796875,
+                  "target_tokens": 1452,
+                  "mean_nll": 6.654874943504649,
+                  "perplexity": 776.5608030416379,
+                  "top1_accuracy": 0.002066115702479339
+                }
+              },
+              {
+                "epoch": 1,
+                "train_eval": {
+                  "nll_sum": 70788.17114257812,
+                  "target_tokens": 11522,
+                  "mean_nll": 6.143739901282601,
+                  "perplexity": 465.7923347801835,
+                  "top1_accuracy": 0.019267488283284152
+                },
+                "val_eval": {
+                  "nll_sum": 8895.5625,
+                  "target_tokens": 1452,
+                  "mean_nll": 6.126420454545454,
+                  "perplexity": 457.7945279616587,
+                  "top1_accuracy": 0.01790633608815427
+                }
+              },
+              {
+                "epoch": 2,
+                "train_eval": {
+                  "nll_sum": 66233.80249023438,
+                  "target_tokens": 11522,
+                  "mean_nll": 5.748464024495259,
+                  "perplexity": 313.708441560557,
+                  "top1_accuracy": 0.022131574379448012
+                },
+                "val_eval": {
+                  "nll_sum": 8288.494140625,
+                  "target_tokens": 1452,
+                  "mean_nll": 5.708329297951102,
+                  "perplexity": 301.36715273408964,
+                  "top1_accuracy": 0.02066115702479339
+                }
+              }
+            ],
+            "epoch_online_training": [
+              {
+                "epoch": 1,
+                "nll_sum": 74198.82739257812,
+                "target_tokens": 11522,
+                "mean_nll": 6.439752420810461,
+                "optimizer_steps": 15,
+                "gradient_norm_max": 0.6598265767097473,
+                "gradient_norm_mean": 0.558036454518636,
+                "clipped_steps": 0
+              },
+              {
+                "epoch": 2,
+                "nll_sum": 68727.95678710938,
+                "target_tokens": 11522,
+                "mean_nll": 5.964932892476078,
+                "optimizer_steps": 15,
+                "gradient_norm_max": 0.5873062610626221,
+                "gradient_norm_mean": 0.46032113830248517,
+                "clipped_steps": 0
+              }
+            ],
+            "gradient_summary": {
+              "mean_preclip_norm": 0.5091787964105606,
+              "max_preclip_norm": 0.6598265767097473,
+              "clipped_steps": 0
+            }
+          }
+        },
+        "final_delta_rope_minus_absolute": {
+          "train_nll": -0.04311164918199939,
+          "val_nll": -0.04925032686596076,
+          "mean_preclip_norm": 0.001013900836308812,
+          "max_preclip_norm": -0.0052664875984191895,
+          "clipped_steps": 0
+        }
+      },
+      {
+        "seed": 2028,
+        "common_initial_tensors": 23,
+        "common_initial_elements": 197568,
+        "shared_initial_parameters_bit_identical": true,
+        "absolute_only_parameter_names": [
+          "position_weight"
+        ],
+        "arms": {
+          "rms_absolute": {
+            "parameters": 205760,
+            "weight_bytes": 823040,
+            "optimizer_steps": 30,
+            "target_exposures": 23044,
+            "changed_elements": 205696,
+            "all_parameters_finite": true,
+            "evaluations": [
+              {
+                "epoch": 0,
+                "train_eval": {
+                  "nll_sum": 76675.31274414062,
+                  "target_tokens": 11522,
+                  "mean_nll": 6.654687792409359,
+                  "perplexity": 776.4154824356684,
+                  "top1_accuracy": 0.001128276340913036
+                },
+                "val_eval": {
+                  "nll_sum": 9666.857421875,
+                  "target_tokens": 1452,
+                  "mean_nll": 6.6576153043216255,
+                  "perplexity": 778.6917783253175,
+                  "top1_accuracy": 0.0013774104683195593
+                }
+              },
+              {
+                "epoch": 1,
+                "train_eval": {
+                  "nll_sum": 71272.64428710938,
+                  "target_tokens": 11522,
+                  "mean_nll": 6.18578756180432,
+                  "perplexity": 485.79540689748256,
+                  "top1_accuracy": 0.017965630966846034
+                },
+                "val_eval": {
+                  "nll_sum": 8945.64404296875,
+                  "target_tokens": 1452,
+                  "mean_nll": 6.160911875322831,
+                  "perplexity": 473.85997910490676,
+                  "top1_accuracy": 0.01584022038567493
+                }
+              },
+              {
+                "epoch": 2,
+                "train_eval": {
+                  "nll_sum": 67321.95288085938,
+                  "target_tokens": 11522,
+                  "mean_nll": 5.842905127656603,
+                  "perplexity": 344.7795156498691,
+                  "top1_accuracy": 0.022218364867210554
+                },
+                "val_eval": {
+                  "nll_sum": 8421.529296875,
+                  "target_tokens": 1452,
+                  "mean_nll": 5.799951306387741,
+                  "perplexity": 330.2834768225241,
+                  "top1_accuracy": 0.024104683195592287
+                }
+              }
+            ],
+            "epoch_online_training": [
+              {
+                "epoch": 1,
+                "nll_sum": 74419.71240234375,
+                "target_tokens": 11522,
+                "mean_nll": 6.458923138547453,
+                "optimizer_steps": 15,
+                "gradient_norm_max": 0.713100790977478,
+                "gradient_norm_mean": 0.5266690651575724,
+                "clipped_steps": 0
+              },
+              {
+                "epoch": 2,
+                "nll_sum": 69572.94921875,
+                "target_tokens": 11522,
+                "mean_nll": 6.038270197773824,
+                "optimizer_steps": 15,
+                "gradient_norm_max": 0.6128788590431213,
+                "gradient_norm_mean": 0.4445478598276774,
+                "clipped_steps": 0
+              }
+            ],
+            "gradient_summary": {
+              "mean_preclip_norm": 0.4856084624926249,
+              "max_preclip_norm": 0.713100790977478,
+              "clipped_steps": 0
+            }
+          },
+          "rms_rope": {
+            "parameters": 197568,
+            "weight_bytes": 790272,
+            "optimizer_steps": 30,
+            "target_exposures": 23044,
+            "changed_elements": 197504,
+            "all_parameters_finite": true,
+            "evaluations": [
+              {
+                "epoch": 0,
+                "train_eval": {
+                  "nll_sum": 76704.31176757812,
+                  "target_tokens": 11522,
+                  "mean_nll": 6.657204631798137,
+                  "perplexity": 778.3720566626371,
+                  "top1_accuracy": 0.001562228779725742
+                },
+                "val_eval": {
+                  "nll_sum": 9667.17529296875,
+                  "target_tokens": 1452,
+                  "mean_nll": 6.657834223807679,
+                  "perplexity": 778.8622677902749,
+                  "top1_accuracy": 0.0006887052341597796
+                }
+              },
+              {
+                "epoch": 1,
+                "train_eval": {
+                  "nll_sum": 70977.06591796875,
+                  "target_tokens": 11522,
+                  "mean_nll": 6.1601341709745485,
+                  "perplexity": 473.49159940249524,
+                  "top1_accuracy": 0.018573164381183824
+                },
+                "val_eval": {
+                  "nll_sum": 8914.1015625,
+                  "target_tokens": 1452,
+                  "mean_nll": 6.13918840392562,
+                  "perplexity": 463.67709959482977,
+                  "top1_accuracy": 0.028236914600550965
+                }
+              },
+              {
+                "epoch": 2,
+                "train_eval": {
+                  "nll_sum": 66317.75,
+                  "target_tokens": 11522,
+                  "mean_nll": 5.755749869814268,
+                  "perplexity": 316.0024193771062,
+                  "top1_accuracy": 0.02109008852629752
+                },
+                "val_eval": {
+                  "nll_sum": 8290.44384765625,
+                  "target_tokens": 1452,
+                  "mean_nll": 5.709672071388602,
+                  "perplexity": 301.7720923519538,
+                  "top1_accuracy": 0.026170798898071626
+                }
+              }
+            ],
+            "epoch_online_training": [
+              {
+                "epoch": 1,
+                "nll_sum": 74402.2958984375,
+                "target_tokens": 11522,
+                "mean_nll": 6.4574115516783115,
+                "optimizer_steps": 15,
+                "gradient_norm_max": 0.7154001593589783,
+                "gradient_norm_mean": 0.5542117198308308,
+                "clipped_steps": 0
+              },
+              {
+                "epoch": 2,
+                "nll_sum": 68863.72192382812,
+                "target_tokens": 11522,
+                "mean_nll": 5.9767160149130465,
+                "optimizer_steps": 15,
+                "gradient_norm_max": 0.5894941091537476,
+                "gradient_norm_mean": 0.4582608004411062,
+                "clipped_steps": 0
+              }
+            ],
+            "gradient_summary": {
+              "mean_preclip_norm": 0.5062362601359686,
+              "max_preclip_norm": 0.7154001593589783,
+              "clipped_steps": 0
+            }
+          }
+        },
+        "final_delta_rope_minus_absolute": {
+          "train_nll": -0.08715525784233424,
+          "val_nll": -0.09027923499913904,
+          "mean_preclip_norm": 0.02062779764334366,
+          "max_preclip_norm": 0.002299368381500244,
+          "clipped_steps": 0
+        }
+      }
+    ],
+    "arm_descriptive_summary": {
+      "rms_absolute": {
+        "mean_initial_train_nll": 6.654945268031176,
+        "mean_initial_val_nll": 6.656468807392103,
+        "mean_final_train_nll": 5.796595078075276,
+        "mean_final_val_nll": 5.756971066757776,
+        "mean_preclip_norm": 0.5035866638024648,
+        "max_preclip_norm_over_runs": 0.713100790977478,
+        "clipped_steps_total": 0
+      },
+      "rms_rope": {
+        "mean_initial_train_nll": 6.656391225244369,
+        "mean_initial_val_nll": 6.65445481537678,
+        "mean_final_train_nll": 5.740467744507337,
+        "mean_final_val_nll": 5.697203637045168,
+        "mean_preclip_norm": 0.5110884341928694,
+        "max_preclip_norm_over_runs": 0.7154001593589783,
+        "clipped_steps_total": 0
+      }
+    },
+    "paired_final_delta_rope_minus_absolute": {
+      "train_nll": {
+        "values": [
+          -0.03811509367948229,
+          -0.04311164918199939,
+          -0.08715525784233424
+        ],
+        "mean": -0.05612733356793864,
+        "sample_stdev": 0.026986857084619068,
+        "min": -0.08715525784233424,
+        "max": -0.03811509367948229
+      },
+      "val_nll": {
+        "values": [
+          -0.03977272727272663,
+          -0.04925032686596076,
+          -0.09027923499913904
+        ],
+        "mean": -0.05976742971260881,
+        "sample_stdev": 0.026845556799864823,
+        "min": -0.09027923499913904,
+        "max": -0.03977272727272663
+      },
+      "mean_preclip_norm": {
+        "values": [
+          0.0008636126915614328,
+          0.001013900836308812,
+          0.02062779764334366
+        ],
+        "mean": 0.0075017703904046345,
+        "sample_stdev": 0.011367721417033688,
+        "min": 0.0008636126915614328,
+        "max": 0.02062779764334366
+      },
+      "max_preclip_norm": {
+        "values": [
+          0.03788405656814575,
+          -0.0052664875984191895,
+          0.002299368381500244
+        ],
+        "mean": 0.011638979117075602,
+        "sample_stdev": 0.0230415627071326,
+        "min": -0.0052664875984191895,
+        "max": 0.03788405656814575
+      },
+      "clipped_steps": {
+        "values": [
+          0,
+          0,
+          0
+        ],
+        "mean": 0,
+        "sample_stdev": 0.0,
+        "min": 0,
+        "max": 0
+      }
+    },
+    "total_optimizer_steps": 180,
+    "total_target_exposures": 138264,
+    "caveat": "Only 3 seeds, 2 epochs/30 steps per arm, one tiny dataset and model; descriptive probe, not evidence of general superiority, no inferential statistic, no checkpoint or model selection."
+  }
+}

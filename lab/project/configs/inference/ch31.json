@@ -1,0 +1,157 @@
+{
+  "budget": {
+    "historical_parity": 168,
+    "model_updates": 0,
+    "oracle_transcripts": 168,
+    "rollouts": 168,
+    "test_model_evaluations": 0
+  },
+  "cache_contract": "FP32 CPU, equal-length unpadded single-segment rows; GQA compact post-RoPE K and V; no speculative or sliding-window cache",
+  "chapter": 31,
+  "device": "cpu",
+  "dtype": "float32",
+  "format": "arabic_llm.kv_cache_experiment",
+  "handoff": {
+    "checkpoint": "artifacts/ch28_grpo.ckpt",
+    "model": "grpo",
+    "new_checkpoint": false,
+    "preserve_all_weights": true,
+    "rule": "chronological terminal stage; not selected using test or claimed best"
+  },
+  "max_new_tokens": 8,
+  "model": {
+    "context_length": 128,
+    "dtype_bytes": 4,
+    "head_dim": 16,
+    "n_kv_heads": 2,
+    "n_layers": 2,
+    "n_q_heads": 4,
+    "parameters": 147776,
+    "vocab_size": 768
+  },
+  "model_sha256": "a6b0647be7ce7ef6c3bb426f076d626252180bcc3e5a4cfa0436eae4fd730ab5",
+  "modes": [
+    {
+      "name": "greedy",
+      "sample_indices": [
+        0
+      ],
+      "temperature": 0.0,
+      "top_k": null,
+      "top_p": 1.0
+    },
+    {
+      "name": "full",
+      "sample_indices": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "temperature": 1.0,
+      "top_k": null,
+      "top_p": 1.0
+    },
+    {
+      "name": "temperature_0p7",
+      "sample_indices": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "temperature": 0.7,
+      "top_k": null,
+      "top_p": 1.0
+    },
+    {
+      "name": "top_k_20",
+      "sample_indices": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "temperature": 1.0,
+      "top_k": 20,
+      "top_p": 1.0
+    },
+    {
+      "name": "top_p_0p9",
+      "sample_indices": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "temperature": 1.0,
+      "top_k": null,
+      "top_p": 0.9
+    },
+    {
+      "name": "top_k_20_top_p_0p9",
+      "sample_indices": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "temperature": 1.0,
+      "top_k": 20,
+      "top_p": 0.9
+    }
+  ],
+  "oracle": {
+    "atol": 3e-05,
+    "coverage": "all frozen val transcripts, every prefill logit and subsequent last-position logit before sampling; fresh full prefix vs chunk cache",
+    "rtol": 1e-05
+  },
+  "prompt_count": 8,
+  "references": {
+    "ch30_config": {
+      "path": "configs/inference/ch30.json",
+      "sha256": "abd492b557c47effa085d8760445b706a427783987d7f892a41aca204becd9ce"
+    },
+    "ch30_handoff": {
+      "path": "docs/CH30_TO_CH31_HANDOFF.md",
+      "sha256": "293eb77c7d1b8e5cb854668c425fd687368cbbb788bb6696ed790dfda3036956"
+    },
+    "ch30_report": {
+      "path": "artifacts/ch30_report.json",
+      "sha256": "86d2ca68b1c555da7158dd16038bd8f909cad61ca3921e9693226d55e9af261a"
+    },
+    "ch30_rollouts": {
+      "path": "artifacts/ch30_rollouts.jsonl",
+      "sha256": "72957ce9f7274a8bc6d3784d0f70cd5269c9295f141d331e28933d02a0005fcb"
+    },
+    "ch30_summary": {
+      "path": "artifacts/ch30_summary.csv",
+      "sha256": "b4e1879d5f7adce923046164f4b0ac7b8ed89b085bcff8f837b8529ce4d75c67"
+    },
+    "full_decoder": {
+      "path": "src/arabic_llm/packed_decoder.py",
+      "sha256": "8c93abd809211bb26aa0f748eb86171dc53e96f4b388c8f5cc3e82dddae79a0b"
+    },
+    "grpo_checkpoint": {
+      "path": "artifacts/ch28_grpo.ckpt",
+      "sha256": "b45c65dcfa22110d801929eb63f02fe7384491b38f3845737f7c94271ab3e1a5"
+    },
+    "reference_engine": {
+      "path": "src/arabic_llm/inference_engine.py",
+      "sha256": "8bab3b5a16632960713c65eabb72326dc5ed00c88f0c5d26f47382f591f9f2ad"
+    },
+    "sampler": {
+      "path": "src/arabic_llm/sampling.py",
+      "sha256": "b049f36ecf8648ae3d30ca9080c754c516baaa47c299d1f40feff12c435305a1"
+    },
+    "tokenizer": {
+      "path": "artifacts/tokenizer_ch02.json",
+      "sha256": "0da3c56f7b1f6990a00a3b5a0eb016caaca6052ccf47f273b4f6a087be7308a1"
+    }
+  },
+  "scope": "Reuse frozen CH30 val prompts/seeds/modes without tuning; verify exact generated IDs and semantics, compare logits, count model input positions and actual live cache tensor bytes. No timing claims, new weights or test scoring.",
+  "seed": 202627,
+  "split": "val",
+  "threads": 1,
+  "version": 1
+}

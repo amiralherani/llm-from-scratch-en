@@ -1,0 +1,11 @@
+id,language,http_status,prompt_tokens,max_new_tokens,generated_tokens,forward_calls,forward_token_positions,peak_cache_bytes,stop_or_error
+normal-01-ar,ar,200,28,12,3,3,30,15360,eos
+normal-01-en,en,200,24,12,3,3,26,13312,eos
+normal-02-ar,ar,200,24,12,2,2,25,12800,eos
+normal-02-en,en,200,33,12,2,2,34,17408,eos
+normal-03-ar,ar,200,23,12,2,2,24,12288,eos
+normal-03-en,en,200,25,12,2,2,26,13312,eos
+boundary-exact,synthetic,200,124,4,1,1,124,63488,eos
+reject-reserve,synthetic,422,124,5,,,,,context_limit
+reject-prompt,synthetic,422,134,1,,,,,context_limit
+repeat-01-ar,ar,200,28,12,3,3,30,15360,eos

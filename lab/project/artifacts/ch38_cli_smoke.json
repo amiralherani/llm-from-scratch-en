@@ -1,0 +1,50 @@
+{
+  "fresh_process_result": {
+    "request_id": "demo-ar",
+    "result": {
+      "checkpoint_sha256": "32c5643f9d0b965ec8e85c1750f2140887e9b67f1db750c0f810fee287104a02",
+      "decode_calls": 23,
+      "decode_token_positions": 23,
+      "forward_calls": 24,
+      "forward_token_positions": 43,
+      "generated_ids": [
+        262,
+        272,
+        272,
+        262,
+        272,
+        272,
+        272,
+        262,
+        272,
+        262,
+        272,
+        272,
+        272,
+        272,
+        272,
+        272,
+        272,
+        273,
+        273,
+        273,
+        277,
+        272,
+        273,
+        273
+      ],
+      "generated_tokens": 24,
+      "model_sha256": "02785319faa3a3d2f5d65a3b2912e81f4f97f2caf373db4dae379efe6f13525d",
+      "peak_cache_bytes": 88064,
+      "prefill_calls": 1,
+      "prefill_token_positions": 20,
+      "prompt_framing": "BOS + byte_bpe(text); no EOS or chat role headers",
+      "prompt_tokens": 20,
+      "stop_reason": "max_new_tokens",
+      "text": "يدديددديديدددددددةةةعدةة",
+      "utf8_valid": true
+    }
+  },
+  "oracle_exact": true,
+  "status": "PASS"
+}

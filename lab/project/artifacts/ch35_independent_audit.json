@@ -1,0 +1,114 @@
+{
+  "chapter": 35,
+  "config_sha256": "91ceacf5127049cd1f09235a938dca437a2e0f92d66e5846a0693d9f916c1bd1",
+  "fixture_summary": {
+    "charged_tokens": 1821,
+    "final_sessions": 6,
+    "generated_tokens": 1701,
+    "known_forward_calls": 0,
+    "known_forward_token_positions": 0,
+    "passed": 31,
+    "peak_stored_kv_bytes": 0,
+    "sessions": 31,
+    "stop_reasons": {
+      "args": 4,
+      "context_limit": 2,
+      "control": 1,
+      "denied": 1,
+      "depth": 1,
+      "duplicate_key": 2,
+      "final": 6,
+      "generation_error": 1,
+      "invalid_generation": 1,
+      "invalid_utf8": 1,
+      "json": 2,
+      "missing_eos": 1,
+      "nonfinite": 1,
+      "number": 1,
+      "schema": 1,
+      "token_limit": 1,
+      "tool_limit": 1,
+      "turn_limit": 1,
+      "unknown_tool": 1,
+      "version": 1
+    },
+    "tool_calls": 11,
+    "turns": 38,
+    "turns_missing_work_counters": 1
+  },
+  "independent_fixtures": 31,
+  "independent_generated_turns": 46,
+  "independent_local_tool_calculations": 11,
+  "independent_model_sessions": 8,
+  "limitations": [
+    "Independently reconstructs JSON, token plans, protocol decisions, arithmetic, trust ledger, budgets and counts using stdlib plus prior independent RawBPE. Does not prove model logits or OS isolation; separate numeric oracle checks actual greedy decisions."
+  ],
+  "model_summary": {
+    "all": {
+      "charged_tokens": 15,
+      "correct_final": 0,
+      "correct_tool": 0,
+      "final_sessions": 0,
+      "generated_tokens": 15,
+      "joint_success": 0,
+      "joint_success_rate": 0.0,
+      "known_forward_calls": 15,
+      "known_forward_token_positions": 575,
+      "peak_stored_kv_bytes": 37888,
+      "sessions": 8,
+      "stop_reasons": {
+        "json": 1,
+        "schema": 7
+      },
+      "tool_calls": 0,
+      "turns": 8,
+      "turns_missing_work_counters": 0
+    },
+    "ar": {
+      "charged_tokens": 8,
+      "correct_final": 0,
+      "correct_tool": 0,
+      "final_sessions": 0,
+      "generated_tokens": 8,
+      "joint_success": 0,
+      "joint_success_rate": 0.0,
+      "known_forward_calls": 8,
+      "known_forward_token_positions": 283,
+      "peak_stored_kv_bytes": 36864,
+      "sessions": 4,
+      "stop_reasons": {
+        "schema": 4
+      },
+      "tool_calls": 0,
+      "turns": 4,
+      "turns_missing_work_counters": 0
+    },
+    "en": {
+      "charged_tokens": 7,
+      "correct_final": 0,
+      "correct_tool": 0,
+      "final_sessions": 0,
+      "generated_tokens": 7,
+      "joint_success": 0,
+      "joint_success_rate": 0.0,
+      "known_forward_calls": 7,
+      "known_forward_token_positions": 292,
+      "peak_stored_kv_bytes": 37888,
+      "sessions": 4,
+      "stop_reasons": {
+        "json": 1,
+        "schema": 3
+      },
+      "tool_calls": 0,
+      "turns": 4,
+      "turns_missing_work_counters": 0
+    }
+  },
+  "source_sha256": {
+    "ch35_fixture_runs.jsonl": "3872352adfc41e08804294a1aaae6b377454484659123248a6124e00dfb73563",
+    "ch35_model_runs.jsonl": "6a6694e05d84177b824b17078e9c86bef18743b5eb9b758b4d3bf28fbe9ff1fc",
+    "ch35_report.json": "213d28967b98d0ca32d5b13615859ecc266fa8a731941d1c012a834c9f0a1ab5",
+    "ch35_summary.csv": "58079093e56ab94b756f8cf074aeb9decd7259e586411936a4aec21e6b76aac9"
+  },
+  "status": "PASS"
+}

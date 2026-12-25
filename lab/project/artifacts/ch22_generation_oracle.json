@@ -1,0 +1,51 @@
+{
+  "method": "raw float32 model-state copy; Python greedy argmax; no generate_packed or load_training_checkpoint",
+  "model_tensors": 20,
+  "records": [
+    {
+      "exact": true,
+      "generated_ids": [
+        262,
+        262,
+        262,
+        262,
+        262,
+        262,
+        262,
+        262,
+        262,
+        262,
+        262,
+        262,
+        262,
+        262,
+        262,
+        262
+      ],
+      "language": "ar"
+    },
+    {
+      "exact": true,
+      "generated_ids": [
+        115,
+        115,
+        115,
+        115,
+        115,
+        115,
+        115,
+        115,
+        115,
+        115,
+        115,
+        115,
+        115,
+        115,
+        115,
+        115
+      ],
+      "language": "en"
+    }
+  ],
+  "status": "PASS"
+}

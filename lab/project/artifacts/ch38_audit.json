@@ -1,0 +1,43 @@
+{
+  "all_model_and_moment_floats_finite": true,
+  "all_second_moments_nonnegative": true,
+  "chapter": 38,
+  "checkpoint_sha256": "32c5643f9d0b965ec8e85c1750f2140887e9b67f1db750c0f810fee287104a02",
+  "content_utf8_bytes_by_split": {
+    "train": 30569,
+    "val": 6878
+  },
+  "documents": 100,
+  "epochs": 12,
+  "groups": 50,
+  "limitations": "Independent stdlib split/BPE/checkpoint/ledger audit; raw holdout visible for grouping and dedup only. No model forward or optimizer replay; self-consistent hashes are not authenticity proof.",
+  "model_parameter_bytes": 3674624,
+  "model_parameter_tensors": 38,
+  "model_sha256": "02785319faa3a3d2f5d65a3b2912e81f4f97f2caf373db4dae379efe6f13525d",
+  "optimizer_moment_elements_each": 918656,
+  "parameters": 918656,
+  "reserved_test_encoded_by_audit": 0,
+  "split_documents": {
+    "test": 14,
+    "train": 70,
+    "val": 16
+  },
+  "split_targets_by_language": {
+    "train": {
+      "ar": 4403,
+      "en": 4797
+    },
+    "val": {
+      "ar": 1065,
+      "en": 1170
+    }
+  },
+  "status": "PASS",
+  "tensor_members_verified": 115,
+  "train_only_bpe_merges_verified": 765,
+  "train_targets": 9200,
+  "trained_targets": 110400,
+  "updates": 168,
+  "validation_targets": 2235,
+  "window_ledger_consistent": true
+}

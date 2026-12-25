@@ -1,0 +1,46 @@
+{
+  "chapter": 21,
+  "format": "arabic_llm.ch21_resume_experiment",
+  "version": 1,
+  "profile": "configs/model/tiny_frozen.json",
+  "device": "cpu",
+  "threads": 1,
+  "seed": 2026,
+  "rng_seed": 2181,
+  "epochs": 2,
+  "batching": {
+    "context_length": 128,
+    "chunk_length": 64,
+    "pack": true,
+    "max_slots": 512,
+    "max_batch_size": 8,
+    "num_workers": 0
+  },
+  "accumulation_steps": 4,
+  "max_grad_norm": 0.5,
+  "optimizer": {
+    "peak_lr": 0.001,
+    "min_lr": 0.0001,
+    "warmup_steps": 3,
+    "betas": [0.9, 0.999],
+    "eps": 1e-08,
+    "weight_decay": 0.01
+  },
+  "loss_scaler": {
+    "init_scale": 8.0,
+    "growth_factor": 2.0,
+    "backoff_factor": 0.5,
+    "growth_interval": 4,
+    "min_scale": 1.0,
+    "max_scale": 256.0
+  },
+  "fault_attempt": 3,
+  "checkpoint_after_attempt": 6,
+  "policies": {
+    "comparison": "Two FP32 CPU trajectories from identical initial state and planned windows. One continuous; the other saves after a complete attempted window and restores in a new Python subprocess. Compare every loss/RNG/LR trace and final state bytes.",
+    "fault": "One synthetic infinite gradient injected into a selected parameter during attempt 3 in both arms. Its window is consumed, not retried. Failed update does not advance the schedule.",
+    "rng": "Pre-materialize frozen windows using locally seeded loader. Probe Python and CPU Torch RNG once per window; draws also choose injection parameter. No dropout is claimed.",
+    "test": "Verify frozen test file hashes/metadata only; do not encode, train or evaluate test.",
+    "scope": "Same CPU runtime, single thread, deterministic mode, window-boundary resumption with diagnostic loss scaling in FP32. No GPU or CUDA/FP16 claim."
+  }
+}

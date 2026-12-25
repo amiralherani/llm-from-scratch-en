@@ -1,0 +1,28 @@
+{
+  "all_accept_reject_decisions_match": true,
+  "all_proposals_and_corrections_within_full_reference_support": true,
+  "alpha_atol": 0.0003,
+  "chapter": 33,
+  "counts": {
+    "bonus_draw_matches": 0,
+    "bonus_draws": 0,
+    "correction_draw_matches": 3,
+    "correction_draws": 3,
+    "draft_draw_matches": 332,
+    "draft_draws": 332,
+    "draft_full_calls": 348,
+    "draft_full_positions": 17593,
+    "greedy_draft_decisions": 16,
+    "greedy_target_decisions": 16,
+    "rounds": 171,
+    "sampled_acceptance_decisions": 329,
+    "target_full_calls": 345,
+    "target_full_positions": 17440,
+    "uniform_exact": 329
+  },
+  "max_abs_alpha_error": 2.9989557503995456e-09,
+  "rollouts_sha256": "a7c5d38c6d13d802126a826dc414a9ba1c94ea302df40e5f21848bf0eb48e908",
+  "scope": "Actual independent full-prefix target/draft logits on exact logged prefixes; shared CH30 filtering. Draw matches measured, not assumed. Does not prove exact FP32 distribution equality.",
+  "status": "PASS",
+  "transcripts": 168
+}

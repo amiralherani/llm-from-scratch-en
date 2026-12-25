@@ -1,0 +1,70 @@
+{
+  "chapter": 33,
+  "draft_model_sha256": "3d4408e7a443e63278811102f6af20322083b99f3c1753b3969e87f4735743d7",
+  "environment": {
+    "clock": "perf_counter_ns",
+    "cpu": "AMD EPYC 9V45 96-Core Processor",
+    "device": "cpu",
+    "dtype": "float32",
+    "python": "3.12.16",
+    "threads": 1,
+    "torch": "2.5.1+cpu"
+  },
+  "limitations": [
+    "Shared CPU host, no isolation; time not byte reproducible.",
+    "Draft same geometry and FP32 runtime as target; no integer kernel.",
+    "Very short outputs; no GPU or production throughput claim."
+  ],
+  "model_updates": 0,
+  "new_test_evaluations": 0,
+  "protocol": {
+    "alternating_order": true,
+    "gamma": 4,
+    "generated_tokens": 16,
+    "matched_requests": 8,
+    "repeats_per_path": 9,
+    "warmups_per_path": 3
+  },
+  "scope": "8 frozen val greedy chat requests serial, same generated IDs; models already loaded; includes cache creation, prompt encoding and generation, excludes model loading.",
+  "status": "PASS",
+  "target_model_sha256": "a6b0647be7ce7ef6c3bb426f076d626252180bcc3e5a4cfa0436eae4fd730ab5",
+  "timing": {
+    "sequential_max_ms": 73.801427,
+    "sequential_median_ms": 61.181715,
+    "sequential_min_ms": 57.135551,
+    "sequential_ms_samples": [
+      66.814512,
+      57.135551,
+      57.808292,
+      73.44408,
+      72.566238,
+      61.181715,
+      73.801427,
+      58.31724,
+      60.511147
+    ],
+    "sequential_over_speculative": 0.4238579458091954,
+    "speculative_max_ms": 206.207964,
+    "speculative_median_ms": 144.344858,
+    "speculative_min_ms": 108.015816,
+    "speculative_ms_samples": [
+      187.628897,
+      206.207964,
+      148.011237,
+      132.82812,
+      144.344858,
+      128.593423,
+      123.232656,
+      202.211848,
+      108.015816
+    ]
+  },
+  "work": {
+    "baseline_target_calls": 16,
+    "baseline_target_positions": 408,
+    "spec_draft_calls": 24,
+    "spec_draft_positions": 416,
+    "spec_target_calls": 8,
+    "spec_target_positions": 416
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "config_sha256": "74737fd961057846db51dd96aecda551f211b16fd038f26ce6562f218c6488ee",
+  "counts": {
+    "eval": 24,
+    "preferences_train": 40,
+    "preferences_val": 8,
+    "sft_train": 60,
+    "sft_val": 12
+  },
+  "cross_split_group_overlap": 0,
+  "cross_split_normalized_user_overlap": 0,
+  "dpo_same_split_sft_subset": true,
+  "eval_kind_counts": {
+    "arithmetic": 6,
+    "context": 6,
+    "format": 6,
+    "tool": 6
+  },
+  "group_counts": {
+    "test": 12,
+    "train": 30,
+    "val": 6
+  },
+  "manifest_sha256": "b5ec813050c98019eab537e2e8f8598d166ca13b0d07b4a9d9c68049395446fd",
+  "semantic_independence_proven": false,
+  "status": "PASS",
+  "test_encoded": 0,
+  "test_model_forwards": 0,
+  "tokenizer_fitted": false,
+  "tokenizer_sha256": "fa29e9afd886a669a9576c88a9c6cc5c82b1d93d2720b35f4f14318824b3df4c",
+  "unique_group_ids": 48,
+  "unique_primary_user_prompts": 96,
+  "whole_ch38_normalized_paragraph_overlap": 0
+}

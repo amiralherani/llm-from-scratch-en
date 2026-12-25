@@ -1,0 +1,29 @@
+{
+  "format": "arabic_llm.bigram_experiment",
+  "version": 1,
+  "vocab_size": 768,
+  "max_context": 128,
+  "tokenizer_sha256": "0da3c56f7b1f6990a00a3b5a0eb016caaca6052ccf47f273b4f6a087be7308a1",
+  "data_contract_sha256": "c2ec6bf14083aa42b80bb01e0a058d51bc1cd44249d4617506fb09e5ce2953a7",
+  "seed": 2026,
+  "epochs": 25,
+  "batch_size": 8,
+  "optimizer": "AdamW",
+  "learning_rate": 0.06,
+  "betas": [0.9, 0.999],
+  "eps": 1e-8,
+  "weight_decay": 0.0,
+  "gradient_clip": null,
+  "unigram_alpha": 1.0,
+  "eval_epochs": [0, 5, 10, 15, 20, 25],
+  "checkpoint_selection": "fixed_final_epoch",
+  "device": "cpu",
+  "dtype": "float32",
+  "torch_threads": 1,
+  "generation": {
+    "prompts": ["", "الذكاء الاصطناعي", "Learning"],
+    "temperature": 0.8,
+    "max_new_tokens": 24,
+    "seed": 2026
+  }
+}

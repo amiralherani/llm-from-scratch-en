@@ -1,0 +1,1663 @@
+{
+  "duplicate_count": 0,
+  "duplicates": [],
+  "format": "arabic_llm.corpus_manifest",
+  "group_assignments": [
+    {
+      "canonical_group_id": "ch02-ar-doc-001",
+      "diagnostic_bucket": 45,
+      "group_id": "ch02-ar-doc-001",
+      "rank_in_stratum_zero_based": 0,
+      "rank_sha256": "03dbe0400bb2a67d7f34ff31e5542606e7008ffe3c89b6ecb27101d0af450f36",
+      "split": "train",
+      "stratum_languages": [
+        "ar"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-ar-doc-002",
+      "diagnostic_bucket": 92,
+      "group_id": "ch02-ar-doc-002",
+      "rank_in_stratum_zero_based": 58,
+      "rank_sha256": "d76fa1e1fb82915458e92162e9d1dd3640fb11408164ab3da7f0b8e2e6716011",
+      "split": "val",
+      "stratum_languages": [
+        "ar"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-ar-doc-003",
+      "diagnostic_bucket": 96,
+      "group_id": "ch02-ar-doc-003",
+      "rank_in_stratum_zero_based": 10,
+      "rank_sha256": "22248fcabb4aaf2896ba18f0c8c8521ce1924551e1c4802bb4764f3570c1093a",
+      "split": "train",
+      "stratum_languages": [
+        "ar"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-ar-doc-004",
+      "diagnostic_bucket": 0,
+      "group_id": "ch02-ar-doc-004",
+      "rank_in_stratum_zero_based": 43,
+      "rank_sha256": "95850ff749fd2eb8645bb02b4f9fe389cc7c3653b72eef908cfb7fd26610af27",
+      "split": "train",
+      "stratum_languages": [
+        "ar"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-ar-doc-005",
+      "diagnostic_bucket": 25,
+      "group_id": "ch02-ar-doc-005",
+      "rank_in_stratum_zero_based": 47,
+      "rank_sha256": "ab56802a70b18d219ecd2af02bb7bada1bcb2bdbde6f64f7ba0c6fe84cd4c22a",
+      "split": "train",
+      "stratum_languages": [
+        "ar"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-ar-doc-006",
+      "diagnostic_bucket": 69,
+      "group_id": "ch02-ar-doc-006",
+      "rank_in_stratum_zero_based": 21,
+      "rank_sha256": "48be535f7c3ca2c13b26a7916483df2323add894d3708f414aa541d0014c34af",
+      "split": "train",
+      "stratum_languages": [
+        "ar"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-ar-doc-007",
+      "diagnostic_bucket": 35,
+      "group_id": "ch02-ar-doc-007",
+      "rank_in_stratum_zero_based": 37,
+      "rank_sha256": "893c64422e03ce1bb29512e0a790d0b3db0c8fd0a06e3b9a0ea2973bdeb3368d",
+      "split": "train",
+      "stratum_languages": [
+        "ar"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-ar-doc-008",
+      "diagnostic_bucket": 46,
+      "group_id": "ch02-ar-doc-008",
+      "rank_in_stratum_zero_based": 61,
+      "rank_sha256": "e1145138cccf864a472da87b5c8de1b5113371e84b62f1668e43ae339058733c",
+      "split": "val",
+      "stratum_languages": [
+        "ar"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-ar-doc-009",
+      "diagnostic_bucket": 54,
+      "group_id": "ch02-ar-doc-009",
+      "rank_in_stratum_zero_based": 63,
+      "rank_sha256": "e6bf885c7926c73ec59cfc2bdd94d61a6f012974db41da0bbe51cde8244f504c",
+      "split": "val",
+      "stratum_languages": [
+        "ar"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-ar-doc-010",
+      "diagnostic_bucket": 63,
+      "group_id": "ch02-ar-doc-010",
+      "rank_in_stratum_zero_based": 34,
+      "rank_sha256": "71b47983471a825b6d7990ccd8abc1d560667fc983b7c36040ed6a6bb8d94f97",
+      "split": "train",
+      "stratum_languages": [
+        "ar"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-ar-doc-011",
+      "diagnostic_bucket": 61,
+      "group_id": "ch02-ar-doc-011",
+      "rank_in_stratum_zero_based": 32,
+      "rank_sha256": "6c0877d84092255dd2bb7dbaa5dc024349acf0f24a368475844154d10450b60b",
+      "split": "train",
+      "stratum_languages": [
+        "ar"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-ar-doc-012",
+      "diagnostic_bucket": 2,
+      "group_id": "ch02-ar-doc-012",
+      "rank_in_stratum_zero_based": 30,
+      "rank_sha256": "6504ab151daa386e0e87cb053d0e8e8b0662853e12cae4191c8c9c4c7d695022",
+      "split": "train",
+      "stratum_languages": [
+        "ar"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-ar-doc-013",
+      "diagnostic_bucket": 75,
+      "group_id": "ch02-ar-doc-013",
+      "rank_in_stratum_zero_based": 17,
+      "rank_sha256": "45340eb4b5a5b47742dbc65eda2373e7b92a17c11d82f8160d179255d6e608e1",
+      "split": "train",
+      "stratum_languages": [
+        "ar"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-ar-doc-014",
+      "diagnostic_bucket": 48,
+      "group_id": "ch02-ar-doc-014",
+      "rank_in_stratum_zero_based": 35,
+      "rank_sha256": "72a71457a0d521f4766d16f9d38e728f8e586195c418836616e68086d0a02ab1",
+      "split": "train",
+      "stratum_languages": [
+        "ar"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-ar-doc-015",
+      "diagnostic_bucket": 12,
+      "group_id": "ch02-ar-doc-015",
+      "rank_in_stratum_zero_based": 22,
+      "rank_sha256": "49166a7fa2cc281c5444cac7794b75193469f8153b55e88caca0487e2614fab5",
+      "split": "train",
+      "stratum_languages": [
+        "ar"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-ar-doc-016",
+      "diagnostic_bucket": 68,
+      "group_id": "ch02-ar-doc-016",
+      "rank_in_stratum_zero_based": 16,
+      "rank_sha256": "3ff19495137afd58a92468fc59ca755a79b1c61cd452727ecb567735165cffd7",
+      "split": "train",
+      "stratum_languages": [
+        "ar"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-ar-doc-017",
+      "diagnostic_bucket": 22,
+      "group_id": "ch02-ar-doc-017",
+      "rank_in_stratum_zero_based": 66,
+      "rank_sha256": "eae9e42c458141d2190a1d9555a8cb98d7cd33c74cda3f4bedc65db6483f3eb0",
+      "split": "test",
+      "stratum_languages": [
+        "ar"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-ar-doc-018",
+      "diagnostic_bucket": 0,
+      "group_id": "ch02-ar-doc-018",
+      "rank_in_stratum_zero_based": 12,
+      "rank_sha256": "30bb4a951d1eed38a873e7e3ab5327b81e8697f9f12d91ca9c55625a39433630",
+      "split": "train",
+      "stratum_languages": [
+        "ar"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-ar-doc-019",
+      "diagnostic_bucket": 19,
+      "group_id": "ch02-ar-doc-019",
+      "rank_in_stratum_zero_based": 38,
+      "rank_sha256": "8b66353e8063bb27716a4b267b31cce0293a8d15c3dd3fccdeb8aba6fade4bbe",
+      "split": "train",
+      "stratum_languages": [
+        "ar"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-ar-doc-020",
+      "diagnostic_bucket": 55,
+      "group_id": "ch02-ar-doc-020",
+      "rank_in_stratum_zero_based": 71,
+      "rank_sha256": "ffea88f1273232af92afc715a1988fdd38d226f3252638c2a01823862ccbc082",
+      "split": "test",
+      "stratum_languages": [
+        "ar"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-ar-doc-021",
+      "diagnostic_bucket": 53,
+      "group_id": "ch02-ar-doc-021",
+      "rank_in_stratum_zero_based": 52,
+      "rank_sha256": "b76ae8dff1dcc745e328a068fdc5f2b188298600af8ebb9e66d905ed6143cd13",
+      "split": "train",
+      "stratum_languages": [
+        "ar"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-ar-doc-022",
+      "diagnostic_bucket": 44,
+      "group_id": "ch02-ar-doc-022",
+      "rank_in_stratum_zero_based": 50,
+      "rank_sha256": "b0b508a591898194b23a7040df1e15eac256a7e0269a787918b18e4c883913a9",
+      "split": "train",
+      "stratum_languages": [
+        "ar"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-ar-doc-023",
+      "diagnostic_bucket": 30,
+      "group_id": "ch02-ar-doc-023",
+      "rank_in_stratum_zero_based": 68,
+      "rank_sha256": "f5a7730fab3b48ba38c948622b6d1f75fd0f82e38ce4ccb4e5f75a3cdcf998b0",
+      "split": "test",
+      "stratum_languages": [
+        "ar"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-ar-doc-024",
+      "diagnostic_bucket": 70,
+      "group_id": "ch02-ar-doc-024",
+      "rank_in_stratum_zero_based": 9,
+      "rank_sha256": "1e79cc2e88abc906f78a872f393dbbf3b7ccc8d4b086b6602f7a047ead3b1216",
+      "split": "train",
+      "stratum_languages": [
+        "ar"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-ar-doc-025",
+      "diagnostic_bucket": 91,
+      "group_id": "ch02-ar-doc-025",
+      "rank_in_stratum_zero_based": 46,
+      "rank_sha256": "a8f0c07250397f17cd72bdd9b74e6e1f5ea0af46352d6f4d96d7b109940b44e5",
+      "split": "train",
+      "stratum_languages": [
+        "ar"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-ar-doc-026",
+      "diagnostic_bucket": 77,
+      "group_id": "ch02-ar-doc-026",
+      "rank_in_stratum_zero_based": 51,
+      "rank_sha256": "b5c867e4665c4a398eda07861b9c3baaea79bff2f667d9d1ae1eb381622ff927",
+      "split": "train",
+      "stratum_languages": [
+        "ar"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-ar-doc-027",
+      "diagnostic_bucket": 10,
+      "group_id": "ch02-ar-doc-027",
+      "rank_in_stratum_zero_based": 36,
+      "rank_sha256": "769c1476a291268ac5c29d104f9ac70056108c852bdfc786ca4e7a913aa80af7",
+      "split": "train",
+      "stratum_languages": [
+        "ar"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-ar-doc-028",
+      "diagnostic_bucket": 18,
+      "group_id": "ch02-ar-doc-028",
+      "rank_in_stratum_zero_based": 26,
+      "rank_sha256": "52687fa6eeca2f8e1ab87421376b4197d4d87bd2e9905320c08fb5c3e9f96888",
+      "split": "train",
+      "stratum_languages": [
+        "ar"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-ar-doc-029",
+      "diagnostic_bucket": 18,
+      "group_id": "ch02-ar-doc-029",
+      "rank_in_stratum_zero_based": 2,
+      "rank_sha256": "094abf30a5517a263c69652f662bb106e63e7c0ff68474f76a8eab2ba27b614e",
+      "split": "train",
+      "stratum_languages": [
+        "ar"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-ar-doc-030",
+      "diagnostic_bucket": 13,
+      "group_id": "ch02-ar-doc-030",
+      "rank_in_stratum_zero_based": 44,
+      "rank_sha256": "965cd6d3ceaa39851110e3215a37b11ce37a69a2c7930fe83476b37261fdcddd",
+      "split": "train",
+      "stratum_languages": [
+        "ar"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-ar-doc-031",
+      "diagnostic_bucket": 11,
+      "group_id": "ch02-ar-doc-031",
+      "rank_in_stratum_zero_based": 48,
+      "rank_sha256": "ab5b8c07c3ca5c03257b38552bbef95dd3800d61120ee0a4d3a67568ddeb1ee6",
+      "split": "train",
+      "stratum_languages": [
+        "ar"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-ar-doc-032",
+      "diagnostic_bucket": 62,
+      "group_id": "ch02-ar-doc-032",
+      "rank_in_stratum_zero_based": 67,
+      "rank_sha256": "f2cb3e3ac8f9b49edc7dd80e2722fce53b7f0f6975fbcd22c39a24abbe5896b8",
+      "split": "test",
+      "stratum_languages": [
+        "ar"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-ar-doc-033",
+      "diagnostic_bucket": 29,
+      "group_id": "ch02-ar-doc-033",
+      "rank_in_stratum_zero_based": 60,
+      "rank_sha256": "d826a27e3b332c495f91be9d6c8868a460073eaf5202a769634007ae6a279634",
+      "split": "val",
+      "stratum_languages": [
+        "ar"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-ar-doc-034",
+      "diagnostic_bucket": 55,
+      "group_id": "ch02-ar-doc-034",
+      "rank_in_stratum_zero_based": 1,
+      "rank_sha256": "06195ee8169de81b826d2fe6b303c7b2d0bcbeed057f68bdaf7c862f6a278f53",
+      "split": "train",
+      "stratum_languages": [
+        "ar"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-ar-doc-035",
+      "diagnostic_bucket": 68,
+      "group_id": "ch02-ar-doc-035",
+      "rank_in_stratum_zero_based": 40,
+      "rank_sha256": "8f5205b68046bbeceb615f1e63c3390b60593ab421d940399bdb7d5db4528d36",
+      "split": "train",
+      "stratum_languages": [
+        "ar"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-ar-doc-036",
+      "diagnostic_bucket": 99,
+      "group_id": "ch02-ar-doc-036",
+      "rank_in_stratum_zero_based": 41,
+      "rank_sha256": "90b66a425360d70738db5d5040aeeddadc9dcbe9db6d97e5ff509fe5c13dc8e1",
+      "split": "train",
+      "stratum_languages": [
+        "ar"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-ar-doc-037",
+      "diagnostic_bucket": 12,
+      "group_id": "ch02-ar-doc-037",
+      "rank_in_stratum_zero_based": 62,
+      "rank_sha256": "e4761f138a105ac05d1464d155ba96d47acd8cce652e314a32561d9a4daef4ec",
+      "split": "val",
+      "stratum_languages": [
+        "ar"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-ar-doc-038",
+      "diagnostic_bucket": 17,
+      "group_id": "ch02-ar-doc-038",
+      "rank_in_stratum_zero_based": 33,
+      "rank_sha256": "6c7d8c1cf574808996b6c6afef0dfb5aed413357548ee9f8ff087297b05f776a",
+      "split": "train",
+      "stratum_languages": [
+        "ar"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-ar-doc-039",
+      "diagnostic_bucket": 32,
+      "group_id": "ch02-ar-doc-039",
+      "rank_in_stratum_zero_based": 19,
+      "rank_sha256": "45cad33686f3197c60e4052290e4bf9c46f528cc013af98b3b37a32d7e0aff7d",
+      "split": "train",
+      "stratum_languages": [
+        "ar"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-ar-doc-040",
+      "diagnostic_bucket": 72,
+      "group_id": "ch02-ar-doc-040",
+      "rank_in_stratum_zero_based": 6,
+      "rank_sha256": "146d57529dfe8e389fbfa37a0d541d9cd547e4883eccfc05408603c8cc4a23f9",
+      "split": "train",
+      "stratum_languages": [
+        "ar"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-ar-doc-041",
+      "diagnostic_bucket": 17,
+      "group_id": "ch02-ar-doc-041",
+      "rank_in_stratum_zero_based": 4,
+      "rank_sha256": "0e34beb8d0f8085dc1e76fdf00d61da91ae0f9093e450707fb0286e54ff495d8",
+      "split": "train",
+      "stratum_languages": [
+        "ar"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-ar-doc-042",
+      "diagnostic_bucket": 58,
+      "group_id": "ch02-ar-doc-042",
+      "rank_in_stratum_zero_based": 25,
+      "rank_sha256": "50b40c56a8defee24401f581aa3414909d0e8d54902f97560d824adc884bdf7b",
+      "split": "train",
+      "stratum_languages": [
+        "ar"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-ar-doc-043",
+      "diagnostic_bucket": 52,
+      "group_id": "ch02-ar-doc-043",
+      "rank_in_stratum_zero_based": 49,
+      "rank_sha256": "ae71518701bb5a9ca345534892b01036c75d690b9f3717cc79d8bbdeb6ed7aad",
+      "split": "train",
+      "stratum_languages": [
+        "ar"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-ar-doc-044",
+      "diagnostic_bucket": 12,
+      "group_id": "ch02-ar-doc-044",
+      "rank_in_stratum_zero_based": 59,
+      "rank_sha256": "d81fbdeaf9d1ca98784deb9f054319f64c7724440cbb88db083a96e8564e9111",
+      "split": "val",
+      "stratum_languages": [
+        "ar"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-ar-doc-045",
+      "diagnostic_bucket": 57,
+      "group_id": "ch02-ar-doc-045",
+      "rank_in_stratum_zero_based": 7,
+      "rank_sha256": "15a8a1dbaaca20950b3b5c9f3924479dffab1feed06d833adeae64376d046ff0",
+      "split": "train",
+      "stratum_languages": [
+        "ar"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-ar-doc-046",
+      "diagnostic_bucket": 11,
+      "group_id": "ch02-ar-doc-046",
+      "rank_in_stratum_zero_based": 29,
+      "rank_sha256": "63fe51414ddd42f3d6422c5883dc795c24512c0e3badfcb043c78c7195d6d67a",
+      "split": "train",
+      "stratum_languages": [
+        "ar"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-ar-doc-047",
+      "diagnostic_bucket": 75,
+      "group_id": "ch02-ar-doc-047",
+      "rank_in_stratum_zero_based": 57,
+      "rank_sha256": "ca1aeddc180153f707424393c8e71ba7f388a67ddebe82f57f83d097059706cd",
+      "split": "train",
+      "stratum_languages": [
+        "ar"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-ar-doc-048",
+      "diagnostic_bucket": 60,
+      "group_id": "ch02-ar-doc-048",
+      "rank_in_stratum_zero_based": 20,
+      "rank_sha256": "472fb7552807a034da813e87cc51109fd83681079c1ea6526873ceb491c3cc46",
+      "split": "train",
+      "stratum_languages": [
+        "ar"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-ar-doc-049",
+      "diagnostic_bucket": 13,
+      "group_id": "ch02-ar-doc-049",
+      "rank_in_stratum_zero_based": 5,
+      "rank_sha256": "144eca6c672bfbfdfae283a9a3f2f9a92285faaa4319e1ac3a313f26d3ba0a31",
+      "split": "train",
+      "stratum_languages": [
+        "ar"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-ar-doc-050",
+      "diagnostic_bucket": 72,
+      "group_id": "ch02-ar-doc-050",
+      "rank_in_stratum_zero_based": 18,
+      "rank_sha256": "45aeee857eb9d48cf87ac7f0888a4a1acab6266f18c5657823368da123a72784",
+      "split": "train",
+      "stratum_languages": [
+        "ar"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-ar-doc-051",
+      "diagnostic_bucket": 26,
+      "group_id": "ch02-ar-doc-051",
+      "rank_in_stratum_zero_based": 24,
+      "rank_sha256": "4d6b8982d52a1036cbf738ffc695f96e902a8f9c002effb646bf945e6be93b1b",
+      "split": "train",
+      "stratum_languages": [
+        "ar"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-ar-doc-052",
+      "diagnostic_bucket": 66,
+      "group_id": "ch02-ar-doc-052",
+      "rank_in_stratum_zero_based": 64,
+      "rank_sha256": "e8a0e0ea402adf2a7346665f96287c57bcd18a505de38669eac5a0e1a8aa6e33",
+      "split": "val",
+      "stratum_languages": [
+        "ar"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-ar-doc-053",
+      "diagnostic_bucket": 18,
+      "group_id": "ch02-ar-doc-053",
+      "rank_in_stratum_zero_based": 14,
+      "rank_sha256": "317c63237258674258a5cf5733e229ff9bf78f71004d9d2c60b40d77e8c95f1b",
+      "split": "train",
+      "stratum_languages": [
+        "ar"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-ar-doc-054",
+      "diagnostic_bucket": 74,
+      "group_id": "ch02-ar-doc-054",
+      "rank_in_stratum_zero_based": 69,
+      "rank_sha256": "f5aa19491505b676ad47c9edc67f8d66f59bfc8cedc8c457a46c3cd6e77212e5",
+      "split": "test",
+      "stratum_languages": [
+        "ar"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-ar-doc-055",
+      "diagnostic_bucket": 46,
+      "group_id": "ch02-ar-doc-055",
+      "rank_in_stratum_zero_based": 42,
+      "rank_sha256": "9276316eb9f5b35e96890e5642e32c9d3c01eecb87d1fd89c53b30d7f2ea1605",
+      "split": "train",
+      "stratum_languages": [
+        "ar"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-ar-doc-056",
+      "diagnostic_bucket": 26,
+      "group_id": "ch02-ar-doc-056",
+      "rank_in_stratum_zero_based": 65,
+      "rank_sha256": "e902c5cd39ed4222f6a97b10b1f6bb3879355546c429a2b11e91318c985531a4",
+      "split": "test",
+      "stratum_languages": [
+        "ar"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-ar-doc-057",
+      "diagnostic_bucket": 78,
+      "group_id": "ch02-ar-doc-057",
+      "rank_in_stratum_zero_based": 3,
+      "rank_sha256": "0d7c63008b016af635200d2b4374ac24ccc30ad864cb6087124f2881e1211999",
+      "split": "train",
+      "stratum_languages": [
+        "ar"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-ar-doc-058",
+      "diagnostic_bucket": 12,
+      "group_id": "ch02-ar-doc-058",
+      "rank_in_stratum_zero_based": 55,
+      "rank_sha256": "c47a2fb7d15ad6d8c7ace225f4af6a467fef608469db153240a133fb3fd421e5",
+      "split": "train",
+      "stratum_languages": [
+        "ar"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-ar-doc-059",
+      "diagnostic_bucket": 0,
+      "group_id": "ch02-ar-doc-059",
+      "rank_in_stratum_zero_based": 70,
+      "rank_sha256": "fc080ed39d08ddb8af28f48aaf0069d966aaf9022010b32d360761925f2ea4cf",
+      "split": "test",
+      "stratum_languages": [
+        "ar"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-ar-doc-060",
+      "diagnostic_bucket": 61,
+      "group_id": "ch02-ar-doc-060",
+      "rank_in_stratum_zero_based": 27,
+      "rank_sha256": "55d8879ef8a5df5120bb441234f5c2799253a648b4e85550e6c67a031e3744a5",
+      "split": "train",
+      "stratum_languages": [
+        "ar"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-ar-doc-061",
+      "diagnostic_bucket": 10,
+      "group_id": "ch02-ar-doc-061",
+      "rank_in_stratum_zero_based": 56,
+      "rank_sha256": "c8829fd680dd53fa6f4b289bf2e4c6114c29485f0458c7020320d1ce99260e5d",
+      "split": "train",
+      "stratum_languages": [
+        "ar"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-ar-doc-062",
+      "diagnostic_bucket": 24,
+      "group_id": "ch02-ar-doc-062",
+      "rank_in_stratum_zero_based": 23,
+      "rank_sha256": "4c1a270d6e05ce90fc986cd9fe0b7ee514b96bb1240535635e1250b11256f969",
+      "split": "train",
+      "stratum_languages": [
+        "ar"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-ar-doc-063",
+      "diagnostic_bucket": 44,
+      "group_id": "ch02-ar-doc-063",
+      "rank_in_stratum_zero_based": 45,
+      "rank_sha256": "a111bb8d6c69448426f6843dbf4cdd9a2ae9af2f9ab258ffc95b6e2b766119f0",
+      "split": "train",
+      "stratum_languages": [
+        "ar"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-ar-doc-064",
+      "diagnostic_bucket": 48,
+      "group_id": "ch02-ar-doc-064",
+      "rank_in_stratum_zero_based": 13,
+      "rank_sha256": "3151133f8b4c16a4a9b096baef230a260d4248daa9a3731ac45705d854a89813",
+      "split": "train",
+      "stratum_languages": [
+        "ar"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-ar-doc-065",
+      "diagnostic_bucket": 9,
+      "group_id": "ch02-ar-doc-065",
+      "rank_in_stratum_zero_based": 8,
+      "rank_sha256": "164df5e2f8ce8c41687b995d29c61591a16b304c025d396ef62bc255f260918b",
+      "split": "train",
+      "stratum_languages": [
+        "ar"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-ar-doc-066",
+      "diagnostic_bucket": 53,
+      "group_id": "ch02-ar-doc-066",
+      "rank_in_stratum_zero_based": 28,
+      "rank_sha256": "58dd400b11a35b35b20e1ae5a4e72c2c0ceb315b1f07d99225b70d7eda1b826d",
+      "split": "train",
+      "stratum_languages": [
+        "ar"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-ar-doc-067",
+      "diagnostic_bucket": 91,
+      "group_id": "ch02-ar-doc-067",
+      "rank_in_stratum_zero_based": 54,
+      "rank_sha256": "be477120abb7978704fe13d0542beda383e3de48c3f288c42e3d7223a56bb911",
+      "split": "train",
+      "stratum_languages": [
+        "ar"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-ar-doc-068",
+      "diagnostic_bucket": 85,
+      "group_id": "ch02-ar-doc-068",
+      "rank_in_stratum_zero_based": 15,
+      "rank_sha256": "38d43d66a3bebe516c5967211e20c1693c79442bc77d46ca90b2ec874c07ddcc",
+      "split": "train",
+      "stratum_languages": [
+        "ar"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-ar-doc-069",
+      "diagnostic_bucket": 12,
+      "group_id": "ch02-ar-doc-069",
+      "rank_in_stratum_zero_based": 11,
+      "rank_sha256": "2c96405fd9a30fa423d675ca9d2d3dfe60a0d4eb2b8cd932f5719edb4e0a665a",
+      "split": "train",
+      "stratum_languages": [
+        "ar"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-ar-doc-070",
+      "diagnostic_bucket": 27,
+      "group_id": "ch02-ar-doc-070",
+      "rank_in_stratum_zero_based": 53,
+      "rank_sha256": "ba7225f6d4b527e3b319ed38b8a6b1bda521dff1be3eb0e845ed3394f4c9b0e9",
+      "split": "train",
+      "stratum_languages": [
+        "ar"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-ar-doc-071",
+      "diagnostic_bucket": 54,
+      "group_id": "ch02-ar-doc-071",
+      "rank_in_stratum_zero_based": 31,
+      "rank_sha256": "6628651edc5237ea702d3bf9ba419d735185c7b8917861902872be2988c9216f",
+      "split": "train",
+      "stratum_languages": [
+        "ar"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-ar-doc-072",
+      "diagnostic_bucket": 51,
+      "group_id": "ch02-ar-doc-072",
+      "rank_in_stratum_zero_based": 39,
+      "rank_sha256": "8e229c65cfccfc0f8e634e12051f6661cb8e98adc7cb6fce8d09e86f85f45350",
+      "split": "train",
+      "stratum_languages": [
+        "ar"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-en-doc-001",
+      "diagnostic_bucket": 44,
+      "group_id": "ch02-en-doc-001",
+      "rank_in_stratum_zero_based": 20,
+      "rank_sha256": "507dca57af87f3c0dadbb5fc5a16cedf9c6c854ba92ad8f45eaa498e78d43986",
+      "split": "train",
+      "stratum_languages": [
+        "en"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-en-doc-002",
+      "diagnostic_bucket": 53,
+      "group_id": "ch02-en-doc-002",
+      "rank_in_stratum_zero_based": 61,
+      "rank_sha256": "daa22cd459a092b1cf2a8cef7943b13380ea3244465c4b6f6a0bd6bed6bf94c5",
+      "split": "val",
+      "stratum_languages": [
+        "en"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-en-doc-003",
+      "diagnostic_bucket": 37,
+      "group_id": "ch02-en-doc-003",
+      "rank_in_stratum_zero_based": 29,
+      "rank_sha256": "6a7b0ddb6499af718af8d9d01b26fcb7b2061afb44a68a60bc786133bfa831a4",
+      "split": "train",
+      "stratum_languages": [
+        "en"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-en-doc-004",
+      "diagnostic_bucket": 38,
+      "group_id": "ch02-en-doc-004",
+      "rank_in_stratum_zero_based": 33,
+      "rank_sha256": "754d08ea85f02e627e836e942ad19ab2e4aa203f07a86ee85c324094a6afc5cf",
+      "split": "train",
+      "stratum_languages": [
+        "en"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-en-doc-005",
+      "diagnostic_bucket": 16,
+      "group_id": "ch02-en-doc-005",
+      "rank_in_stratum_zero_based": 65,
+      "rank_sha256": "e5cad79984e02eb48dbdef54b9c2e2ae14a666539e3bf3c386670a79de84429c",
+      "split": "test",
+      "stratum_languages": [
+        "en"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-en-doc-006",
+      "diagnostic_bucket": 76,
+      "group_id": "ch02-en-doc-006",
+      "rank_in_stratum_zero_based": 26,
+      "rank_sha256": "633c7676c3f515f051d8b4e825d365e596e732193ec388cbb882ab5c036ea43d",
+      "split": "train",
+      "stratum_languages": [
+        "en"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-en-doc-007",
+      "diagnostic_bucket": 26,
+      "group_id": "ch02-en-doc-007",
+      "rank_in_stratum_zero_based": 6,
+      "rank_sha256": "25c8934dca4960c2dc3c6d8dafe782e80acf6a69a2a4d83071815dc492065d16",
+      "split": "train",
+      "stratum_languages": [
+        "en"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-en-doc-008",
+      "diagnostic_bucket": 93,
+      "group_id": "ch02-en-doc-008",
+      "rank_in_stratum_zero_based": 17,
+      "rank_sha256": "4f2b532cc72de5511bee6b82881a7aafc76a0096156b22a6e9c60865c4d5462b",
+      "split": "train",
+      "stratum_languages": [
+        "en"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-en-doc-009",
+      "diagnostic_bucket": 71,
+      "group_id": "ch02-en-doc-009",
+      "rank_in_stratum_zero_based": 37,
+      "rank_sha256": "7fa7a3d26c7da4bbf8e5ed85a290fcfe5d78e364ecd4efde713df976494d9bc8",
+      "split": "train",
+      "stratum_languages": [
+        "en"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-en-doc-010",
+      "diagnostic_bucket": 76,
+      "group_id": "ch02-en-doc-010",
+      "rank_in_stratum_zero_based": 50,
+      "rank_sha256": "c328b8aba3bb53e4244b030444bfb1c1ed572944deacea029ef3fa9204594b78",
+      "split": "train",
+      "stratum_languages": [
+        "en"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-en-doc-011",
+      "diagnostic_bucket": 72,
+      "group_id": "ch02-en-doc-011",
+      "rank_in_stratum_zero_based": 66,
+      "rank_sha256": "e689f4503d989888c177a18c14d7e8cf731eb1441cb9d574ed1f2968b7fb7c3c",
+      "split": "test",
+      "stratum_languages": [
+        "en"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-en-doc-012",
+      "diagnostic_bucket": 81,
+      "group_id": "ch02-en-doc-012",
+      "rank_in_stratum_zero_based": 18,
+      "rank_sha256": "4f63a0a4bef52ab1b3f26937211ac299581afba6196a537b26c05b76b97be6b4",
+      "split": "train",
+      "stratum_languages": [
+        "en"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-en-doc-013",
+      "diagnostic_bucket": 20,
+      "group_id": "ch02-en-doc-013",
+      "rank_in_stratum_zero_based": 21,
+      "rank_sha256": "5432cea48386ba3c986f549aa710ec201bcbd09b8b3d2af9eeeb77a5d80ef00f",
+      "split": "train",
+      "stratum_languages": [
+        "en"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-en-doc-014",
+      "diagnostic_bucket": 12,
+      "group_id": "ch02-en-doc-014",
+      "rank_in_stratum_zero_based": 0,
+      "rank_sha256": "101e4f9a15c64d5ced702bbb7dcc39b53454d6fefe142033eea1d22ed6a71d0c",
+      "split": "train",
+      "stratum_languages": [
+        "en"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-en-doc-015",
+      "diagnostic_bucket": 76,
+      "group_id": "ch02-en-doc-015",
+      "rank_in_stratum_zero_based": 68,
+      "rank_sha256": "eb748440a9667128c04d3a7473de010e8329ce667839bb239e67d639cffca2e5",
+      "split": "test",
+      "stratum_languages": [
+        "en"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-en-doc-016",
+      "diagnostic_bucket": 10,
+      "group_id": "ch02-en-doc-016",
+      "rank_in_stratum_zero_based": 41,
+      "rank_sha256": "9d695d283e67243696c7120386c6951cd081407636dc8aab86c700f35e0860b2",
+      "split": "train",
+      "stratum_languages": [
+        "en"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-en-doc-017",
+      "diagnostic_bucket": 57,
+      "group_id": "ch02-en-doc-017",
+      "rank_in_stratum_zero_based": 39,
+      "rank_sha256": "8bcfbdc354a00c652afa4046d0d3327d206606636ae10293f446bea9b836814a",
+      "split": "train",
+      "stratum_languages": [
+        "en"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-en-doc-018",
+      "diagnostic_bucket": 66,
+      "group_id": "ch02-en-doc-018",
+      "rank_in_stratum_zero_based": 4,
+      "rank_sha256": "12d74adde6682cfa534cc4c2d252e1b1fc4e6444bd938265610e5d25f3d4e5a7",
+      "split": "train",
+      "stratum_languages": [
+        "en"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-en-doc-019",
+      "diagnostic_bucket": 49,
+      "group_id": "ch02-en-doc-019",
+      "rank_in_stratum_zero_based": 63,
+      "rank_sha256": "dd58e70300bebc3595533df1e9aa1f43e56f3deacc49c751e08d2967b8cf0e34",
+      "split": "val",
+      "stratum_languages": [
+        "en"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-en-doc-020",
+      "diagnostic_bucket": 13,
+      "group_id": "ch02-en-doc-020",
+      "rank_in_stratum_zero_based": 16,
+      "rank_sha256": "4c5996407f3e41f52d4ef204c2980734dfa53fe7fa35966c3f984837239fade9",
+      "split": "train",
+      "stratum_languages": [
+        "en"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-en-doc-021",
+      "diagnostic_bucket": 20,
+      "group_id": "ch02-en-doc-021",
+      "rank_in_stratum_zero_based": 1,
+      "rank_sha256": "106727d019ac82ac9f1a6f3592c3c2437bcf41eb7afb779603aa6749f51188ea",
+      "split": "train",
+      "stratum_languages": [
+        "en"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-en-doc-022",
+      "diagnostic_bucket": 33,
+      "group_id": "ch02-en-doc-022",
+      "rank_in_stratum_zero_based": 49,
+      "rank_sha256": "c1062171cc06886101fd7867e08a2e368e92db77bdd9d141f22aa2f1e5ed989e",
+      "split": "train",
+      "stratum_languages": [
+        "en"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-en-doc-023",
+      "diagnostic_bucket": 9,
+      "group_id": "ch02-en-doc-023",
+      "rank_in_stratum_zero_based": 3,
+      "rank_sha256": "11bbe636d0761c758d981afd9edf433e6d2963a8cda7ed1b80b4e04f12f5a06c",
+      "split": "train",
+      "stratum_languages": [
+        "en"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-en-doc-024",
+      "diagnostic_bucket": 9,
+      "group_id": "ch02-en-doc-024",
+      "rank_in_stratum_zero_based": 14,
+      "rank_sha256": "435174224467fbe5dbd553058415eb994606802232001c9ff5d386b4d41c8658",
+      "split": "train",
+      "stratum_languages": [
+        "en"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-en-doc-025",
+      "diagnostic_bucket": 38,
+      "group_id": "ch02-en-doc-025",
+      "rank_in_stratum_zero_based": 2,
+      "rank_sha256": "111179a3ac184bd6304d1b85f394c6bf87f81d0eb573a8fb0d95b6ccde98c5af",
+      "split": "train",
+      "stratum_languages": [
+        "en"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-en-doc-026",
+      "diagnostic_bucket": 41,
+      "group_id": "ch02-en-doc-026",
+      "rank_in_stratum_zero_based": 32,
+      "rank_sha256": "7268b5c1cfcb484d537858d9a6217101bec7ced8cf0521ca4fdf8631e416d14f",
+      "split": "train",
+      "stratum_languages": [
+        "en"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-en-doc-027",
+      "diagnostic_bucket": 25,
+      "group_id": "ch02-en-doc-027",
+      "rank_in_stratum_zero_based": 43,
+      "rank_sha256": "a06afc157fdf99e9ddf0065b782deb03762e11fda3d49bb855c675f8e44216f9",
+      "split": "train",
+      "stratum_languages": [
+        "en"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-en-doc-028",
+      "diagnostic_bucket": 22,
+      "group_id": "ch02-en-doc-028",
+      "rank_in_stratum_zero_based": 62,
+      "rank_sha256": "db2afe28ff11911e588a2c10ce1f3fcb8f519c28407177ed9bce469dfdb255d6",
+      "split": "val",
+      "stratum_languages": [
+        "en"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-en-doc-029",
+      "diagnostic_bucket": 97,
+      "group_id": "ch02-en-doc-029",
+      "rank_in_stratum_zero_based": 11,
+      "rank_sha256": "3e76bfb59c38c3e94bd6be4873ea7f75b04616787bf1580e2f1ea86ae15192bf",
+      "split": "train",
+      "stratum_languages": [
+        "en"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-en-doc-030",
+      "diagnostic_bucket": 16,
+      "group_id": "ch02-en-doc-030",
+      "rank_in_stratum_zero_based": 38,
+      "rank_sha256": "8210fd22fcc368acdef540eafa61ee635f68ece620051d48534f76f81f16275e",
+      "split": "train",
+      "stratum_languages": [
+        "en"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-en-doc-031",
+      "diagnostic_bucket": 45,
+      "group_id": "ch02-en-doc-031",
+      "rank_in_stratum_zero_based": 69,
+      "rank_sha256": "f32a289e94cd0441186baa525026ab5c81b8cf131799b5bddf50698680d2ee31",
+      "split": "test",
+      "stratum_languages": [
+        "en"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-en-doc-032",
+      "diagnostic_bucket": 80,
+      "group_id": "ch02-en-doc-032",
+      "rank_in_stratum_zero_based": 12,
+      "rank_sha256": "3fb69b429ddae000d84f6e3ad35836fe89de02d5b86890bbba50edb6f8be0ec4",
+      "split": "train",
+      "stratum_languages": [
+        "en"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-en-doc-033",
+      "diagnostic_bucket": 51,
+      "group_id": "ch02-en-doc-033",
+      "rank_in_stratum_zero_based": 30,
+      "rank_sha256": "6d542dcff1488f4b1c3d877db5c473cc20c912cc2ccd51f26757b6a45883288a",
+      "split": "train",
+      "stratum_languages": [
+        "en"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-en-doc-034",
+      "diagnostic_bucket": 95,
+      "group_id": "ch02-en-doc-034",
+      "rank_in_stratum_zero_based": 24,
+      "rank_sha256": "5ba445a6644f2c2f5a11b563e2f5eaacde0dd84785ef9fcaf21fce4d572e1379",
+      "split": "train",
+      "stratum_languages": [
+        "en"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-en-doc-035",
+      "diagnostic_bucket": 84,
+      "group_id": "ch02-en-doc-035",
+      "rank_in_stratum_zero_based": 35,
+      "rank_sha256": "7e3aa2edc3a306702207aaaf2ab26d82642b166b56920005bc2fccd2ba98a843",
+      "split": "train",
+      "stratum_languages": [
+        "en"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-en-doc-036",
+      "diagnostic_bucket": 70,
+      "group_id": "ch02-en-doc-036",
+      "rank_in_stratum_zero_based": 67,
+      "rank_sha256": "e6bf687d6d8433eec7bac06192b906a3a4a4932549105a032553edb22b748968",
+      "split": "test",
+      "stratum_languages": [
+        "en"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-en-doc-037",
+      "diagnostic_bucket": 48,
+      "group_id": "ch02-en-doc-037",
+      "rank_in_stratum_zero_based": 47,
+      "rank_sha256": "b33eb8661ce7b4d457f65be165f9851c3587090c317bd49503a68bf933779275",
+      "split": "train",
+      "stratum_languages": [
+        "en"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-en-doc-038",
+      "diagnostic_bucket": 42,
+      "group_id": "ch02-en-doc-038",
+      "rank_in_stratum_zero_based": 31,
+      "rank_sha256": "70e24a427a85c76e654d1ad893ee63a2daee651b9250f17f787265688dc3221e",
+      "split": "train",
+      "stratum_languages": [
+        "en"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-en-doc-039",
+      "diagnostic_bucket": 75,
+      "group_id": "ch02-en-doc-039",
+      "rank_in_stratum_zero_based": 27,
+      "rank_sha256": "63be3ab4e4cc75ef43745844ab0ea45f07bf93029690627956ce57f1abb41c57",
+      "split": "train",
+      "stratum_languages": [
+        "en"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-en-doc-040",
+      "diagnostic_bucket": 63,
+      "group_id": "ch02-en-doc-040",
+      "rank_in_stratum_zero_based": 40,
+      "rank_sha256": "9b9ec952b1d5ca4b6ef6e0a67e77636da641245d9436063f2fb626449e0e15eb",
+      "split": "train",
+      "stratum_languages": [
+        "en"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-en-doc-041",
+      "diagnostic_bucket": 78,
+      "group_id": "ch02-en-doc-041",
+      "rank_in_stratum_zero_based": 44,
+      "rank_sha256": "a0de91f0082b89b249df99271162ebcc83d89185b18622179376deee8a27a926",
+      "split": "train",
+      "stratum_languages": [
+        "en"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-en-doc-042",
+      "diagnostic_bucket": 75,
+      "group_id": "ch02-en-doc-042",
+      "rank_in_stratum_zero_based": 51,
+      "rank_sha256": "c3c94f683c642b2b183d2e69a5dafb460f0323bc1cd02333f486b9c5414236b3",
+      "split": "train",
+      "stratum_languages": [
+        "en"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-en-doc-043",
+      "diagnostic_bucket": 0,
+      "group_id": "ch02-en-doc-043",
+      "rank_in_stratum_zero_based": 10,
+      "rank_sha256": "3dd9108ad3d6f9a4c135864cdef27283b820a8a7fa8de99bc9bbdc2b5e987721",
+      "split": "train",
+      "stratum_languages": [
+        "en"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-en-doc-044",
+      "diagnostic_bucket": 0,
+      "group_id": "ch02-en-doc-044",
+      "rank_in_stratum_zero_based": 8,
+      "rank_sha256": "39ade8235377d8a000ceba0814471e3a851a3f29ac675dd4668dd14dd9325574",
+      "split": "train",
+      "stratum_languages": [
+        "en"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-en-doc-045",
+      "diagnostic_bucket": 96,
+      "group_id": "ch02-en-doc-045",
+      "rank_in_stratum_zero_based": 19,
+      "rank_sha256": "4f92398711d364d87caadfcaba435bf69e850f70b52cc8384d37508f307eefc1",
+      "split": "train",
+      "stratum_languages": [
+        "en"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-en-doc-046",
+      "diagnostic_bucket": 71,
+      "group_id": "ch02-en-doc-046",
+      "rank_in_stratum_zero_based": 15,
+      "rank_sha256": "49dca476752256135fbd419bf034a94d3a5a14b2a4698ec49e6526c56b62cf5d",
+      "split": "train",
+      "stratum_languages": [
+        "en"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-en-doc-047",
+      "diagnostic_bucket": 89,
+      "group_id": "ch02-en-doc-047",
+      "rank_in_stratum_zero_based": 60,
+      "rank_sha256": "d92a2997ec993e399946fb4837dfb260dd9846576f93af28cd06b4d9d7304086",
+      "split": "val",
+      "stratum_languages": [
+        "en"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-en-doc-048",
+      "diagnostic_bucket": 35,
+      "group_id": "ch02-en-doc-048",
+      "rank_in_stratum_zero_based": 36,
+      "rank_sha256": "7f59359cf81b9a0bd1187311f7f2881368f656059d12d53e34c48d700fc3ceef",
+      "split": "train",
+      "stratum_languages": [
+        "en"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-en-doc-049",
+      "diagnostic_bucket": 99,
+      "group_id": "ch02-en-doc-049",
+      "rank_in_stratum_zero_based": 34,
+      "rank_sha256": "76ce1b9759036b2becbe2c1cb2d3ca5e7e454ff0cfeb820fa5e8ccca8f6ae68c",
+      "split": "train",
+      "stratum_languages": [
+        "en"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-en-doc-050",
+      "diagnostic_bucket": 98,
+      "group_id": "ch02-en-doc-050",
+      "rank_in_stratum_zero_based": 46,
+      "rank_sha256": "b2f907606d1171724070c77e8a28ec3dcab5c518e00a44a363a1f906d128e6a6",
+      "split": "train",
+      "stratum_languages": [
+        "en"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-en-doc-051",
+      "diagnostic_bucket": 81,
+      "group_id": "ch02-en-doc-051",
+      "rank_in_stratum_zero_based": 57,
+      "rank_sha256": "cf77cc49c104ec0571c34a26eea47a6e2ed19fe2880084ef6a1edaba06e51a33",
+      "split": "train",
+      "stratum_languages": [
+        "en"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-en-doc-052",
+      "diagnostic_bucket": 81,
+      "group_id": "ch02-en-doc-052",
+      "rank_in_stratum_zero_based": 58,
+      "rank_sha256": "d58794226654b33d65eab9b5fda515660927834dc7afe6eb92d9dab40f8a021f",
+      "split": "val",
+      "stratum_languages": [
+        "en"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-en-doc-053",
+      "diagnostic_bucket": 79,
+      "group_id": "ch02-en-doc-053",
+      "rank_in_stratum_zero_based": 42,
+      "rank_sha256": "9df037f091ad84e3f05a03a2dc0fc63fdd7e83273ce4e0626a87baeb39662ed5",
+      "split": "train",
+      "stratum_languages": [
+        "en"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-en-doc-054",
+      "diagnostic_bucket": 13,
+      "group_id": "ch02-en-doc-054",
+      "rank_in_stratum_zero_based": 59,
+      "rank_sha256": "d87e40ca14bd8599d4daecaa93bdf4ee6285f252ecdbb293c30fd4d6cacc6a0f",
+      "split": "val",
+      "stratum_languages": [
+        "en"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-en-doc-055",
+      "diagnostic_bucket": 74,
+      "group_id": "ch02-en-doc-055",
+      "rank_in_stratum_zero_based": 55,
+      "rank_sha256": "c7f941edec068842f37f60ae6aa3134cda48840c2466f9a4161bc83485a9a1cd",
+      "split": "train",
+      "stratum_languages": [
+        "en"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-en-doc-056",
+      "diagnostic_bucket": 43,
+      "group_id": "ch02-en-doc-056",
+      "rank_in_stratum_zero_based": 53,
+      "rank_sha256": "c699594624339377723de27ad9ad4d43146a0a2fb0004152d7efa7e03dd29940",
+      "split": "train",
+      "stratum_languages": [
+        "en"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-en-doc-057",
+      "diagnostic_bucket": 17,
+      "group_id": "ch02-en-doc-057",
+      "rank_in_stratum_zero_based": 45,
+      "rank_sha256": "a2c595b8df8d0fb58133c0f5020698a8fbb3faad8e2bfd1acb9f0002391e949a",
+      "split": "train",
+      "stratum_languages": [
+        "en"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-en-doc-058",
+      "diagnostic_bucket": 84,
+      "group_id": "ch02-en-doc-058",
+      "rank_in_stratum_zero_based": 28,
+      "rank_sha256": "642abb7eabeccab4ebd2cf020a508f6d8d413c16765f8b75311407e74556c001",
+      "split": "train",
+      "stratum_languages": [
+        "en"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-en-doc-059",
+      "diagnostic_bucket": 48,
+      "group_id": "ch02-en-doc-059",
+      "rank_in_stratum_zero_based": 13,
+      "rank_sha256": "406f46715afe49bc02172eae1dcdd1a949f8292d534de66fcdf29df446822653",
+      "split": "train",
+      "stratum_languages": [
+        "en"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-en-doc-060",
+      "diagnostic_bucket": 90,
+      "group_id": "ch02-en-doc-060",
+      "rank_in_stratum_zero_based": 54,
+      "rank_sha256": "c6ac48fe2b51a19accaf3e565cb894d2bcd04fe687ff622596eef829c025bb68",
+      "split": "train",
+      "stratum_languages": [
+        "en"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-en-doc-061",
+      "diagnostic_bucket": 31,
+      "group_id": "ch02-en-doc-061",
+      "rank_in_stratum_zero_based": 64,
+      "rank_sha256": "de57516fd07e218fe25118d44fb7d483ddc3360523d782ced89b52c140e3b800",
+      "split": "val",
+      "stratum_languages": [
+        "en"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-en-doc-062",
+      "diagnostic_bucket": 22,
+      "group_id": "ch02-en-doc-062",
+      "rank_in_stratum_zero_based": 52,
+      "rank_sha256": "c616fc35872547fe5abb60ca6316c794dfb7a796f5b9c8e892a7fe647584429f",
+      "split": "train",
+      "stratum_languages": [
+        "en"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-en-doc-063",
+      "diagnostic_bucket": 3,
+      "group_id": "ch02-en-doc-063",
+      "rank_in_stratum_zero_based": 56,
+      "rank_sha256": "c81f96a1ecb36c2bfbb03b04e4e6bb64600a604e89f5752d88dbf190fcb9baf3",
+      "split": "train",
+      "stratum_languages": [
+        "en"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-en-doc-064",
+      "diagnostic_bucket": 35,
+      "group_id": "ch02-en-doc-064",
+      "rank_in_stratum_zero_based": 71,
+      "rank_sha256": "ff5db9b0e5322857a699f7fb9ad2257f56bda28f15d5313dca5d176f3bf2f457",
+      "split": "test",
+      "stratum_languages": [
+        "en"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-en-doc-065",
+      "diagnostic_bucket": 9,
+      "group_id": "ch02-en-doc-065",
+      "rank_in_stratum_zero_based": 70,
+      "rank_sha256": "fc4880009cf466b9136dec10705f529edb847c8234082cfcdd0de2cd39cd5c7b",
+      "split": "test",
+      "stratum_languages": [
+        "en"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-en-doc-066",
+      "diagnostic_bucket": 74,
+      "group_id": "ch02-en-doc-066",
+      "rank_in_stratum_zero_based": 9,
+      "rank_sha256": "3d27a46392e8279abed7016a8c06aad2c511f91633584f394c89da1b58159749",
+      "split": "train",
+      "stratum_languages": [
+        "en"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-en-doc-067",
+      "diagnostic_bucket": 99,
+      "group_id": "ch02-en-doc-067",
+      "rank_in_stratum_zero_based": 48,
+      "rank_sha256": "bfff86f69d877e0f906401a3ddbc2b933fdeac576d613ab967f8f8903bb19036",
+      "split": "train",
+      "stratum_languages": [
+        "en"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-en-doc-068",
+      "diagnostic_bucket": 10,
+      "group_id": "ch02-en-doc-068",
+      "rank_in_stratum_zero_based": 23,
+      "rank_sha256": "59b5a3880d5edf2e6f1374b746ea4d4dba67d3c316db6b94ce4f3ad182f061cc",
+      "split": "train",
+      "stratum_languages": [
+        "en"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-en-doc-069",
+      "diagnostic_bucket": 22,
+      "group_id": "ch02-en-doc-069",
+      "rank_in_stratum_zero_based": 7,
+      "rank_sha256": "351fe082c56ffd3ad5b8e306c13206209b4a8750743ec490f658caabf59f04cb",
+      "split": "train",
+      "stratum_languages": [
+        "en"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-en-doc-070",
+      "diagnostic_bucket": 23,
+      "group_id": "ch02-en-doc-070",
+      "rank_in_stratum_zero_based": 25,
+      "rank_sha256": "5c212653b4884b1f0b853f8eac1f26d12b35247a265c50f4d4bb465c36edfc0b",
+      "split": "train",
+      "stratum_languages": [
+        "en"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-en-doc-071",
+      "diagnostic_bucket": 72,
+      "group_id": "ch02-en-doc-071",
+      "rank_in_stratum_zero_based": 5,
+      "rank_sha256": "1db9bc0f02f94b901e76deb7351c82a4f97571c7b7d83ff59378aac3975fb2c4",
+      "split": "train",
+      "stratum_languages": [
+        "en"
+      ]
+    },
+    {
+      "canonical_group_id": "ch02-en-doc-072",
+      "diagnostic_bucket": 69,
+      "group_id": "ch02-en-doc-072",
+      "rank_in_stratum_zero_based": 22,
+      "rank_sha256": "5992b404590a2d152d779810de7f360b862b7f31f449c046b17a748e35882aaf",
+      "split": "train",
+      "stratum_languages": [
+        "en"
+      ]
+    }
+  ],
+  "input_canonical_sha256": "1446b55faedda72bdc7967fd5342cf46021be3a0e91d4a95ebc9e9aeb8797a45",
+  "input_count": 144,
+  "ratios_percent": {
+    "test": 10,
+    "train": 80,
+    "val": 10
+  },
+  "seed": 2026,
+  "split_policy": "group_stratified_hash_rank",
+  "split_policy_description": "language-label strata of retained canonical groups; full SHA256 rank; largest remainders of group quotas, ties train,val,test; diagnostic_bucket not used for assignment",
+  "splits": {
+    "test": {
+      "canonical_group_count": 14,
+      "count": 14,
+      "declared_group_count": 14,
+      "language_counts": {
+        "ar": 7,
+        "en": 7
+      },
+      "sha256": "9d46ed17212f8502582576a8a882f2b18f73de9dddf6697d125abe51414eda88",
+      "text_utf8_bytes": 3941
+    },
+    "train": {
+      "canonical_group_count": 116,
+      "count": 116,
+      "declared_group_count": 116,
+      "language_counts": {
+        "ar": 58,
+        "en": 58
+      },
+      "sha256": "1c13ae907d5fddf900b63cc1eec81563329bb20108e20aebb9968e0917733f31",
+      "text_utf8_bytes": 32693
+    },
+    "val": {
+      "canonical_group_count": 14,
+      "count": 14,
+      "declared_group_count": 14,
+      "language_counts": {
+        "ar": 7,
+        "en": 7
+      },
+      "sha256": "e9b80d955e7d387aaad4ff95f0dc167f7a44d8b44266bcfd657ce4a0ee6c7d3b",
+      "text_utf8_bytes": 3911
+    }
+  },
+  "strata": [
+    {
+      "canonical_group_count": 72,
+      "group_quotas": {
+        "test": 7,
+        "train": 58,
+        "val": 7
+      },
+      "languages": [
+        "ar"
+      ]
+    },
+    {
+      "canonical_group_count": 72,
+      "group_quotas": {
+        "test": 7,
+        "train": 58,
+        "val": 7
+      },
+      "languages": [
+        "en"
+      ]
+    }
+  ],
+  "text_policy": "exact UTF-8 bytes; no normalization",
+  "unique_count": 144,
+  "version": 1
+}

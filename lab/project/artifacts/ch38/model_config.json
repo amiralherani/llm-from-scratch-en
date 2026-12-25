@@ -1,0 +1,19 @@
+{
+  "activation": "swiglu",
+  "attention": "causal_gqa",
+  "binding_mode": "frozen",
+  "context_length": 256,
+  "d_model": 128,
+  "ffn_hidden_dim": 384,
+  "head_dim": 32,
+  "linear_bias": false,
+  "n_kv_heads": 2,
+  "n_layers": 4,
+  "n_q_heads": 4,
+  "norm": "pre_rmsnorm_with_final_rmsnorm",
+  "position": "rope",
+  "profile": "ch38_practical_cpu",
+  "tie_embeddings": true,
+  "tokenizer_sha256": "fa29e9afd886a669a9576c88a9c6cc5c82b1d93d2720b35f4f14318824b3df4c",
+  "vocab_size": 1024
+}

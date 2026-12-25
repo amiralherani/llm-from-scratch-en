@@ -1,0 +1,139 @@
+{
+  "bootstrap": {
+    "accumulation_steps": 2,
+    "attempted_updates": 144,
+    "batch_size": 4,
+    "data_order_seed": 202628,
+    "epochs": 48,
+    "max_grad_norm": 0.5,
+    "min_lr": 0.00015,
+    "peak_lr": 0.0015,
+    "selection": "terminal only, no validation/early stopping",
+    "target": "str(record.expected) + EOS; only assistant-content and EOS targets from CH27 train; no reasoning trace",
+    "warmup_steps": 6
+  },
+  "chapter": 28,
+  "dataset_fingerprint": "5c9422bf6d80c3c06999e373cf99a85d6094b2c74ec52b2db4d6f9452e02562a",
+  "device": "cpu",
+  "evaluation": {
+    "greedy_temperature": 0.0,
+    "max_new_tokens": 8,
+    "sample_temperature": 1.0,
+    "samples_per_prompt": 4,
+    "scope": "fixed descriptive terminal comparison; not selection; SFT zero-signal control reproduced unchanged from CH27 outputs",
+    "seed": 202627,
+    "seed_derivation": "CH27 SHA256(seed|record_id|sample_index), first 8 bytes big-endian masked to 63 bits; identical for bootstrap and GRPO",
+    "splits": [
+      "train",
+      "val"
+    ],
+    "stages": [
+      "bootstrap",
+      "grpo"
+    ],
+    "top_k": null
+  },
+  "format": "arabic_llm.ch28_grpo",
+  "grpo": {
+    "adv_eps": 1e-06,
+    "batch_size_groups": 4,
+    "beta": 0.01,
+    "clip_ratio": 0.2,
+    "group_order": "frozen dataset order; both passes",
+    "group_size": 4,
+    "max_grad_norm": 0.5,
+    "max_new_tokens": 8,
+    "min_lr": 2e-05,
+    "old_policy": "separate frozen current policy snapshot before each round; refresh each round, fixed within passes",
+    "passes_per_round": 2,
+    "peak_lr": 0.0002,
+    "potential_updates": 48,
+    "reference": "independent immutable bootstrap clone across all rounds",
+    "rollouts_per_round": 96,
+    "rounds": 4,
+    "selection": "terminal only, no validation/early stopping",
+    "skip": "skip fully homogeneous chunk before optimizer and schedule updates, including KL/decay; mixed groups only contribute to loss",
+    "temperature": 1.0,
+    "top_k": null,
+    "train_rollout_seed": 202628,
+    "warmup_steps": 3
+  },
+  "initial_model_sha256": "abc0583f92dd6b6b48c372f336e4cf2f5ea781141e7393fc1c0aea9f5030d6cf",
+  "model": {
+    "context_length": 128,
+    "parameters": 147776,
+    "vocab_size": 768
+  },
+  "optimizer": {
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "fresh_state": true,
+    "name": "ReferenceAdamW",
+    "weight_decay": 0.01
+  },
+  "precision": "fp32 parameters, fp64 GRPO log probabilities/objective",
+  "protocol_frozen_before_experiments": true,
+  "references": {
+    "ch26_config": {
+      "path": "configs/training/ch26.json",
+      "sha256": "1a47785d10f19dfe34bfac66984e5c90d70fb61a3bef50b11754cfaa2f777216"
+    },
+    "ch27_config": {
+      "path": "configs/evaluation/ch27.json",
+      "sha256": "7d9d4571ed154f797f12635c96147308339826d9ec5dc7befd80189d1d015b37"
+    },
+    "ch27_report": {
+      "path": "artifacts/ch27_report.json",
+      "sha256": "68a4cfff94312c05360fc54a7df1a853156d39df87da1951ca23ca129a2eb3d5"
+    },
+    "ch27_rollouts": {
+      "path": "artifacts/ch27_rollouts.jsonl",
+      "sha256": "7ebe1123b8df9d8dc0df8274e4d05e5382638adcfd07e17b5b525d7b7214f67e"
+    },
+    "dataset_manifest": {
+      "path": "data/ch27/manifest.json",
+      "sha256": "24a9ffb4bf9c9f7f4e8498d1e22d56ed3b563908294e88a4631ec75e9fb17136"
+    },
+    "sft_checkpoint": {
+      "path": "artifacts/ch25_sft.ckpt",
+      "sha256": "769b811fd31b7d02ff1bafd10818974789ef82e837778694fcb032c7f0eeb3d0"
+    },
+    "sft_config": {
+      "path": "configs/training/ch25.json",
+      "sha256": "b23c31603a5e33ac75aad198f039c8082abe1542124d6b9b276a10fe085e154b"
+    },
+    "sft_report": {
+      "path": "artifacts/ch25_report.json",
+      "sha256": "74cf2cd6ba682d64925b480bdd1b1d6148e604e1cca21a7596dbfe19d7aaf881"
+    },
+    "template": {
+      "path": "artifacts/ch24_chat_template.json",
+      "sha256": "e8feb105232563cf5565e773c33bd188e83817b077cf9c1ff8f58bbdc304ca36"
+    },
+    "tokenizer": {
+      "path": "artifacts/tokenizer_ch02.json",
+      "sha256": "0da3c56f7b1f6990a00a3b5a0eb016caaca6052ccf47f273b4f6a087be7308a1"
+    }
+  },
+  "seed": 202628,
+  "split_counts": {
+    "test": 8,
+    "train": 24,
+    "val": 8
+  },
+  "test_policy": "all test sets schema/hash validation only; no test tokenization, forward, generation, scoring or training",
+  "threads": 1,
+  "version": 1,
+  "zero_signal_control": {
+    "attempted_updates": 6,
+    "batch_size_groups": 4,
+    "expected_all_zero_groups": 24,
+    "expected_successful_updates": 0,
+    "group_size": 4,
+    "policy": "separate untouched SFT clone; no synthetic rewards, group-preserving full optimizer skip",
+    "source": "CH27 actual SFT train sample groups"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "format": "arabic_llm.modern_decoder_experiment",
+  "version": 1,
+  "chapter": "CH16",
+  "tokenizer_sha256": "0da3c56f7b1f6990a00a3b5a0eb016caaca6052ccf47f273b4f6a087be7308a1",
+  "data_contract_sha256": "c2ec6bf14083aa42b80bb01e0a058d51bc1cd44249d4617506fb09e5ce2953a7",
+  "train_documents": 116,
+  "val_documents": 14,
+  "train_targets_per_epoch": 11522,
+  "val_targets": 1452,
+  "batch_size": 8,
+  "optimizer": "AdamW",
+  "learning_rate": 0.001,
+  "betas": [
+    0.9,
+    0.999
+  ],
+  "eps": 1e-08,
+  "weight_decay": 0.01,
+  "gradient_clip": 1.0,
+  "device": "cpu",
+  "dtype": "float32",
+  "torch_threads": 1,
+  "test_policy": "integrity and structural verification only; no test encoding, scoring, optimization or selection",
+  "seeds": [
+    2026,
+    2027,
+    2028
+  ],
+  "epochs": 2,
+  "eval_epochs": [
+    0,
+    1,
+    2
+  ],
+  "norm_epsilon": 1e-05,
+  "probe_batch_size": 4,
+  "parity_tolerances": {
+    "float64": {
+      "atol": 1e-11,
+      "rtol": 1e-10
+    },
+    "float32": {
+      "atol": 1e-05,
+      "rtol": 5e-05
+    }
+  },
+  "rope_base": 10000.0,
+  "profiles": {
+    "tiny_frozen": {
+      "path": "configs/model/tiny_frozen.json",
+      "sha256": "6cf47ef05c427b2a49ad6734b1f523b30ae035d49e818bfae6d977903a93597c",
+      "expected_parameters": 147776
+    },
+    "reference_frozen": {
+      "path": "configs/model/reference_frozen.json",
+      "sha256": "2253d87f271ebb2b891de5ca0f5e552835d5c8cf931449962964cc8c11186c26",
+      "expected_parameters": 12884352
+    },
+    "reference_planned": {
+      "path": "configs/model/reference_planned.json",
+      "sha256": "4219236c5181bd0ec4484e36f568359038266f48b6747c03f7e49f4471afe2bf",
+      "expected_parameters": 15735168
+    },
+    "tiny_planned": {
+      "path": "configs/model/tiny_planned.json",
+      "sha256": "02d3cd555229929bac259ae719d533afb611f5ff5caedf626aff7d762ae4cdce",
+      "expected_parameters": 131392
+    }
+  },
+  "purpose": "materialized_profile_verification_and_paired_weight_tying_capacity_ablation",
+  "comparison_policy": "Same tiny_frozen architecture and seeds; tied and untied output heads initially exactly equal via explicit copy; other parameters bit-identical; distinct capacity and optimizer states; fixed final epoch; descriptive only; no CH15 equality or checkpoint.",
+  "profile_probe_policy": "CPU FP32 short forward/backward for all profiles with exact parameter count; frozen profiles use real first training document prefix; design_only uses synthetic IDs, not frozen tokenizer; no reference training.",
+  "reference_probe_length": 4,
+  "identity_dtype": "float64"
+}

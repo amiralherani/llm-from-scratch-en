@@ -1,0 +1,71 @@
+{
+  "algorithm": "No KV; full prefix and independent scalar math.log/fsum/exp for each target. Shared model weights and tokenizer; not independent architecture implementation.",
+  "atol_predeclared": 0.0003,
+  "chapter": 34,
+  "config_sha256": "0c1a4a9ec89dec18fccec2f86a1017be895825ff257a215f9692d47640b30689",
+  "greedy_decisions_checked": 247,
+  "max_nll_abs_error": 2.163715784320175e-06,
+  "methods": {
+    "base": {
+      "greedy_decisions": 94,
+      "max_token_nll_abs_error": 9.617366050207465e-07,
+      "nll_prefix_positions": 19426,
+      "nll_targets_checked": 549,
+      "passages": 8,
+      "task_full_prefix_positions": 7454,
+      "task_rows": 24
+    },
+    "dpo": {
+      "greedy_decisions": 34,
+      "max_token_nll_abs_error": 1.0902153464442677e-06,
+      "nll_prefix_positions": 19426,
+      "nll_targets_checked": 549,
+      "passages": 8,
+      "task_full_prefix_positions": 2611,
+      "task_rows": 24
+    },
+    "grpo": {
+      "greedy_decisions": 26,
+      "max_token_nll_abs_error": 1.8861202928377452e-06,
+      "nll_prefix_positions": 19426,
+      "nll_targets_checked": 549,
+      "passages": 8,
+      "task_full_prefix_positions": 1985,
+      "task_rows": 24
+    },
+    "int4": {
+      "greedy_decisions": 26,
+      "max_token_nll_abs_error": 1.2420192030404564e-06,
+      "nll_prefix_positions": 19426,
+      "nll_targets_checked": 549,
+      "passages": 8,
+      "task_full_prefix_positions": 1985,
+      "task_rows": 24
+    },
+    "int8": {
+      "greedy_decisions": 26,
+      "max_token_nll_abs_error": 2.163715784320175e-06,
+      "nll_prefix_positions": 19426,
+      "nll_targets_checked": 549,
+      "passages": 8,
+      "task_full_prefix_positions": 1985,
+      "task_rows": 24
+    },
+    "sft": {
+      "greedy_decisions": 41,
+      "max_token_nll_abs_error": 7.447024970019811e-07,
+      "nll_prefix_positions": 19426,
+      "nll_targets_checked": 549,
+      "passages": 8,
+      "task_full_prefix_positions": 3126,
+      "task_rows": 24
+    }
+  },
+  "nll_targets_checked": 3294,
+  "source_sha256": {
+    "ch34_task_runs.jsonl": "e4e188b8fd6e3ca1d184a192ea69c69c5684e87e3a73667e7a9c0e7dbd6fa3a3",
+    "ch34_text_runs.jsonl": "6066ae2666b5ce00831e43d35c17ccac84a8fa231af2478bdc1096bdecedbeb4"
+  },
+  "status": "PASS",
+  "task_rows_checked": 144
+}

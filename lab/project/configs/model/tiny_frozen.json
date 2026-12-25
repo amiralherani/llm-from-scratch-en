@@ -1,0 +1,19 @@
+{
+  "profile": "tiny_frozen",
+  "vocab_size": 768,
+  "context_length": 128,
+  "d_model": 64,
+  "n_layers": 2,
+  "n_q_heads": 4,
+  "n_kv_heads": 2,
+  "head_dim": 16,
+  "ffn_hidden_dim": 192,
+  "norm": "pre_rmsnorm_with_final_rmsnorm",
+  "position": "rope",
+  "attention": "causal_gqa",
+  "activation": "swiglu",
+  "tie_embeddings": true,
+  "linear_bias": false,
+  "binding_mode": "frozen",
+  "tokenizer_sha256": "0da3c56f7b1f6990a00a3b5a0eb016caaca6052ccf47f273b4f6a087be7308a1"
+}

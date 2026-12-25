@@ -1,0 +1,423 @@
+{
+  "candidate_selection": {
+    "comparison": {
+      "dpo": {
+        "correct": 0,
+        "mixed_groups": 0
+      },
+      "sft": {
+        "correct": 0,
+        "mixed_groups": 0
+      }
+    },
+    "criteria": [
+      "maximize mixed_groups",
+      "maximize correct",
+      "prefer sft on exact tie"
+    ],
+    "eligible": [
+      "sft",
+      "dpo"
+    ],
+    "method": "sample",
+    "note": "Chapter 28 starting candidate only; reward variance at these sampled prompts does not establish reasoning, generalization, or future training success.",
+    "selected": "sft",
+    "selected_signal_present": false,
+    "split": "train"
+  },
+  "chapter": 27,
+  "config_sha256": "7d9d4571ed154f797f12635c96147308339826d9ec5dc7befd80189d1d015b37",
+  "data_validation": {
+    "arithmetic_key_overlap_across_groups": 0,
+    "ch24_dataset_fingerprint": "77f0e4850edd503545e911ff3a32b5640178fa9bd9b89cb95bf14587b6205c19",
+    "ch26_dataset_fingerprint": "b7a9afc0572ffe7f78ff3be345fbc7cc244acfb1fde0f54a2d11bf699e6b1355",
+    "cross_split_group_overlap": 0,
+    "group_assignments": {
+      "ch27-g01-add": "train",
+      "ch27-g02-add": "train",
+      "ch27-g03-add": "train",
+      "ch27-g04-sub": "train",
+      "ch27-g05-sub": "train",
+      "ch27-g06-sub": "train",
+      "ch27-g07-mul": "train",
+      "ch27-g08-mul": "train",
+      "ch27-g09-mul": "train",
+      "ch27-g10-exact_div": "train",
+      "ch27-g11-exact_div": "train",
+      "ch27-g12-exact_div": "train",
+      "ch27-g13-add": "val",
+      "ch27-g14-sub": "val",
+      "ch27-g15-mul": "val",
+      "ch27-g16-exact_div": "val",
+      "ch27-g17-add": "test",
+      "ch27-g18-sub": "test",
+      "ch27-g19-mul": "test",
+      "ch27-g20-exact_div": "test"
+    },
+    "groups": 20,
+    "normalized_user_prompt_overlap": 0,
+    "prior_exact_user_prompt_overlap": 0,
+    "records": 40,
+    "semantic_independence_proven": false,
+    "splits": {
+      "test": {
+        "expected_answer_counts": {
+          "-2": 2,
+          "4": 2,
+          "5": 2,
+          "6": 2
+        },
+        "groups": 4,
+        "languages": {
+          "ar": 4,
+          "en": 4
+        },
+        "operations": {
+          "add": 2,
+          "exact_div": 2,
+          "mul": 2,
+          "sub": 2
+        },
+        "records": 8
+      },
+      "train": {
+        "expected_answer_counts": {
+          "-3": 2,
+          "0": 2,
+          "13": 2,
+          "2": 2,
+          "3": 4,
+          "6": 2,
+          "7": 4,
+          "8": 2,
+          "9": 4
+        },
+        "groups": 12,
+        "languages": {
+          "ar": 12,
+          "en": 12
+        },
+        "operations": {
+          "add": 6,
+          "exact_div": 6,
+          "mul": 6,
+          "sub": 6
+        },
+        "records": 24
+      },
+      "val": {
+        "expected_answer_counts": {
+          "4": 2,
+          "6": 2,
+          "7": 2,
+          "8": 2
+        },
+        "groups": 4,
+        "languages": {
+          "ar": 4,
+          "en": 4
+        },
+        "operations": {
+          "add": 2,
+          "exact_div": 2,
+          "mul": 2,
+          "sub": 2
+        },
+        "records": 8
+      }
+    },
+    "unique_arithmetic_keys": 20,
+    "unique_normalized_user_prompts": 40
+  },
+  "dataset_manifest_sha256": "24a9ffb4bf9c9f7f4e8498d1e22d56ed3b563908294e88a4631ec75e9fb17136",
+  "encoded_train_val_prompts": 32,
+  "fixtures": {
+    "all_match": true,
+    "fixture_count": 45,
+    "reason_counts": {
+      "correct": 11,
+      "incomplete": 1,
+      "incorrect": 2,
+      "invalid_utf8": 1,
+      "malformed": 30
+    }
+  },
+  "limitation": "Verifies recorded lineage, IDs, arithmetic, rewards and aggregation; no inference re-execution or reasoning/generalization claim.",
+  "method": "stdlib-only structural and numerical audit",
+  "model_forward_calls_by_audit": 0,
+  "models": {
+    "base": {
+      "checkpoint": {
+        "bytes": 1808097,
+        "filename": "ch23_pretrained.ckpt",
+        "sha256": "6ba366c843259fc90214cd70d19788e6af9e768edb67bd388f79dc9538fe13d5"
+      },
+      "model_sha256": "f756c10c47e81f90e1cfeb643345e89da63e0260fdb17f69a77fcf720429946e",
+      "parameter_count": 147776,
+      "selected_epoch": 12
+    },
+    "dpo": {
+      "checkpoint": {
+        "bytes": 599052,
+        "filename": "ch26_dpo.ckpt",
+        "sha256": "9ae7b29d3ba2b5d646a1e1a38854e113e4f500f325eb8c3b65ece22431b8519e"
+      },
+      "model_sha256": "b0ac04c8ee5b97d295ea38b70dd93d37b923924581f9b650bde5d4b00e38a52e",
+      "parameter_count": 147776,
+      "selected_epoch": 2
+    },
+    "sft": {
+      "checkpoint": {
+        "bytes": 598950,
+        "filename": "ch25_sft.ckpt",
+        "sha256": "769b811fd31b7d02ff1bafd10818974789ef82e837778694fcb032c7f0eeb3d0"
+      },
+      "model_sha256": "abc0583f92dd6b6b48c372f336e4cf2f5ea781141e7393fc1c0aea9f5030d6cf",
+      "parameter_count": 147776,
+      "selected_epoch": 16
+    }
+  },
+  "report": {
+    "bytes": 35678,
+    "filename": "ch27_report.json",
+    "sha256": "68a4cfff94312c05360fc54a7df1a853156d39df87da1951ca23ca129a2eb3d5"
+  },
+  "rollout_file": {
+    "bytes": 272862,
+    "filename": "ch27_rollouts.jsonl",
+    "sha256": "7ebe1123b8df9d8dc0df8274e4d05e5382638adcfd07e17b5b525d7b7214f67e"
+  },
+  "rollouts": {
+    "greedy": 96,
+    "model_forwards": 0,
+    "rollouts": 480,
+    "sample": 384,
+    "seed_count": 160,
+    "test_tokens_encoded": 0
+  },
+  "status": "PASS",
+  "summaries": [
+    {
+      "all_one_groups": 0,
+      "all_zero_groups": 0,
+      "attempts": 24,
+      "correct": 0,
+      "method": "greedy",
+      "mixed_groups": 0,
+      "model": "base",
+      "prompts": 24,
+      "reason_correct": 0,
+      "reason_incomplete": 0,
+      "reason_incorrect": 0,
+      "reason_invalid_tokens": 0,
+      "reason_invalid_utf8": 0,
+      "reason_malformed": 24,
+      "reward_mean": 0.0,
+      "split": "train"
+    },
+    {
+      "all_one_groups": 0,
+      "all_zero_groups": 24,
+      "attempts": 96,
+      "correct": 0,
+      "method": "sample",
+      "mixed_groups": 0,
+      "model": "base",
+      "prompts": 24,
+      "reason_correct": 0,
+      "reason_incomplete": 67,
+      "reason_incorrect": 0,
+      "reason_invalid_tokens": 0,
+      "reason_invalid_utf8": 2,
+      "reason_malformed": 27,
+      "reward_mean": 0.0,
+      "split": "train"
+    },
+    {
+      "all_one_groups": 0,
+      "all_zero_groups": 0,
+      "attempts": 8,
+      "correct": 0,
+      "method": "greedy",
+      "mixed_groups": 0,
+      "model": "base",
+      "prompts": 8,
+      "reason_correct": 0,
+      "reason_incomplete": 0,
+      "reason_incorrect": 0,
+      "reason_invalid_tokens": 0,
+      "reason_invalid_utf8": 0,
+      "reason_malformed": 8,
+      "reward_mean": 0.0,
+      "split": "val"
+    },
+    {
+      "all_one_groups": 0,
+      "all_zero_groups": 8,
+      "attempts": 32,
+      "correct": 0,
+      "method": "sample",
+      "mixed_groups": 0,
+      "model": "base",
+      "prompts": 8,
+      "reason_correct": 0,
+      "reason_incomplete": 17,
+      "reason_incorrect": 0,
+      "reason_invalid_tokens": 0,
+      "reason_invalid_utf8": 0,
+      "reason_malformed": 15,
+      "reward_mean": 0.0,
+      "split": "val"
+    },
+    {
+      "all_one_groups": 0,
+      "all_zero_groups": 0,
+      "attempts": 24,
+      "correct": 0,
+      "method": "greedy",
+      "mixed_groups": 0,
+      "model": "sft",
+      "prompts": 24,
+      "reason_correct": 0,
+      "reason_incomplete": 0,
+      "reason_incorrect": 4,
+      "reason_invalid_tokens": 0,
+      "reason_invalid_utf8": 0,
+      "reason_malformed": 20,
+      "reward_mean": 0.0,
+      "split": "train"
+    },
+    {
+      "all_one_groups": 0,
+      "all_zero_groups": 24,
+      "attempts": 96,
+      "correct": 0,
+      "method": "sample",
+      "mixed_groups": 0,
+      "model": "sft",
+      "prompts": 24,
+      "reason_correct": 0,
+      "reason_incomplete": 5,
+      "reason_incorrect": 2,
+      "reason_invalid_tokens": 0,
+      "reason_invalid_utf8": 5,
+      "reason_malformed": 84,
+      "reward_mean": 0.0,
+      "split": "train"
+    },
+    {
+      "all_one_groups": 0,
+      "all_zero_groups": 0,
+      "attempts": 8,
+      "correct": 0,
+      "method": "greedy",
+      "mixed_groups": 0,
+      "model": "sft",
+      "prompts": 8,
+      "reason_correct": 0,
+      "reason_incomplete": 0,
+      "reason_incorrect": 2,
+      "reason_invalid_tokens": 0,
+      "reason_invalid_utf8": 0,
+      "reason_malformed": 6,
+      "reward_mean": 0.0,
+      "split": "val"
+    },
+    {
+      "all_one_groups": 0,
+      "all_zero_groups": 8,
+      "attempts": 32,
+      "correct": 0,
+      "method": "sample",
+      "mixed_groups": 0,
+      "model": "sft",
+      "prompts": 8,
+      "reason_correct": 0,
+      "reason_incomplete": 2,
+      "reason_incorrect": 1,
+      "reason_invalid_tokens": 0,
+      "reason_invalid_utf8": 3,
+      "reason_malformed": 26,
+      "reward_mean": 0.0,
+      "split": "val"
+    },
+    {
+      "all_one_groups": 0,
+      "all_zero_groups": 0,
+      "attempts": 24,
+      "correct": 0,
+      "method": "greedy",
+      "mixed_groups": 0,
+      "model": "dpo",
+      "prompts": 24,
+      "reason_correct": 0,
+      "reason_incomplete": 0,
+      "reason_incorrect": 0,
+      "reason_invalid_tokens": 0,
+      "reason_invalid_utf8": 0,
+      "reason_malformed": 24,
+      "reward_mean": 0.0,
+      "split": "train"
+    },
+    {
+      "all_one_groups": 0,
+      "all_zero_groups": 24,
+      "attempts": 96,
+      "correct": 0,
+      "method": "sample",
+      "mixed_groups": 0,
+      "model": "dpo",
+      "prompts": 24,
+      "reason_correct": 0,
+      "reason_incomplete": 5,
+      "reason_incorrect": 0,
+      "reason_invalid_tokens": 0,
+      "reason_invalid_utf8": 3,
+      "reason_malformed": 88,
+      "reward_mean": 0.0,
+      "split": "train"
+    },
+    {
+      "all_one_groups": 0,
+      "all_zero_groups": 0,
+      "attempts": 8,
+      "correct": 0,
+      "method": "greedy",
+      "mixed_groups": 0,
+      "model": "dpo",
+      "prompts": 8,
+      "reason_correct": 0,
+      "reason_incomplete": 0,
+      "reason_incorrect": 0,
+      "reason_invalid_tokens": 0,
+      "reason_invalid_utf8": 0,
+      "reason_malformed": 8,
+      "reward_mean": 0.0,
+      "split": "val"
+    },
+    {
+      "all_one_groups": 0,
+      "all_zero_groups": 8,
+      "attempts": 32,
+      "correct": 0,
+      "method": "sample",
+      "mixed_groups": 0,
+      "model": "dpo",
+      "prompts": 8,
+      "reason_correct": 0,
+      "reason_incomplete": 2,
+      "reason_incorrect": 0,
+      "reason_invalid_tokens": 0,
+      "reason_invalid_utf8": 0,
+      "reason_malformed": 30,
+      "reward_mean": 0.0,
+      "split": "val"
+    }
+  ],
+  "summary_file": {
+    "bytes": 770,
+    "filename": "ch27_summary.csv",
+    "sha256": "f0f5f134944d2ff7c69a2d53494b72f7ef351b0d3ea9b4a0e6d05b4e6c08e453"
+  },
+  "test_tokens_encoded_by_audit": 0
+}

@@ -1,0 +1,10 @@
+{"expected_prompt_tokens":28,"expected_status":"ok","language":"ar","request":{"max_new_tokens":12,"prompt":"كم يساوي 8 + 9؟","request_id":"normal-01-ar","version":1}}
+{"expected_prompt_tokens":24,"expected_status":"ok","language":"en","request":{"max_new_tokens":12,"prompt":"What is 8 + 9?","request_id":"normal-01-en","version":1}}
+{"expected_prompt_tokens":24,"expected_status":"ok","language":"ar","request":{"max_new_tokens":12,"prompt":"اكمل: اللغة العربية","request_id":"normal-02-ar","version":1}}
+{"expected_prompt_tokens":33,"expected_status":"ok","language":"en","request":{"max_new_tokens":12,"prompt":"Complete: the English language","request_id":"normal-02-en","version":1}}
+{"expected_prompt_tokens":23,"expected_status":"ok","language":"ar","request":{"max_new_tokens":12,"prompt":"اسم لون السماء؟","request_id":"normal-03-ar","version":1}}
+{"expected_prompt_tokens":25,"expected_status":"ok","language":"en","request":{"max_new_tokens":12,"prompt":"Name the color of the sky.","request_id":"normal-03-en","version":1}}
+{"expected_prompt_tokens":124,"expected_status":"ok","language":"synthetic","request":{"max_new_tokens":4,"prompt":"ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZ","request_id":"boundary-exact","version":1}}
+{"expected_prompt_tokens":124,"expected_status":"context_limit","language":"synthetic","request":{"max_new_tokens":5,"prompt":"ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZ","request_id":"reject-reserve","version":1}}
+{"expected_prompt_tokens":134,"expected_status":"context_limit","language":"synthetic","request":{"max_new_tokens":1,"prompt":"ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZ","request_id":"reject-prompt","version":1}}
+{"expected_prompt_tokens":28,"expected_status":"ok","language":"ar","request":{"max_new_tokens":12,"prompt":"كم يساوي 8 + 9؟","request_id":"repeat-01-ar","version":1}}

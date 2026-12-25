@@ -1,0 +1,273 @@
+{
+  "byte_order": "little",
+  "dtype": "float32",
+  "epoch": 12,
+  "format": "arabic_llm.classical_checkpoint",
+  "kind": "inference_weights_only",
+  "model_config": {
+    "embedding_dim": 64,
+    "hidden_dim": 256,
+    "max_context": 128,
+    "num_heads": 4,
+    "num_layers": 2,
+    "pad_id": 256,
+    "vocab_size": 768
+  },
+  "optimizer_steps": 180,
+  "parameter_count": 206080,
+  "parameters": [
+    {
+      "name": "blocks.0.attention.out_weight",
+      "nbytes": 16384,
+      "offset_bytes": 0,
+      "shape": [
+        64,
+        64
+      ]
+    },
+    {
+      "name": "blocks.0.attention.qkv.k_weight",
+      "nbytes": 16384,
+      "offset_bytes": 16384,
+      "shape": [
+        64,
+        64
+      ]
+    },
+    {
+      "name": "blocks.0.attention.qkv.q_weight",
+      "nbytes": 16384,
+      "offset_bytes": 32768,
+      "shape": [
+        64,
+        64
+      ]
+    },
+    {
+      "name": "blocks.0.attention.qkv.v_weight",
+      "nbytes": 16384,
+      "offset_bytes": 49152,
+      "shape": [
+        64,
+        64
+      ]
+    },
+    {
+      "name": "blocks.0.ffn.down_bias",
+      "nbytes": 256,
+      "offset_bytes": 65536,
+      "shape": [
+        64
+      ]
+    },
+    {
+      "name": "blocks.0.ffn.down_weight",
+      "nbytes": 65536,
+      "offset_bytes": 65792,
+      "shape": [
+        64,
+        256
+      ]
+    },
+    {
+      "name": "blocks.0.ffn.up_bias",
+      "nbytes": 1024,
+      "offset_bytes": 131328,
+      "shape": [
+        256
+      ]
+    },
+    {
+      "name": "blocks.0.ffn.up_weight",
+      "nbytes": 65536,
+      "offset_bytes": 132352,
+      "shape": [
+        256,
+        64
+      ]
+    },
+    {
+      "name": "blocks.0.norm1.bias",
+      "nbytes": 256,
+      "offset_bytes": 197888,
+      "shape": [
+        64
+      ]
+    },
+    {
+      "name": "blocks.0.norm1.weight",
+      "nbytes": 256,
+      "offset_bytes": 198144,
+      "shape": [
+        64
+      ]
+    },
+    {
+      "name": "blocks.0.norm2.bias",
+      "nbytes": 256,
+      "offset_bytes": 198400,
+      "shape": [
+        64
+      ]
+    },
+    {
+      "name": "blocks.0.norm2.weight",
+      "nbytes": 256,
+      "offset_bytes": 198656,
+      "shape": [
+        64
+      ]
+    },
+    {
+      "name": "blocks.1.attention.out_weight",
+      "nbytes": 16384,
+      "offset_bytes": 198912,
+      "shape": [
+        64,
+        64
+      ]
+    },
+    {
+      "name": "blocks.1.attention.qkv.k_weight",
+      "nbytes": 16384,
+      "offset_bytes": 215296,
+      "shape": [
+        64,
+        64
+      ]
+    },
+    {
+      "name": "blocks.1.attention.qkv.q_weight",
+      "nbytes": 16384,
+      "offset_bytes": 231680,
+      "shape": [
+        64,
+        64
+      ]
+    },
+    {
+      "name": "blocks.1.attention.qkv.v_weight",
+      "nbytes": 16384,
+      "offset_bytes": 248064,
+      "shape": [
+        64,
+        64
+      ]
+    },
+    {
+      "name": "blocks.1.ffn.down_bias",
+      "nbytes": 256,
+      "offset_bytes": 264448,
+      "shape": [
+        64
+      ]
+    },
+    {
+      "name": "blocks.1.ffn.down_weight",
+      "nbytes": 65536,
+      "offset_bytes": 264704,
+      "shape": [
+        64,
+        256
+      ]
+    },
+    {
+      "name": "blocks.1.ffn.up_bias",
+      "nbytes": 1024,
+      "offset_bytes": 330240,
+      "shape": [
+        256
+      ]
+    },
+    {
+      "name": "blocks.1.ffn.up_weight",
+      "nbytes": 65536,
+      "offset_bytes": 331264,
+      "shape": [
+        256,
+        64
+      ]
+    },
+    {
+      "name": "blocks.1.norm1.bias",
+      "nbytes": 256,
+      "offset_bytes": 396800,
+      "shape": [
+        64
+      ]
+    },
+    {
+      "name": "blocks.1.norm1.weight",
+      "nbytes": 256,
+      "offset_bytes": 397056,
+      "shape": [
+        64
+      ]
+    },
+    {
+      "name": "blocks.1.norm2.bias",
+      "nbytes": 256,
+      "offset_bytes": 397312,
+      "shape": [
+        64
+      ]
+    },
+    {
+      "name": "blocks.1.norm2.weight",
+      "nbytes": 256,
+      "offset_bytes": 397568,
+      "shape": [
+        64
+      ]
+    },
+    {
+      "name": "final_norm.bias",
+      "nbytes": 256,
+      "offset_bytes": 397824,
+      "shape": [
+        64
+      ]
+    },
+    {
+      "name": "final_norm.weight",
+      "nbytes": 256,
+      "offset_bytes": 398080,
+      "shape": [
+        64
+      ]
+    },
+    {
+      "name": "lm_head_weight",
+      "nbytes": 196608,
+      "offset_bytes": 398336,
+      "shape": [
+        768,
+        64
+      ]
+    },
+    {
+      "name": "position_weight",
+      "nbytes": 32768,
+      "offset_bytes": 594944,
+      "shape": [
+        128,
+        64
+      ]
+    },
+    {
+      "name": "token_embedding.weight",
+      "nbytes": 196608,
+      "offset_bytes": 627712,
+      "shape": [
+        768,
+        64
+      ]
+    }
+  ],
+  "tokenizer_sha256": "0da3c56f7b1f6990a00a3b5a0eb016caaca6052ccf47f273b4f6a087be7308a1",
+  "training_config_sha256": "341152a8746330e7e0925f43c66d091b7764b5e640a6f991b2f827c147a3c0b2",
+  "version": 1,
+  "weights_bytes": 824320,
+  "weights_file": "classical_weights.f32",
+  "weights_sha256": "44476764da9bf29d5eefefeaf96dc52f3a06e18d38c38b4f8dd9f6063f51cf50"
+}

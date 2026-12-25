@@ -1,0 +1,184 @@
+{
+  "adamw_first_step_max_abs_error": 0.0,
+  "adamw_state_entries": 1,
+  "checks": [
+    {
+      "abs_error": 1.7218912927441377e-11,
+      "autograd": 0.004201310615504308,
+      "finite_difference": 0.004201310632723221,
+      "index": [
+        0,
+        0
+      ]
+    },
+    {
+      "abs_error": 1.430591339834919e-10,
+      "autograd": 0.06327124993805301,
+      "finite_difference": 0.06327124979499388,
+      "index": [
+        0,
+        1
+      ]
+    },
+    {
+      "abs_error": 8.97736052163367e-12,
+      "autograd": -0.03553085171424507,
+      "finite_difference": -0.03553085170526771,
+      "index": [
+        0,
+        2
+      ]
+    },
+    {
+      "abs_error": 1.0241484049711147e-10,
+      "autograd": 0.04085662609093811,
+      "finite_difference": 0.04085662619335295,
+      "index": [
+        1,
+        0
+      ]
+    },
+    {
+      "abs_error": 1.095844387455358e-10,
+      "autograd": -0.05258491808801126,
+      "finite_difference": -0.0525849181975957,
+      "index": [
+        1,
+        1
+      ]
+    },
+    {
+      "abs_error": 3.683098270812479e-11,
+      "autograd": -0.21532788489284016,
+      "finite_difference": -0.21532788485600918,
+      "index": [
+        1,
+        2
+      ]
+    },
+    {
+      "abs_error": 1.7805572294360417e-10,
+      "autograd": -0.10491127682101993,
+      "finite_difference": -0.10491127699907565,
+      "index": [
+        2,
+        0
+      ]
+    },
+    {
+      "abs_error": 5.7152040044972097e-11,
+      "autograd": -0.028417874440880307,
+      "finite_difference": -0.028417874498032347,
+      "index": [
+        2,
+        1
+      ]
+    },
+    {
+      "abs_error": 1.0116457671571766e-10,
+      "autograd": 0.21769981629491292,
+      "finite_difference": 0.2176998163960775,
+      "index": [
+        2,
+        2
+      ]
+    },
+    {
+      "abs_error": 5.3329028693038794e-11,
+      "autograd": -0.05424897048026902,
+      "finite_difference": -0.05424897042693999,
+      "index": [
+        3,
+        0
+      ]
+    },
+    {
+      "abs_error": 7.354220704636205e-11,
+      "autograd": -0.042802010342947096,
+      "finite_difference": -0.04280201026940489,
+      "index": [
+        3,
+        1
+      ]
+    },
+    {
+      "abs_error": 8.673795015567975e-11,
+      "autograd": 0.09013058601889212,
+      "finite_difference": 0.09013058610563007,
+      "index": [
+        3,
+        2
+      ]
+    },
+    {
+      "abs_error": 1.9602600792589797e-12,
+      "autograd": 0.00804272859226613,
+      "finite_difference": 0.00804272859422639,
+      "index": [
+        4,
+        0
+      ]
+    },
+    {
+      "abs_error": 2.118995257038847e-11,
+      "autograd": 0.08819941001890343,
+      "finite_difference": 0.08819940999771347,
+      "index": [
+        4,
+        1
+      ]
+    },
+    {
+      "abs_error": 4.529764063843089e-11,
+      "autograd": -0.05234037010381999,
+      "finite_difference": -0.05234037014911763,
+      "index": [
+        4,
+        2
+      ]
+    }
+  ],
+  "dtype": "float64",
+  "finite_difference_elements": 15,
+  "finite_difference_step": 1e-06,
+  "hidden_dim": 3,
+  "input_ids": [
+    1,
+    2,
+    1,
+    0
+  ],
+  "max_errors": {
+    "autograd_sum": 0.0,
+    "input_gradient": 2.7755575615628914e-17,
+    "loss": 2.220446049250313e-16,
+    "output_gradient": 2.7755575615628914e-17,
+    "shared_gradient": 2.7755575615628914e-17
+  },
+  "max_finite_difference_abs_error": 1.7805572294360417e-10,
+  "note": "Toy identity network, no transformer layers; full architecture verification separate.",
+  "pad_input_grad": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "pad_shared_grad": [
+    0.004201310615504308,
+    0.06327124993805301,
+    -0.03553085171424507
+  ],
+  "status": "PASS",
+  "targets": [
+    2,
+    1,
+    3,
+    0
+  ],
+  "toy_vocab_size": 5,
+  "valid": [
+    true,
+    true,
+    true,
+    false
+  ]
+}

@@ -1,0 +1,470 @@
+{
+  "chapter": 23,
+  "deterministic_timing": false,
+  "format": "arabic_llm.ch23_resource_profile",
+  "identical_window_trace_and_end_model_across_repeats": true,
+  "repeat_runs": [
+    {
+      "config_sha256": "2723fbed0dc13cff162f0b048a0deff39512013304a9c22f7ff45c3f205bd97c",
+      "end_model_sha256": "32b13367b338fee6522888ea371412b6fafcadcb7b54bf85c26171d00486c0f7",
+      "environment": {
+        "backend": "sdpa_math",
+        "cpu_affinity_count": 9,
+        "cpu_model": "AMD EPYC 7763 64-Core Processor",
+        "device": "cpu",
+        "machine": "x86_64",
+        "mkl_num_threads": "1",
+        "omp_num_threads": "1",
+        "precision": "fp32",
+        "python": "3.12.16",
+        "system": "Linux",
+        "torch": "2.5.1+cpu",
+        "torch_interop_threads": 1,
+        "torch_threads": 1
+      },
+      "logical_tensor_payload": {
+        "adam_first_moment_bytes": 591104,
+        "adam_second_moment_bytes": 591104,
+        "adam_state_parameter_count": 20,
+        "all_counted_tensor_bytes": 2364416,
+        "gradients_bytes": 591104,
+        "model_buffer_logical_bytes": 0,
+        "parameter_elements": 147776,
+        "parameter_tensors": 20,
+        "weight_gradient_adam_total_bytes": 2364416,
+        "weights_bytes": 591104
+      },
+      "memory_rss": {
+        "after_measurement_before_accounting": {
+          "current_rss_kib": 283856,
+          "peak_rss_kib": 293344
+        },
+        "after_setup_including_materialized_plan_and_model": {
+          "current_rss_kib": 259812,
+          "peak_rss_kib": 259380
+        },
+        "after_torch_and_runner_import": {
+          "current_rss_kib": 190196,
+          "peak_rss_kib": 189672
+        },
+        "after_warmup": {
+          "current_rss_kib": 282552,
+          "peak_rss_kib": 293344
+        },
+        "before_torch_import": {
+          "current_rss_kib": 15872,
+          "peak_rss_kib": 15744
+        }
+      },
+      "order_sha256": "f49718ad1c55d761f88bfd46cb023263d08bc6ffe38980b34648a049ec361275",
+      "policy": {
+        "measured_epoch": 2,
+        "measured_update_first": 9,
+        "measured_update_last": 16,
+        "test_model_evaluations": 0,
+        "test_tokens_encoded": 0,
+        "timed_boundary": "8 train_window calls on pre-materialized train batches; excludes setup, packing, evaluation, checkpoint, hash, and memory/accounting reads",
+        "timed_windows": 8,
+        "warmup_epoch": 1,
+        "warmup_targets": 11522,
+        "warmup_windows": 8
+      },
+      "process_cpu_time_seconds": 2.30299729,
+      "process_cpu_to_wall_ratio": 0.998729989079471,
+      "profile": "configs/model/tiny_frozen.json",
+      "rates": {
+        "micro_batches": 29,
+        "padded_slots": 12575,
+        "padded_slots_per_second": 5453.341029625939,
+        "padding_slots": 1053,
+        "successful_updates": 8,
+        "target_fraction_of_slots": 0.9162624254473161,
+        "target_tokens": 11522,
+        "target_tokens_per_second": 4996.691478596427,
+        "updates_per_second": 3.4693223250105376
+      },
+      "reference_fp32_analytic_not_executed": {
+        "adam_first_moment": 51537408,
+        "adam_moments": 103074816,
+        "adam_second_moment": 51537408,
+        "gradients": 51537408,
+        "parameter_elements": 12884352,
+        "weights": 51537408,
+        "weights_gradients_moments": 206149632
+      },
+      "repeat_trace_sha256": "a3d87968da05c1049a80ab523ecf44959c713ed10121d1b07f50a08091fce7fd",
+      "scope": "actual training-window profiling only; never scores test",
+      "seed": 2028,
+      "wall_time_seconds": 2.305925841,
+      "window_costs": [
+        {
+          "micro_batches": 4,
+          "padded_slots": 1886,
+          "target_tokens": 1689
+        },
+        {
+          "micro_batches": 4,
+          "padded_slots": 1850,
+          "target_tokens": 1672
+        },
+        {
+          "micro_batches": 4,
+          "padded_slots": 1720,
+          "target_tokens": 1610
+        },
+        {
+          "micro_batches": 4,
+          "padded_slots": 1808,
+          "target_tokens": 1691
+        },
+        {
+          "micro_batches": 4,
+          "padded_slots": 1732,
+          "target_tokens": 1558
+        },
+        {
+          "micro_batches": 4,
+          "padded_slots": 1712,
+          "target_tokens": 1583
+        },
+        {
+          "micro_batches": 4,
+          "padded_slots": 1752,
+          "target_tokens": 1604
+        },
+        {
+          "micro_batches": 1,
+          "padded_slots": 115,
+          "target_tokens": 115
+        }
+      ]
+    },
+    {
+      "config_sha256": "2723fbed0dc13cff162f0b048a0deff39512013304a9c22f7ff45c3f205bd97c",
+      "end_model_sha256": "32b13367b338fee6522888ea371412b6fafcadcb7b54bf85c26171d00486c0f7",
+      "environment": {
+        "backend": "sdpa_math",
+        "cpu_affinity_count": 9,
+        "cpu_model": "AMD EPYC 7763 64-Core Processor",
+        "device": "cpu",
+        "machine": "x86_64",
+        "mkl_num_threads": "1",
+        "omp_num_threads": "1",
+        "precision": "fp32",
+        "python": "3.12.16",
+        "system": "Linux",
+        "torch": "2.5.1+cpu",
+        "torch_interop_threads": 1,
+        "torch_threads": 1
+      },
+      "logical_tensor_payload": {
+        "adam_first_moment_bytes": 591104,
+        "adam_second_moment_bytes": 591104,
+        "adam_state_parameter_count": 20,
+        "all_counted_tensor_bytes": 2364416,
+        "gradients_bytes": 591104,
+        "model_buffer_logical_bytes": 0,
+        "parameter_elements": 147776,
+        "parameter_tensors": 20,
+        "weight_gradient_adam_total_bytes": 2364416,
+        "weights_bytes": 591104
+      },
+      "memory_rss": {
+        "after_measurement_before_accounting": {
+          "current_rss_kib": 283412,
+          "peak_rss_kib": 293176
+        },
+        "after_setup_including_materialized_plan_and_model": {
+          "current_rss_kib": 259792,
+          "peak_rss_kib": 259136
+        },
+        "after_torch_and_runner_import": {
+          "current_rss_kib": 190104,
+          "peak_rss_kib": 189504
+        },
+        "after_warmup": {
+          "current_rss_kib": 288140,
+          "peak_rss_kib": 292588
+        },
+        "before_torch_import": {
+          "current_rss_kib": 15868,
+          "peak_rss_kib": 15872
+        }
+      },
+      "order_sha256": "f49718ad1c55d761f88bfd46cb023263d08bc6ffe38980b34648a049ec361275",
+      "policy": {
+        "measured_epoch": 2,
+        "measured_update_first": 9,
+        "measured_update_last": 16,
+        "test_model_evaluations": 0,
+        "test_tokens_encoded": 0,
+        "timed_boundary": "8 train_window calls on pre-materialized train batches; excludes setup, packing, evaluation, checkpoint, hash, and memory/accounting reads",
+        "timed_windows": 8,
+        "warmup_epoch": 1,
+        "warmup_targets": 11522,
+        "warmup_windows": 8
+      },
+      "process_cpu_time_seconds": 2.764522298,
+      "process_cpu_to_wall_ratio": 0.9957131496395205,
+      "profile": "configs/model/tiny_frozen.json",
+      "rates": {
+        "micro_batches": 29,
+        "padded_slots": 12575,
+        "padded_slots_per_second": 4529.2066791341795,
+        "padding_slots": 1053,
+        "successful_updates": 8,
+        "target_fraction_of_slots": 0.9162624254473161,
+        "target_tokens": 11522,
+        "target_tokens_per_second": 4149.941897175667,
+        "updates_per_second": 2.8814038515366547
+      },
+      "reference_fp32_analytic_not_executed": {
+        "adam_first_moment": 51537408,
+        "adam_moments": 103074816,
+        "adam_second_moment": 51537408,
+        "gradients": 51537408,
+        "parameter_elements": 12884352,
+        "weights": 51537408,
+        "weights_gradients_moments": 206149632
+      },
+      "repeat_trace_sha256": "a3d87968da05c1049a80ab523ecf44959c713ed10121d1b07f50a08091fce7fd",
+      "scope": "actual training-window profiling only; never scores test",
+      "seed": 2028,
+      "wall_time_seconds": 2.776424414,
+      "window_costs": [
+        {
+          "micro_batches": 4,
+          "padded_slots": 1886,
+          "target_tokens": 1689
+        },
+        {
+          "micro_batches": 4,
+          "padded_slots": 1850,
+          "target_tokens": 1672
+        },
+        {
+          "micro_batches": 4,
+          "padded_slots": 1720,
+          "target_tokens": 1610
+        },
+        {
+          "micro_batches": 4,
+          "padded_slots": 1808,
+          "target_tokens": 1691
+        },
+        {
+          "micro_batches": 4,
+          "padded_slots": 1732,
+          "target_tokens": 1558
+        },
+        {
+          "micro_batches": 4,
+          "padded_slots": 1712,
+          "target_tokens": 1583
+        },
+        {
+          "micro_batches": 4,
+          "padded_slots": 1752,
+          "target_tokens": 1604
+        },
+        {
+          "micro_batches": 1,
+          "padded_slots": 115,
+          "target_tokens": 115
+        }
+      ]
+    },
+    {
+      "config_sha256": "2723fbed0dc13cff162f0b048a0deff39512013304a9c22f7ff45c3f205bd97c",
+      "end_model_sha256": "32b13367b338fee6522888ea371412b6fafcadcb7b54bf85c26171d00486c0f7",
+      "environment": {
+        "backend": "sdpa_math",
+        "cpu_affinity_count": 9,
+        "cpu_model": "AMD EPYC 7763 64-Core Processor",
+        "device": "cpu",
+        "machine": "x86_64",
+        "mkl_num_threads": "1",
+        "omp_num_threads": "1",
+        "precision": "fp32",
+        "python": "3.12.16",
+        "system": "Linux",
+        "torch": "2.5.1+cpu",
+        "torch_interop_threads": 1,
+        "torch_threads": 1
+      },
+      "logical_tensor_payload": {
+        "adam_first_moment_bytes": 591104,
+        "adam_second_moment_bytes": 591104,
+        "adam_state_parameter_count": 20,
+        "all_counted_tensor_bytes": 2364416,
+        "gradients_bytes": 591104,
+        "model_buffer_logical_bytes": 0,
+        "parameter_elements": 147776,
+        "parameter_tensors": 20,
+        "weight_gradient_adam_total_bytes": 2364416,
+        "weights_bytes": 591104
+      },
+      "memory_rss": {
+        "after_measurement_before_accounting": {
+          "current_rss_kib": 283580,
+          "peak_rss_kib": 293836
+        },
+        "after_setup_including_materialized_plan_and_model": {
+          "current_rss_kib": 259800,
+          "peak_rss_kib": 259460
+        },
+        "after_torch_and_runner_import": {
+          "current_rss_kib": 190192,
+          "peak_rss_kib": 190016
+        },
+        "after_warmup": {
+          "current_rss_kib": 293036,
+          "peak_rss_kib": 292624
+        },
+        "before_torch_import": {
+          "current_rss_kib": 15868,
+          "peak_rss_kib": 15872
+        }
+      },
+      "order_sha256": "f49718ad1c55d761f88bfd46cb023263d08bc6ffe38980b34648a049ec361275",
+      "policy": {
+        "measured_epoch": 2,
+        "measured_update_first": 9,
+        "measured_update_last": 16,
+        "test_model_evaluations": 0,
+        "test_tokens_encoded": 0,
+        "timed_boundary": "8 train_window calls on pre-materialized train batches; excludes setup, packing, evaluation, checkpoint, hash, and memory/accounting reads",
+        "timed_windows": 8,
+        "warmup_epoch": 1,
+        "warmup_targets": 11522,
+        "warmup_windows": 8
+      },
+      "process_cpu_time_seconds": 2.127944475,
+      "process_cpu_to_wall_ratio": 0.9993483937566275,
+      "profile": "configs/model/tiny_frozen.json",
+      "rates": {
+        "micro_batches": 29,
+        "padded_slots": 12575,
+        "padded_slots_per_second": 5905.6080640871005,
+        "padding_slots": 1053,
+        "successful_updates": 8,
+        "target_fraction_of_slots": 0.9162624254473161,
+        "target_tokens": 11522,
+        "target_tokens_per_second": 5411.086768541676,
+        "updates_per_second": 3.75704687973732
+      },
+      "reference_fp32_analytic_not_executed": {
+        "adam_first_moment": 51537408,
+        "adam_moments": 103074816,
+        "adam_second_moment": 51537408,
+        "gradients": 51537408,
+        "parameter_elements": 12884352,
+        "weights": 51537408,
+        "weights_gradients_moments": 206149632
+      },
+      "repeat_trace_sha256": "a3d87968da05c1049a80ab523ecf44959c713ed10121d1b07f50a08091fce7fd",
+      "scope": "actual training-window profiling only; never scores test",
+      "seed": 2028,
+      "wall_time_seconds": 2.129331961,
+      "window_costs": [
+        {
+          "micro_batches": 4,
+          "padded_slots": 1886,
+          "target_tokens": 1689
+        },
+        {
+          "micro_batches": 4,
+          "padded_slots": 1850,
+          "target_tokens": 1672
+        },
+        {
+          "micro_batches": 4,
+          "padded_slots": 1720,
+          "target_tokens": 1610
+        },
+        {
+          "micro_batches": 4,
+          "padded_slots": 1808,
+          "target_tokens": 1691
+        },
+        {
+          "micro_batches": 4,
+          "padded_slots": 1732,
+          "target_tokens": 1558
+        },
+        {
+          "micro_batches": 4,
+          "padded_slots": 1712,
+          "target_tokens": 1583
+        },
+        {
+          "micro_batches": 4,
+          "padded_slots": 1752,
+          "target_tokens": 1604
+        },
+        {
+          "micro_batches": 1,
+          "padded_slots": 115,
+          "target_tokens": 115
+        }
+      ]
+    }
+  ],
+  "scope_notes": [
+    "Independent profiling run from scratch; not the 12-epoch timed end-to-end training run.",
+    "Measured epoch 2 follows one full untimed warmup epoch; LR schedule is unchanged.",
+    "Wall clock rates count successful complete windows; targets exclude PAD and slots count every B*T including PAD.",
+    "Window time includes validations, forward/backward, clipping and ReferenceAdamW update, excludes packing/setup/evaluation/checkpoint and fingerprinting.",
+    "Each Linux ru_maxrss is lifetime process high-water RSS in KiB, not phase-local or tensor-only memory, and includes imports, materialized 12-epoch plan, allocator overhead and other process allocations.",
+    "VmRSS is the current process RSS snapshot, not a peak. No baseline subtraction is treated as a tensor memory measurement.",
+    "Logical payload is measured numel*element_size for live weight/gradient/AdamW tensors and separate model buffers; not allocator storage or activations or temporaries.",
+    "Reference Frozen static budget is analytical only; no reference training, GPU, or speed extrapolation was executed.",
+    "Wall-clock results are descriptive, environment-dependent, sequential (not concurrent repeats). Other system load was not controlled; no uncertainty or deployment claim.",
+    "No held-out test tokenization or evaluation in this independent training probe."
+  ],
+  "separate_from_training_artifacts": true,
+  "sequential_fresh_process_repeats": 3,
+  "summary_min_median_max": {
+    "current_rss_kib_after_measurement": {
+      "max": 283856,
+      "median": 283580,
+      "min": 283412
+    },
+    "lifetime_peak_rss_kib_through_measurement": {
+      "max": 293836,
+      "median": 293344,
+      "min": 293176
+    },
+    "padded_slots_per_second": {
+      "max": 5905.6080640871005,
+      "median": 5453.341029625939,
+      "min": 4529.2066791341795
+    },
+    "process_cpu_time_seconds": {
+      "max": 2.764522298,
+      "median": 2.30299729,
+      "min": 2.127944475
+    },
+    "process_cpu_to_wall_ratio": {
+      "max": 0.9993483937566275,
+      "median": 0.998729989079471,
+      "min": 0.9957131496395205
+    },
+    "target_tokens_per_second": {
+      "max": 5411.086768541676,
+      "median": 4996.691478596427,
+      "min": 4149.941897175667
+    },
+    "updates_per_second": {
+      "max": 3.75704687973732,
+      "median": 3.4693223250105376,
+      "min": 2.8814038515366547
+    },
+    "wall_time_seconds": {
+      "max": 2.776424414,
+      "median": 2.305925841,
+      "min": 2.129331961
+    }
+  },
+  "version": 1
+}

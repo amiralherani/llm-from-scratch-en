@@ -1,0 +1,66 @@
+{
+  "chapter": 37,
+  "cli": {
+    "end_to_end_s": 3.499201409998932,
+    "generation_s": 0.031719664999400266,
+    "queue_s": 0.00011248199734836817,
+    "startup_s": 1.962698454000929,
+    "worker_pid": 42
+  },
+  "data_and_plan_s": 0.3072350509974058,
+  "http_requests": [
+    {
+      "end_to_end_s": 2.433569066997734,
+      "generation_s": 0.03363559400168015,
+      "queue_s": 5.8721998357214034e-05,
+      "request_id": "smoke-ar",
+      "startup_s": 2.3963160650018835,
+      "worker_pid": 18
+    },
+    {
+      "end_to_end_s": 0.03167250200203853,
+      "generation_s": 0.02965431600023294,
+      "queue_s": 4.019000334665179e-05,
+      "request_id": "smoke-en",
+      "startup_s": 0.0,
+      "worker_pid": 18
+    },
+    {
+      "end_to_end_s": 0.018717751001531724,
+      "generation_s": 0.01679790299385786,
+      "queue_s": 5.4144999012351036e-05,
+      "request_id": "boundary-exact",
+      "startup_s": 0.0,
+      "worker_pid": 18
+    },
+    {
+      "end_to_end_s": 0.01730579399736598,
+      "generation_s": 0.015826841998205055,
+      "queue_s": 0.00018414300575386733,
+      "request_id": "reject-reserve",
+      "startup_s": 0.0,
+      "worker_pid": 18
+    },
+    {
+      "end_to_end_s": 0.01262140800099587,
+      "generation_s": 0.010413947005872615,
+      "queue_s": 0.0001277900009881705,
+      "request_id": "reject-length",
+      "startup_s": 0.0,
+      "worker_pid": 18
+    },
+    {
+      "end_to_end_s": 0.038380530997528695,
+      "generation_s": 0.03704840700083878,
+      "queue_s": 4.6642999222967774e-05,
+      "request_id": "repeat-ar",
+      "startup_s": 0.0,
+      "worker_pid": 18
+    }
+  ],
+  "note": "Nondeterministic observations; no performance benchmark.",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.12.16",
+  "restore_and_verify_s": 0.410276051996334,
+  "training_and_save_s": 2.445031215000199
+}

@@ -1,0 +1,211 @@
+{
+  "base_checkpoint": {
+    "attempted_windows": 94,
+    "completed_updates": 94,
+    "cursor": {
+      "epoch": 12,
+      "next_window": 0
+    },
+    "metadata_sha256": "2ef1c5f69ecb84974e7c9173021c2af2e974fe7099f76c5fed0e260a3123be25",
+    "model_parameters": 147776,
+    "model_sha256": "f756c10c47e81f90e1cfeb643345e89da63e0260fdb17f69a77fcf720429946e",
+    "model_tensors": 20,
+    "moments_first": 20,
+    "moments_second": 20,
+    "rng_bytes": 5056,
+    "tensor_payload_bytes": 1778368,
+    "tensors": 61,
+    "zip_members": 63
+  },
+  "chapter": 24,
+  "config_sha256": "278e72034ecb05bb4156b5d9a72b6ce4bf37770b84d0d775ac388d9e6f98bc0f",
+  "dataset_fingerprint": "77f0e4850edd503545e911ff3a32b5640178fa9bd9b89cb95bf14587b6205c19",
+  "independent_data_validation": {
+    "cross_split_group_overlap": 0,
+    "cross_split_normalized_user_overlap": 0,
+    "exact_conversation_overlap": 0,
+    "group_assignments": {
+      "ch24-g01-add-small": "train",
+      "ch24-g02-subtract-small": "train",
+      "ch24-g03-even-number": "train",
+      "ch24-g04-sort-numbers": "train",
+      "ch24-g05-antonym": "train",
+      "ch24-g06-reverse-symbols": "train",
+      "ch24-g07-list-count": "train",
+      "ch24-g08-translate-word": "train",
+      "ch24-g09-unit-conversion": "train",
+      "ch24-g10-triangle-definition": "train",
+      "ch24-g11-number-comparison": "train",
+      "ch24-g12-system-format": "train",
+      "ch24-g13-followup-apples": "train",
+      "ch24-g14-followup-color": "train",
+      "ch24-g15-add-unseen": "val",
+      "ch24-g16-reverse-sort": "val",
+      "ch24-g17-followup-books": "val",
+      "ch24-g18-multiply-unseen": "test",
+      "ch24-g19-classification": "test",
+      "ch24-g20-followup-name": "test"
+    },
+    "groups": 20,
+    "pretrain_corpus_sha256": "1a40039e1a063ccf1f7004a06e668cfb1def90c87551f24c2d5c14368024fccb",
+    "pretrain_metadata_checked": true,
+    "records": 40,
+    "splits": {
+      "test": {
+        "groups": 3,
+        "languages": {
+          "ar": 3,
+          "en": 3
+        },
+        "records": 6
+      },
+      "train": {
+        "groups": 14,
+        "languages": {
+          "ar": 14,
+          "en": 14
+        },
+        "records": 28
+      },
+      "val": {
+        "groups": 3,
+        "languages": {
+          "ar": 3,
+          "en": 3
+        },
+        "records": 6
+      }
+    },
+    "unique_exact_conversations": 40,
+    "unique_normalized_user_requests": 48
+  },
+  "independent_header_ids": {
+    "assistant": [
+      91,
+      443,
+      340,
+      693,
+      116,
+      93,
+      10
+    ],
+    "system": [
+      91,
+      115,
+      121,
+      321,
+      497,
+      93,
+      10
+    ],
+    "user": [
+      91,
+      409,
+      284,
+      93,
+      10
+    ]
+  },
+  "independent_split_summaries": {
+    "test": {
+      "assistant_candidate_targets": 35,
+      "groups": 3,
+      "languages": {
+        "ar": 3,
+        "en": 3
+      },
+      "max_sequence_tokens": 60,
+      "message_roles": {
+        "assistant": 8,
+        "system": 2,
+        "user": 8
+      },
+      "min_sequence_tokens": 34,
+      "multi_turn_records": 2,
+      "next_token_targets": 276,
+      "other_targets": 241,
+      "records": 6,
+      "roundtrip_complete": 6,
+      "roundtrip_prompt": 6,
+      "tokens_including_bos": 282
+    },
+    "train": {
+      "assistant_candidate_targets": 154,
+      "groups": 14,
+      "languages": {
+        "ar": 14,
+        "en": 14
+      },
+      "max_sequence_tokens": 67,
+      "message_roles": {
+        "assistant": 32,
+        "system": 2,
+        "user": 32
+      },
+      "min_sequence_tokens": 25,
+      "multi_turn_records": 4,
+      "next_token_targets": 1054,
+      "other_targets": 900,
+      "records": 28,
+      "roundtrip_complete": 28,
+      "roundtrip_prompt": 28,
+      "tokens_including_bos": 1082
+    },
+    "val": {
+      "assistant_candidate_targets": 44,
+      "groups": 3,
+      "languages": {
+        "ar": 3,
+        "en": 3
+      },
+      "max_sequence_tokens": 71,
+      "message_roles": {
+        "assistant": 8,
+        "user": 8
+      },
+      "min_sequence_tokens": 26,
+      "multi_turn_records": 2,
+      "next_token_targets": 265,
+      "other_targets": 221,
+      "records": 6,
+      "roundtrip_complete": 6,
+      "roundtrip_prompt": 6,
+      "tokens_including_bos": 271
+    }
+  },
+  "literal_header_probe": {
+    "eos_count": 2,
+    "user_payload_contains_literal_role_strings": true
+  },
+  "model_executed_by_auditor": false,
+  "reconstructed_probe": {
+    "assistant_candidates": 4,
+    "lengths": [
+      29,
+      25
+    ],
+    "recorded_max_abs": 0.0,
+    "recorded_optimizer_updates": 0,
+    "records": [
+      "ch24-01-ar",
+      "ch24-01-en"
+    ],
+    "shape": [
+      2,
+      29,
+      768
+    ],
+    "valid_targets": 54
+  },
+  "scope": [
+    "Independently rebuilds all 40 full and prompt token sequences, spans and candidate targets.",
+    "Receives frozen tokenizer and source-record bytes; checks exact lexical/group separation and file fingerprints.",
+    "Independently opens raw CH23 checkpoint and computes model-weight fingerprint; all target batch tensors reconstructed.",
+    "The report's logit shape, finite flag, single/batched parity, forward/backward/update counts and unchanged-weight digest are checked as recorded evidence only; no model execution by this auditor.",
+    "No proof of semantic prompt-injection resistance or guaranteed semantic data isolation."
+  ],
+  "source_report_sha256": "c4881cca0a2eefdcabedf79943d2905dd5e70bc25cad86798337565528edecad",
+  "status": "PASS",
+  "tokenizer_sha256": "0da3c56f7b1f6990a00a3b5a0eb016caaca6052ccf47f273b4f6a087be7308a1",
+  "validated_records": 40
+}

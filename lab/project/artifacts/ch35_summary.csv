@@ -1,0 +1,5 @@
+source,scope,sessions,fixture_pass,correct_tool,correct_final,joint_success,final_sessions,tool_calls,generated_tokens,charged_tokens,turns,known_forward_calls,known_forward_token_positions,peak_stored_kv_bytes
+real_model,all,8,,0,0,0,0,0,15,15,8,15,575,37888
+real_model,ar,4,,0,0,0,0,0,8,8,4,8,283,36864
+real_model,en,4,,0,0,0,0,0,7,7,4,7,292,37888
+scripted_fixture,all,31,31,,,,6,11,1701,1821,38,0,0,0

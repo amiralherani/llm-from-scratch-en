@@ -1,0 +1,35 @@
+{
+  "artifact_sha256": {
+    "ch32_independent_audit.json": "6b49cddfb6f30a3ba3df85753df6aaab5352662efe2abdbe79372971a5f51ac0",
+    "ch32_int4.ckpt": "d5fbaee845d8cab2b72ccb8ce29cf6c1bc7b66ff8fad7ab92f84925c61644e2c",
+    "ch32_int8.ckpt": "186f65852594d30ca05edc920b01096f5de2991273e8f61e2b9368fc1af5a21a",
+    "ch32_report.json": "b46156e74da5c0934e308077ff8c891a398f4824add56672068e24d88bde86ea",
+    "ch32_rollouts.jsonl": "3e6b7db7a236563472bfedfbc4cf563c67b5483700f6c184aae6bd6a49bec140",
+    "ch32_scalar_packing_oracle.json": "ad686d2968c42bc24592ab41f349287bce03bd62337dd26cbf3fbcb5bb4fbf02",
+    "ch32_summary.csv": "c56a0668535ec3574102cd8d0a14aa40372add7b88ae2f5631a3d0a80f673432"
+  },
+  "chapter": 32,
+  "date": "2026-12-23",
+  "example_from_book": "PASS",
+  "independent_audit": "PASS",
+  "model_updates": 0,
+  "new_test_evaluations": 0,
+  "previous_manifest_verified": 756,
+  "replay_byte_identical": [
+    "ch32_report.json",
+    "ch32_rollouts.jsonl",
+    "ch32_summary.csv",
+    "ch32_int8.ckpt",
+    "ch32_int4.ckpt"
+  ],
+  "runtime_note": "Actual packed weights on disk, FP32 reconstruction for runtime; no throughput or RSS measurements.",
+  "scalar_packing_oracle": "PASS",
+  "status": "PASS",
+  "unit_tests": {
+    "new": 46,
+    "passed": 1444,
+    "skip_reason": "CUDA unavailable",
+    "skipped": 1,
+    "total": 1445
+  }
+}

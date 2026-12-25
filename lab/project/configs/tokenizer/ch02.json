@@ -1,0 +1,31 @@
+{
+  "chapter": "CH02",
+  "purpose": "educational_fragmentation_experiment",
+  "seed": 2026,
+  "split_ratios": [
+    80,
+    10,
+    10
+  ],
+  "vocab_caps": [
+    259,
+    320,
+    512,
+    768
+  ],
+  "min_frequency": 2,
+  "languages": [
+    "ar",
+    "en"
+  ],
+  "fit_split": "train",
+  "selection_split": "val",
+  "objective": "minimize unweighted mean of per-language content_tokens/utf8_bytes on val",
+  "tie_break": [
+    "smaller actual_vocab_size",
+    "smaller vocab_cap"
+  ],
+  "test_use": "baseline and frozen selected only; no test-based selection",
+  "split_policy": "group_stratified_hash_rank",
+  "min_heldout_docs_per_language": 5
+}

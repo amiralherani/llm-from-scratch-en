@@ -1,0 +1,148 @@
+{
+  "base": {
+    "epoch": 0,
+    "gradients_unchanged": true,
+    "model_sha256_after": "f756c10c47e81f90e1cfeb643345e89da63e0260fdb17f69a77fcf720429946e",
+    "model_sha256_before": "f756c10c47e81f90e1cfeb643345e89da63e0260fdb17f69a77fcf720429946e",
+    "modes_unchanged": true,
+    "splits": {
+      "train": {
+        "abs_delta": {
+          "mean_nll": 7.084392628087244e-09,
+          "ppl": 1.6525224282304407e-06,
+          "sum_nll": 1.0909964203165146e-06
+        },
+        "assistant_eos_targets": 32,
+        "max_per_token_abs_delta_padded_vs_unpadded": 0.0,
+        "oracle": {
+          "batches": 7,
+          "examples": 28,
+          "mean_nll": 5.452164000622592,
+          "ppl": 233.26240010838873,
+          "sum_nll": 839.6332560958792,
+          "target_count": 154,
+          "valid_target_count": 1054
+        },
+        "reported": {
+          "batches": 7,
+          "examples": 28,
+          "mean_nll": 5.4521639935382,
+          "ppl": 233.2623984558663,
+          "sum_nll": 839.6332550048828,
+          "target_count": 154,
+          "valid_target_count": 1054
+        }
+      },
+      "val": {
+        "abs_delta": {
+          "mean_nll": 2.4167225554094784e-07,
+          "ppl": 9.149289326160215e-05,
+          "sum_nll": 1.0633579222485423e-05
+        },
+        "assistant_eos_targets": 8,
+        "max_per_token_abs_delta_padded_vs_unpadded": 0.0,
+        "oracle": {
+          "batches": 2,
+          "examples": 6,
+          "mean_nll": 5.9364342071818434,
+          "ppl": 378.5825728398498,
+          "sum_nll": 261.2031051160011,
+          "target_count": 44,
+          "valid_target_count": 265
+        },
+        "reported": {
+          "batches": 2,
+          "examples": 6,
+          "mean_nll": 5.936433965509588,
+          "ppl": 378.5824813469565,
+          "sum_nll": 261.2030944824219,
+          "target_count": 44,
+          "valid_target_count": 265
+        }
+      }
+    },
+    "torch_rng_unchanged": true,
+    "weights_unchanged": true
+  },
+  "chapter": 25,
+  "included_splits": [
+    "train",
+    "val"
+  ],
+  "method": "direct PackedDecoderLM FP32 forward; independent shifted assistant spans; FP64 logsumexp minus gather; padded vs unpadded token comparison",
+  "no_sft_loss_helpers": true,
+  "selected": {
+    "epoch": 16,
+    "gradients_unchanged": true,
+    "model_sha256_after": "abc0583f92dd6b6b48c372f336e4cf2f5ea781141e7393fc1c0aea9f5030d6cf",
+    "model_sha256_before": "abc0583f92dd6b6b48c372f336e4cf2f5ea781141e7393fc1c0aea9f5030d6cf",
+    "modes_unchanged": true,
+    "splits": {
+      "train": {
+        "abs_delta": {
+          "mean_nll": 5.531891567045477e-08,
+          "ppl": 7.893233302525005e-07,
+          "sum_nll": 8.519113009697321e-06
+        },
+        "assistant_eos_targets": 32,
+        "max_per_token_abs_delta_padded_vs_unpadded": 0.0,
+        "oracle": {
+          "batches": 7,
+          "examples": 28,
+          "mean_nll": 2.6580611571580555,
+          "ppl": 14.26859769420752,
+          "sum_nll": 409.34141820234055,
+          "target_count": 154,
+          "valid_target_count": 1054
+        },
+        "reported": {
+          "batches": 7,
+          "examples": 28,
+          "mean_nll": 2.65806110183914,
+          "ppl": 14.26859690488419,
+          "sum_nll": 409.34140968322754,
+          "target_count": 154,
+          "valid_target_count": 1054
+        }
+      },
+      "val": {
+        "abs_delta": {
+          "mean_nll": 7.573370286451109e-08,
+          "ppl": 6.935388853435143e-06,
+          "sum_nll": 3.332282915380347e-06
+        },
+        "assistant_eos_targets": 8,
+        "max_per_token_abs_delta_padded_vs_unpadded": 0.0,
+        "oracle": {
+          "batches": 2,
+          "examples": 6,
+          "mean_nll": 4.51716916114963,
+          "ppl": 91.57599382168384,
+          "sum_nll": 198.7554430905837,
+          "target_count": 44,
+          "valid_target_count": 265
+        },
+        "reported": {
+          "batches": 2,
+          "examples": 6,
+          "mean_nll": 4.517169085415927,
+          "ppl": 91.57598688629498,
+          "sum_nll": 198.75543975830078,
+          "target_count": 44,
+          "valid_target_count": 265
+        }
+      }
+    },
+    "torch_rng_unchanged": true,
+    "weights_unchanged": true
+  },
+  "status": "PASS",
+  "test_encoded": 0,
+  "test_forward_calls": 0,
+  "tolerance": {
+    "mean_nll_abs": 2e-06,
+    "padded_unpadded_token_abs": 2e-05,
+    "ppl_relative": 3e-06,
+    "sum_nll_abs_per_target": 2e-06
+  }
+}

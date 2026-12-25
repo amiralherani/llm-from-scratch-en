@@ -1,0 +1,656 @@
+{
+  "chapter": 37,
+  "corpus_split_manifest": {
+    "duplicate_count": 0,
+    "duplicates": [],
+    "format": "arabic_llm.corpus_manifest",
+    "group_assignments": [
+      {
+        "canonical_group_id": "ch37-01-lab-ledger",
+        "diagnostic_bucket": 41,
+        "group_id": "ch37-01-lab-ledger",
+        "rank_in_stratum_zero_based": 10,
+        "rank_sha256": "bdffad456ef695198932d780a27373fe2dea02e3c6bf1d18f62a84b155518a60",
+        "split": "train",
+        "stratum_languages": [
+          "ar",
+          "en"
+        ]
+      },
+      {
+        "canonical_group_id": "ch37-02-garden-path",
+        "diagnostic_bucket": 8,
+        "group_id": "ch37-02-garden-path",
+        "rank_in_stratum_zero_based": 15,
+        "rank_sha256": "f2e49289ca0892b86d7291adc091019c26a05275620c85265227f5fa1c0efe28",
+        "split": "val",
+        "stratum_languages": [
+          "ar",
+          "en"
+        ]
+      },
+      {
+        "canonical_group_id": "ch37-03-library-box",
+        "diagnostic_bucket": 86,
+        "group_id": "ch37-03-library-box",
+        "rank_in_stratum_zero_based": 18,
+        "rank_sha256": "fbf9ba375e392ab624c2f6312f320d06876d0a10940480099f9ac352f90b30fa",
+        "split": "test",
+        "stratum_languages": [
+          "ar",
+          "en"
+        ]
+      },
+      {
+        "canonical_group_id": "ch37-04-measuring-cup",
+        "diagnostic_bucket": 96,
+        "group_id": "ch37-04-measuring-cup",
+        "rank_in_stratum_zero_based": 4,
+        "rank_sha256": "80fc54415f70200897b769a555984292d1ad2819adc0876c6e29081263ab9387",
+        "split": "train",
+        "stratum_languages": [
+          "ar",
+          "en"
+        ]
+      },
+      {
+        "canonical_group_id": "ch37-05-town-map",
+        "diagnostic_bucket": 65,
+        "group_id": "ch37-05-town-map",
+        "rank_in_stratum_zero_based": 1,
+        "rank_sha256": "4c6c63fa8ac4519d6450261164c4b5251b510900bb3e46bedeeae436def5b138",
+        "split": "train",
+        "stratum_languages": [
+          "ar",
+          "en"
+        ]
+      },
+      {
+        "canonical_group_id": "ch37-06-greenhouse-record",
+        "diagnostic_bucket": 91,
+        "group_id": "ch37-06-greenhouse-record",
+        "rank_in_stratum_zero_based": 17,
+        "rank_sha256": "f7daa9809e5f9cafb2249065aa8e155fd916c4ddd791b39f3ee63ed233fe79d4",
+        "split": "test",
+        "stratum_languages": [
+          "ar",
+          "en"
+        ]
+      },
+      {
+        "canonical_group_id": "ch37-07-paper-bridge",
+        "diagnostic_bucket": 95,
+        "group_id": "ch37-07-paper-bridge",
+        "rank_in_stratum_zero_based": 16,
+        "rank_sha256": "f67ebcb5c1976847d3248fe2b9b328d0ad435911da2303f1380c8cffea14843f",
+        "split": "val",
+        "stratum_languages": [
+          "ar",
+          "en"
+        ]
+      },
+      {
+        "canonical_group_id": "ch37-08-bead-sort",
+        "diagnostic_bucket": 4,
+        "group_id": "ch37-08-bead-sort",
+        "rank_in_stratum_zero_based": 11,
+        "rank_sha256": "c11f404a4b12c228f8cdfd3120d18f00418ab7af377775d9ff72999313cefb05",
+        "split": "train",
+        "stratum_languages": [
+          "ar",
+          "en"
+        ]
+      },
+      {
+        "canonical_group_id": "ch37-09-toy-rover",
+        "diagnostic_bucket": 60,
+        "group_id": "ch37-09-toy-rover",
+        "rank_in_stratum_zero_based": 7,
+        "rank_sha256": "a60498281693b8787faa4d0b6b5704845af97d6dbb40a858745d3e41d2b2c060",
+        "split": "train",
+        "stratum_languages": [
+          "ar",
+          "en"
+        ]
+      },
+      {
+        "canonical_group_id": "ch37-10-digital-notebook",
+        "diagnostic_bucket": 32,
+        "group_id": "ch37-10-digital-notebook",
+        "rank_in_stratum_zero_based": 6,
+        "rank_sha256": "960b6607915333e4e405051fb59f03539fddec41e12a217bb2c4018ad1f7126a",
+        "split": "train",
+        "stratum_languages": [
+          "ar",
+          "en"
+        ]
+      },
+      {
+        "canonical_group_id": "ch37-11-rain-jar",
+        "diagnostic_bucket": 46,
+        "group_id": "ch37-11-rain-jar",
+        "rank_in_stratum_zero_based": 13,
+        "rank_sha256": "c1b64ae254f3ae32b4a70ad2e62fbf1028f5cd425fcb62be07572d11b030d823",
+        "split": "train",
+        "stratum_languages": [
+          "ar",
+          "en"
+        ]
+      },
+      {
+        "canonical_group_id": "ch37-12-seed-tags",
+        "diagnostic_bucket": 63,
+        "group_id": "ch37-12-seed-tags",
+        "rank_in_stratum_zero_based": 8,
+        "rank_sha256": "ae54e924bff5af37f5535bbee29207fbd2d0e80e1e811d8f46e29de525cbef25",
+        "split": "train",
+        "stratum_languages": [
+          "ar",
+          "en"
+        ]
+      },
+      {
+        "canonical_group_id": "ch37-13-clock-sketch",
+        "diagnostic_bucket": 24,
+        "group_id": "ch37-13-clock-sketch",
+        "rank_in_stratum_zero_based": 12,
+        "rank_sha256": "c14c2a5e168f91546b6322c38b7e35c05fcdb0f53f238ea06fe2b80e0bbea374",
+        "split": "train",
+        "stratum_languages": [
+          "ar",
+          "en"
+        ]
+      },
+      {
+        "canonical_group_id": "ch37-14-wind-model",
+        "diagnostic_bucket": 67,
+        "group_id": "ch37-14-wind-model",
+        "rank_in_stratum_zero_based": 14,
+        "rank_sha256": "c359c420632b9e73fc9557b6d7792388540318ba4df50b56f0a313fd5a4c3362",
+        "split": "val",
+        "stratum_languages": [
+          "ar",
+          "en"
+        ]
+      },
+      {
+        "canonical_group_id": "ch37-15-color-cards",
+        "diagnostic_bucket": 30,
+        "group_id": "ch37-15-color-cards",
+        "rank_in_stratum_zero_based": 2,
+        "rank_sha256": "7023276a435979f6f9096f5ba80eceb95389a32db4636c2227c0467e54ce3bb1",
+        "split": "train",
+        "stratum_languages": [
+          "ar",
+          "en"
+        ]
+      },
+      {
+        "canonical_group_id": "ch37-16-tool-shelf",
+        "diagnostic_bucket": 7,
+        "group_id": "ch37-16-tool-shelf",
+        "rank_in_stratum_zero_based": 9,
+        "rank_sha256": "bb2b62f26efde55ff3426215f3d70f784d320398b834dbb65003ffc7084f68a9",
+        "split": "train",
+        "stratum_languages": [
+          "ar",
+          "en"
+        ]
+      },
+      {
+        "canonical_group_id": "ch37-17-clap-pattern",
+        "diagnostic_bucket": 61,
+        "group_id": "ch37-17-clap-pattern",
+        "rank_in_stratum_zero_based": 3,
+        "rank_sha256": "76df68fd79f9c5012f2e93c5fbe1bb2f24c9d0f71935c3791a339bf6f34ad918",
+        "split": "train",
+        "stratum_languages": [
+          "ar",
+          "en"
+        ]
+      },
+      {
+        "canonical_group_id": "ch37-18-counter-loop",
+        "diagnostic_bucket": 32,
+        "group_id": "ch37-18-counter-loop",
+        "rank_in_stratum_zero_based": 0,
+        "rank_sha256": "0b2780867ad9213025260c57326f9055c17e74c9c0737dd18994a3fe7983711c",
+        "split": "train",
+        "stratum_languages": [
+          "ar",
+          "en"
+        ]
+      },
+      {
+        "canonical_group_id": "ch37-19-file-inventory",
+        "diagnostic_bucket": 3,
+        "group_id": "ch37-19-file-inventory",
+        "rank_in_stratum_zero_based": 5,
+        "rank_sha256": "8cbeaae128a8915ff3db9858a19eac193261409ef4bf82c43389b6d2ac9967e2",
+        "split": "train",
+        "stratum_languages": [
+          "ar",
+          "en"
+        ]
+      },
+      {
+        "canonical_group_id": "ch37-20-pixel-grid",
+        "diagnostic_bucket": 8,
+        "group_id": "ch37-20-pixel-grid",
+        "rank_in_stratum_zero_based": 19,
+        "rank_sha256": "ffa931efd7d8db747eb7d3e61b495b783316c005e678d937e2a8d7165720ba24",
+        "split": "test",
+        "stratum_languages": [
+          "ar",
+          "en"
+        ]
+      }
+    ],
+    "input_canonical_sha256": "908aa1cb30e6d7d9557840f6d204688646500b0bc36da03faf882a8772d65bdc",
+    "input_count": 40,
+    "ratios_percent": {
+      "test": 15,
+      "train": 70,
+      "val": 15
+    },
+    "seed": 202637,
+    "split_policy": "group_stratified_hash_rank",
+    "split_policy_description": "language-label strata of retained canonical groups; full SHA256 rank; largest remainders of group quotas, ties train,val,test; diagnostic_bucket not used for assignment",
+    "splits": {
+      "test": {
+        "canonical_group_count": 3,
+        "count": 6,
+        "declared_group_count": 3,
+        "language_counts": {
+          "ar": 3,
+          "en": 3
+        },
+        "sha256": "35cd858b721a26e3b72a054dd820974ecb7333b87f950ac605403fd06b844aec",
+        "text_utf8_bytes": 1735
+      },
+      "train": {
+        "canonical_group_count": 14,
+        "count": 28,
+        "declared_group_count": 14,
+        "language_counts": {
+          "ar": 14,
+          "en": 14
+        },
+        "sha256": "18fc623280dbd30f8369797889f49dbfb2a342872dc93a755bdf6cae17e737b6",
+        "text_utf8_bytes": 7850
+      },
+      "val": {
+        "canonical_group_count": 3,
+        "count": 6,
+        "declared_group_count": 3,
+        "language_counts": {
+          "ar": 3,
+          "en": 3
+        },
+        "sha256": "ac19bc4cf39eb63a076f7552b112abee8c6af6b7235c1b5c4cde04124b5861e4",
+        "text_utf8_bytes": 1684
+      }
+    },
+    "strata": [
+      {
+        "canonical_group_count": 20,
+        "group_quotas": {
+          "test": 3,
+          "train": 14,
+          "val": 3
+        },
+        "languages": [
+          "ar",
+          "en"
+        ]
+      }
+    ],
+    "text_policy": "exact UTF-8 bytes; no normalization",
+    "unique_count": 40,
+    "version": 1
+  },
+  "encoding_stats": {
+    "train": {
+      "content_tokens": 3044,
+      "documents": 28,
+      "per_document": [
+        {
+          "content_tokens": 97,
+          "id": "ch37-01-lab-ledger-ar",
+          "target_tokens": 98
+        },
+        {
+          "content_tokens": 98,
+          "id": "ch37-01-lab-ledger-en",
+          "target_tokens": 99
+        },
+        {
+          "content_tokens": 106,
+          "id": "ch37-04-measuring-cup-ar",
+          "target_tokens": 107
+        },
+        {
+          "content_tokens": 126,
+          "id": "ch37-04-measuring-cup-en",
+          "target_tokens": 127
+        },
+        {
+          "content_tokens": 109,
+          "id": "ch37-05-town-map-ar",
+          "target_tokens": 110
+        },
+        {
+          "content_tokens": 118,
+          "id": "ch37-05-town-map-en",
+          "target_tokens": 119
+        },
+        {
+          "content_tokens": 103,
+          "id": "ch37-08-bead-sort-ar",
+          "target_tokens": 104
+        },
+        {
+          "content_tokens": 111,
+          "id": "ch37-08-bead-sort-en",
+          "target_tokens": 112
+        },
+        {
+          "content_tokens": 116,
+          "id": "ch37-09-toy-rover-ar",
+          "target_tokens": 117
+        },
+        {
+          "content_tokens": 110,
+          "id": "ch37-09-toy-rover-en",
+          "target_tokens": 111
+        },
+        {
+          "content_tokens": 99,
+          "id": "ch37-10-digital-notebook-ar",
+          "target_tokens": 100
+        },
+        {
+          "content_tokens": 110,
+          "id": "ch37-10-digital-notebook-en",
+          "target_tokens": 111
+        },
+        {
+          "content_tokens": 107,
+          "id": "ch37-11-rain-jar-ar",
+          "target_tokens": 108
+        },
+        {
+          "content_tokens": 121,
+          "id": "ch37-11-rain-jar-en",
+          "target_tokens": 122
+        },
+        {
+          "content_tokens": 92,
+          "id": "ch37-12-seed-tags-ar",
+          "target_tokens": 93
+        },
+        {
+          "content_tokens": 110,
+          "id": "ch37-12-seed-tags-en",
+          "target_tokens": 111
+        },
+        {
+          "content_tokens": 98,
+          "id": "ch37-13-clock-sketch-ar",
+          "target_tokens": 99
+        },
+        {
+          "content_tokens": 122,
+          "id": "ch37-13-clock-sketch-en",
+          "target_tokens": 123
+        },
+        {
+          "content_tokens": 104,
+          "id": "ch37-15-color-cards-ar",
+          "target_tokens": 105
+        },
+        {
+          "content_tokens": 114,
+          "id": "ch37-15-color-cards-en",
+          "target_tokens": 115
+        },
+        {
+          "content_tokens": 101,
+          "id": "ch37-16-tool-shelf-ar",
+          "target_tokens": 102
+        },
+        {
+          "content_tokens": 113,
+          "id": "ch37-16-tool-shelf-en",
+          "target_tokens": 114
+        },
+        {
+          "content_tokens": 101,
+          "id": "ch37-17-clap-pattern-ar",
+          "target_tokens": 102
+        },
+        {
+          "content_tokens": 103,
+          "id": "ch37-17-clap-pattern-en",
+          "target_tokens": 104
+        },
+        {
+          "content_tokens": 108,
+          "id": "ch37-18-counter-loop-ar",
+          "target_tokens": 109
+        },
+        {
+          "content_tokens": 116,
+          "id": "ch37-18-counter-loop-en",
+          "target_tokens": 117
+        },
+        {
+          "content_tokens": 114,
+          "id": "ch37-19-file-inventory-ar",
+          "target_tokens": 115
+        },
+        {
+          "content_tokens": 117,
+          "id": "ch37-19-file-inventory-en",
+          "target_tokens": 118
+        }
+      ],
+      "roundtrip_documents": 28,
+      "target_tokens": 3072
+    },
+    "val": {
+      "content_tokens": 719,
+      "documents": 6,
+      "per_document": [
+        {
+          "content_tokens": 113,
+          "id": "ch37-02-garden-path-ar",
+          "target_tokens": 114
+        },
+        {
+          "content_tokens": 125,
+          "id": "ch37-02-garden-path-en",
+          "target_tokens": 126
+        },
+        {
+          "content_tokens": 109,
+          "id": "ch37-07-paper-bridge-ar",
+          "target_tokens": 110
+        },
+        {
+          "content_tokens": 122,
+          "id": "ch37-07-paper-bridge-en",
+          "target_tokens": 123
+        },
+        {
+          "content_tokens": 116,
+          "id": "ch37-14-wind-model-ar",
+          "target_tokens": 117
+        },
+        {
+          "content_tokens": 134,
+          "id": "ch37-14-wind-model-en",
+          "target_tokens": 135
+        }
+      ],
+      "roundtrip_documents": 6,
+      "target_tokens": 725
+    }
+  },
+  "format": "arabic_llm.ch37_data_manifest",
+  "hashes": {
+    "configs/capstone/ch37.json": "9393ffc0d018028ad4262fdc149d7b5dd04ba4419bd9297346d7e4cf49390161",
+    "data/ch37/DATACARD_AR.md": "570fc875bfed1e4746cf2d51e178a9c646d63f324cc17c99c5d445bda04592d9",
+    "data/ch37/corpus.jsonl": "908aa1cb30e6d7d9557840f6d204688646500b0bc36da03faf882a8772d65bdc",
+    "model_config.json": "d68ca6193585d645f41422cf5d05db52c3a1fa54b1d4c1a1260cd878a771b167",
+    "tokenizer.json": "ad872e4e0c84c94d52bcfdee108787256f0bd7b22fca9646557fe912eae66dbd"
+  },
+  "license": "original teaching text for this educational project; no public license asserted",
+  "normalized_duplicate_count": 0,
+  "normalized_duplicate_policy": "reject NFKC-casefold-whitespace exact matches; raw text unchanged; not semantic dedup",
+  "parameter_budget": {
+    "all_blocks": 98560,
+    "attention_per_layer": 12288,
+    "block_per_layer": 49280,
+    "down_per_layer": 12288,
+    "embedding": 32768,
+    "ffn_per_layer": 36864,
+    "final_rmsnorm": 64,
+    "gate_per_layer": 12288,
+    "k_per_layer": 2048,
+    "lm_head": 0,
+    "o_per_layer": 4096,
+    "q_per_layer": 4096,
+    "rmsnorm_1_per_layer": 64,
+    "rmsnorm_2_per_layer": 64,
+    "rmsnorm_per_layer": 128,
+    "rope_trainable": 0,
+    "total": 131392,
+    "up_per_layer": 12288,
+    "v_per_layer": 2048
+  },
+  "reserved_test": {
+    "blind_benchmark": false,
+    "document_count": 6,
+    "encoded_documents": 0,
+    "encoded_tokens": 0,
+    "scored": false
+  },
+  "scope": "CH37 independent educational smoke; no historical model or test scoring",
+  "source": "original generated teaching text for CH37 capstone smoke; no external sources",
+  "split_document_ids": {
+    "test": [
+      "ch37-03-library-box-ar",
+      "ch37-03-library-box-en",
+      "ch37-06-greenhouse-record-ar",
+      "ch37-06-greenhouse-record-en",
+      "ch37-20-pixel-grid-ar",
+      "ch37-20-pixel-grid-en"
+    ],
+    "train": [
+      "ch37-01-lab-ledger-ar",
+      "ch37-01-lab-ledger-en",
+      "ch37-04-measuring-cup-ar",
+      "ch37-04-measuring-cup-en",
+      "ch37-05-town-map-ar",
+      "ch37-05-town-map-en",
+      "ch37-08-bead-sort-ar",
+      "ch37-08-bead-sort-en",
+      "ch37-09-toy-rover-ar",
+      "ch37-09-toy-rover-en",
+      "ch37-10-digital-notebook-ar",
+      "ch37-10-digital-notebook-en",
+      "ch37-11-rain-jar-ar",
+      "ch37-11-rain-jar-en",
+      "ch37-12-seed-tags-ar",
+      "ch37-12-seed-tags-en",
+      "ch37-13-clock-sketch-ar",
+      "ch37-13-clock-sketch-en",
+      "ch37-15-color-cards-ar",
+      "ch37-15-color-cards-en",
+      "ch37-16-tool-shelf-ar",
+      "ch37-16-tool-shelf-en",
+      "ch37-17-clap-pattern-ar",
+      "ch37-17-clap-pattern-en",
+      "ch37-18-counter-loop-ar",
+      "ch37-18-counter-loop-en",
+      "ch37-19-file-inventory-ar",
+      "ch37-19-file-inventory-en"
+    ],
+    "val": [
+      "ch37-02-garden-path-ar",
+      "ch37-02-garden-path-en",
+      "ch37-07-paper-bridge-ar",
+      "ch37-07-paper-bridge-en",
+      "ch37-14-wind-model-ar",
+      "ch37-14-wind-model-en"
+    ]
+  },
+  "split_group_ids": {
+    "test": [
+      "ch37-03-library-box",
+      "ch37-06-greenhouse-record",
+      "ch37-20-pixel-grid"
+    ],
+    "train": [
+      "ch37-01-lab-ledger",
+      "ch37-04-measuring-cup",
+      "ch37-05-town-map",
+      "ch37-08-bead-sort",
+      "ch37-09-toy-rover",
+      "ch37-10-digital-notebook",
+      "ch37-11-rain-jar",
+      "ch37-12-seed-tags",
+      "ch37-13-clock-sketch",
+      "ch37-15-color-cards",
+      "ch37-16-tool-shelf",
+      "ch37-17-clap-pattern",
+      "ch37-18-counter-loop",
+      "ch37-19-file-inventory"
+    ],
+    "val": [
+      "ch37-02-garden-path",
+      "ch37-07-paper-bridge",
+      "ch37-14-wind-model"
+    ]
+  },
+  "tokenizer": {
+    "actual_vocab_size": 512,
+    "fit_document_ids": [
+      "ch37-01-lab-ledger-ar",
+      "ch37-01-lab-ledger-en",
+      "ch37-04-measuring-cup-ar",
+      "ch37-04-measuring-cup-en",
+      "ch37-05-town-map-ar",
+      "ch37-05-town-map-en",
+      "ch37-08-bead-sort-ar",
+      "ch37-08-bead-sort-en",
+      "ch37-09-toy-rover-ar",
+      "ch37-09-toy-rover-en",
+      "ch37-10-digital-notebook-ar",
+      "ch37-10-digital-notebook-en",
+      "ch37-11-rain-jar-ar",
+      "ch37-11-rain-jar-en",
+      "ch37-12-seed-tags-ar",
+      "ch37-12-seed-tags-en",
+      "ch37-13-clock-sketch-ar",
+      "ch37-13-clock-sketch-en",
+      "ch37-15-color-cards-ar",
+      "ch37-15-color-cards-en",
+      "ch37-16-tool-shelf-ar",
+      "ch37-16-tool-shelf-en",
+      "ch37-17-clap-pattern-ar",
+      "ch37-17-clap-pattern-en",
+      "ch37-18-counter-loop-ar",
+      "ch37-18-counter-loop-en",
+      "ch37-19-file-inventory-ar",
+      "ch37-19-file-inventory-en"
+    ],
+    "fit_documents": 28,
+    "fit_split": "train",
+    "merges": 253,
+    "minimum_frequency": 2,
+    "requested_vocab_size": 512
+  },
+  "version": 1
+}

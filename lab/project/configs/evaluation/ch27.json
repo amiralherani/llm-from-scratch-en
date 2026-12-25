@@ -1,0 +1,118 @@
+{
+  "budget": {
+    "greedy": 96,
+    "model_updates": 0,
+    "models": [
+      "base",
+      "sft",
+      "dpo"
+    ],
+    "rollouts": 480,
+    "sample": 384,
+    "splits": [
+      "train",
+      "val"
+    ]
+  },
+  "candidate_selection": {
+    "criteria": [
+      "maximize mixed_groups",
+      "maximize correct",
+      "prefer sft on exact tie"
+    ],
+    "eligible": [
+      "sft",
+      "dpo"
+    ],
+    "method": "sample",
+    "not_a_generalization_metric": true,
+    "split": "train"
+  },
+  "chapter": 27,
+  "device": "cpu",
+  "format": "arabic_llm.rlvr_probe",
+  "generation": {
+    "action_support": "Full V except BOS/PAD masked; existing CH25 chat generation.",
+    "greedy_temperature": 0.0,
+    "max_new_tokens": 8,
+    "sample_temperature": 1.0,
+    "samples_per_prompt": 4,
+    "seed_derivation": "SHA256(UTF8(seed|record_id|sample_index)) first 8 bytes big-endian masked to 63 bits. sample_index 0=greedy, 1..4=sample; identical seeds across models",
+    "top_k": null
+  },
+  "model": {
+    "context_length": 128,
+    "parameters": 147776,
+    "vocab_size": 768
+  },
+  "precision": "fp32",
+  "references": {
+    "base_checkpoint": {
+      "path": "artifacts/ch23_pretrained.ckpt",
+      "sha256": "6ba366c843259fc90214cd70d19788e6af9e768edb67bd388f79dc9538fe13d5"
+    },
+    "base_config": {
+      "path": "configs/tensor/ch23.json",
+      "sha256": "2723fbed0dc13cff162f0b048a0deff39512013304a9c22f7ff45c3f205bd97c"
+    },
+    "base_report": {
+      "path": "artifacts/ch23_train_report.json",
+      "sha256": "3b48b38fdd2630a0176605162bffd352cff980af03481bb5617ea482d0c7fa3b"
+    },
+    "dataset_manifest": {
+      "path": "data/ch27/manifest.json",
+      "sha256": "24a9ffb4bf9c9f7f4e8498d1e22d56ed3b563908294e88a4631ec75e9fb17136"
+    },
+    "dpo_checkpoint": {
+      "path": "artifacts/ch26_dpo.ckpt",
+      "sha256": "9ae7b29d3ba2b5d646a1e1a38854e113e4f500f325eb8c3b65ece22431b8519e"
+    },
+    "dpo_config": {
+      "path": "configs/training/ch26.json",
+      "sha256": "1a47785d10f19dfe34bfac66984e5c90d70fb61a3bef50b11754cfaa2f777216"
+    },
+    "dpo_report": {
+      "path": "artifacts/ch26_report.json",
+      "sha256": "e11d16c6c3e948930cd7e78393f64a276be3ae0c76ddcb5752d379b0ec9f9288"
+    },
+    "sft_checkpoint": {
+      "path": "artifacts/ch25_sft.ckpt",
+      "sha256": "769b811fd31b7d02ff1bafd10818974789ef82e837778694fcb032c7f0eeb3d0"
+    },
+    "sft_config": {
+      "path": "configs/training/ch25.json",
+      "sha256": "b23c31603a5e33ac75aad198f039c8082abe1542124d6b9b276a10fe085e154b"
+    },
+    "sft_report": {
+      "path": "artifacts/ch25_report.json",
+      "sha256": "74cf2cd6ba682d64925b480bdd1b1d6148e604e1cca21a7596dbfe19d7aaf881"
+    },
+    "template": {
+      "path": "artifacts/ch24_chat_template.json",
+      "sha256": "e8feb105232563cf5565e773c33bd188e83817b077cf9c1ff8f58bbdc304ca36"
+    },
+    "tokenizer": {
+      "path": "artifacts/tokenizer_ch02.json",
+      "sha256": "0da3c56f7b1f6990a00a3b5a0eb016caaca6052ccf47f273b4f6a087be7308a1"
+    }
+  },
+  "reward_contract": {
+    "execution_of_completion": false,
+    "format": "single canonical bounded signed integer; ASCII, Arabic-Indic or Extended Arabic-Indic digits uniformly; optional ASCII surrounding whitespace; terminal EOS and valid UTF-8 required",
+    "mixed_groups": "per prompt among 4 samples, at least one reward0 and at least one reward1",
+    "reward": [
+      0,
+      1
+    ],
+    "source": "existing RLVR verifier from actual completion token IDs and structured ArithmeticSpec"
+  },
+  "seed": 202627,
+  "split_counts": {
+    "test": 8,
+    "train": 24,
+    "val": 8
+  },
+  "test_policy": "All test records schema/hash only; no tokenization, generation or scoring on test. No parameter updates.",
+  "threads": 1,
+  "version": 1
+}

@@ -1,0 +1,44 @@
+{
+ "heldout": {
+  "by_task": {
+   "add": 2,
+   "copy": 13,
+   "max": 12,
+   "next": 12,
+   "translate": 1
+  },
+  "correct": 40,
+  "n": 120,
+  "seeds": {
+   "big2026": 40,
+   "big2027": 41,
+   "big2028": 27
+  }
+ },
+ "lineage": {
+  "big/best.pt": "faf34f1df61e6d09de18471c6cfdebfdcaa69d2dbc0c7cbdc0b39e16b8c676cb",
+  "instructions/train.jsonl": "dadc1c0c947c9ddce2edaffa7e1dda66d6a45e0f286da9886a0942b33233cec9",
+  "sft39/big2026/best.pt": "789f7d673d5ed0efee95ed5c435a7aa14d522183f7129c4342abb5dd6dfb205c",
+  "tokens/train.bin": "c7d8434059d37d5d850bbce9b403d40e23ca992f68b03937a185331399adeed0"
+ },
+ "name": "llm-from-scratch-big2026",
+ "old_test": 51,
+ "params": 1251200,
+ "val_loss_before_sft": {
+  "ar": 3.888296736559052,
+  "en": 3.745487904757459
+ },
+ "versus_small": {
+  "gain": 22,
+  "interval": [
+   5,
+   26
+  ],
+  "loss": 7,
+  "p": 0.0081
+ },
+ "web_bits_after_sft": {
+  "ar": 1.9219994938530456,
+  "en": 2.4100942159870975
+ }
+}

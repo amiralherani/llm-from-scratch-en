@@ -1,0 +1,87 @@
+{
+  "results": [
+    {
+      "byte_baseline_tokens": 64,
+      "bytes_utf8": 64,
+      "codepoints": 35,
+      "exact_roundtrip": true,
+      "probe": "plain",
+      "selected_content_tokens": 18,
+      "text": "كتب الطالب سؤالا عن النموذج اللغوي.",
+      "tokens_per_codepoint": 0.5142857142857142
+    },
+    {
+      "byte_baseline_tokens": 110,
+      "bytes_utf8": 110,
+      "codepoints": 58,
+      "exact_roundtrip": true,
+      "probe": "diacritics",
+      "selected_content_tokens": 49,
+      "text": "كَتَبَ الطَّالِبُ سُؤَالًا عَنِ النَّمُوذَجِ اللُّغَوِيِّ.",
+      "tokens_per_codepoint": 0.8448275862068966
+    },
+    {
+      "byte_baseline_tokens": 95,
+      "bytes_utf8": 95,
+      "codepoints": 50,
+      "exact_roundtrip": true,
+      "probe": "affixes",
+      "selected_content_tokens": 32,
+      "text": "وبالمكتباتِ والجامعاتِ يكتسبُ المتعلمونَ معارفَهم.",
+      "tokens_per_codepoint": 0.64
+    },
+    {
+      "byte_baseline_tokens": 21,
+      "bytes_utf8": 21,
+      "codepoints": 11,
+      "exact_roundtrip": true,
+      "probe": "canonical_precomposed",
+      "selected_content_tokens": 9,
+      "text": "أداةٌ صغيرة",
+      "tokens_per_codepoint": 0.8181818181818182
+    },
+    {
+      "byte_baseline_tokens": 23,
+      "bytes_utf8": 23,
+      "codepoints": 12,
+      "exact_roundtrip": true,
+      "probe": "canonical_decomposed",
+      "selected_content_tokens": 11,
+      "text": "أداةٌ صغيرة",
+      "tokens_per_codepoint": 0.9166666666666666
+    },
+    {
+      "byte_baseline_tokens": 43,
+      "bytes_utf8": 43,
+      "codepoints": 26,
+      "exact_roundtrip": true,
+      "probe": "arabic_digits",
+      "selected_content_tokens": 25,
+      "text": "العدد ١٢٣٤٥، والعدد 12345.",
+      "tokens_per_codepoint": 0.9615384615384616
+    },
+    {
+      "byte_baseline_tokens": 45,
+      "bytes_utf8": 45,
+      "codepoints": 35,
+      "exact_roundtrip": true,
+      "probe": "mixed",
+      "selected_content_tokens": 27,
+      "text": "حجم القاموس = vocab_size\nprint(512)",
+      "tokens_per_codepoint": 0.7714285714285715
+    },
+    {
+      "byte_baseline_tokens": 49,
+      "bytes_utf8": 49,
+      "codepoints": 27,
+      "exact_roundtrip": true,
+      "probe": "whitespace_emoji",
+      "selected_content_tokens": 23,
+      "text": "أهلاً  بالعالم 🌍\n\tسطر جديد!",
+      "tokens_per_codepoint": 0.8518518518518519
+    }
+  ],
+  "scope": "fixed illustrative probes, not calibration or independent general quality benchmark",
+  "tokenizer_sha256": "0da3c56f7b1f6990a00a3b5a0eb016caaca6052ccf47f273b4f6a087be7308a1",
+  "vocab_size": 768
+}

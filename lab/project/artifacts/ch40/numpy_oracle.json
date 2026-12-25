@@ -1,0 +1,691 @@
+{
+  "all_records": true,
+  "chapter": 40,
+  "nll_tolerance": 0.0001,
+  "numpy_version": "2.3.5",
+  "scope": "independent NumPy FP64 full-prefix vs recorded CH39 FP32; not retraining, not a new accuracy benchmark",
+  "stages": {
+    "base": {
+      "answer_targets": 348,
+      "checks": [
+        {
+          "answer_targets": 2,
+          "decisions": 2,
+          "decode_match": true,
+          "id": "ch39-drawer-number-ar",
+          "ids_match": true,
+          "min_logit_margin": 1.098765809997675,
+          "nll_abs_error": 1.0762414595077985e-06
+        },
+        {
+          "answer_targets": 2,
+          "decisions": 2,
+          "decode_match": true,
+          "id": "ch39-drawer-number-en",
+          "ids_match": true,
+          "min_logit_margin": 0.5463391863961062,
+          "nll_abs_error": 5.910042855106212e-07
+        },
+        {
+          "answer_targets": 52,
+          "decisions": 72,
+          "decode_match": true,
+          "id": "ch39-eval-add-negative-ar",
+          "ids_match": true,
+          "min_logit_margin": 0.036786255827052194,
+          "nll_abs_error": 3.7293523824644126e-07
+        },
+        {
+          "answer_targets": 52,
+          "decisions": 2,
+          "decode_match": true,
+          "id": "ch39-eval-add-negative-en",
+          "ids_match": true,
+          "min_logit_margin": 0.44248951575797024,
+          "nll_abs_error": 1.9743287893447814e-08
+        },
+        {
+          "answer_targets": 50,
+          "decisions": 51,
+          "decode_match": true,
+          "id": "ch39-eval-mul-distinct-ar",
+          "ids_match": true,
+          "min_logit_margin": 0.015471583383404486,
+          "nll_abs_error": 5.020064088867571e-07
+        },
+        {
+          "answer_targets": 50,
+          "decisions": 2,
+          "decode_match": true,
+          "id": "ch39-eval-mul-distinct-en",
+          "ids_match": true,
+          "min_logit_margin": 0.6885182101385219,
+          "nll_abs_error": 9.825823177322945e-08
+        },
+        {
+          "answer_targets": 50,
+          "decisions": 2,
+          "decode_match": true,
+          "id": "ch39-eval-mul-negative-ar",
+          "ids_match": true,
+          "min_logit_margin": 0.05133997679554403,
+          "nll_abs_error": 5.9269694041574894e-08
+        },
+        {
+          "answer_targets": 50,
+          "decisions": 2,
+          "decode_match": true,
+          "id": "ch39-eval-mul-negative-en",
+          "ids_match": true,
+          "min_logit_margin": 0.3991686747023895,
+          "nll_abs_error": 3.265216541592508e-08
+        },
+        {
+          "answer_targets": 4,
+          "decisions": 2,
+          "decode_match": true,
+          "id": "ch39-format-dash-ar",
+          "ids_match": true,
+          "min_logit_margin": 1.4291221375629668,
+          "nll_abs_error": 5.051187219606845e-07
+        },
+        {
+          "answer_targets": 4,
+          "decisions": 11,
+          "decode_match": true,
+          "id": "ch39-format-dash-en",
+          "ids_match": true,
+          "min_logit_margin": 0.05266048270789714,
+          "nll_abs_error": 5.345046618643323e-07
+        },
+        {
+          "answer_targets": 2,
+          "decisions": 72,
+          "decode_match": true,
+          "id": "ch39-last-symbol-ar",
+          "ids_match": true,
+          "min_logit_margin": 0.10096979890251401,
+          "nll_abs_error": 3.36774404807727e-07
+        },
+        {
+          "answer_targets": 2,
+          "decisions": 3,
+          "decode_match": true,
+          "id": "ch39-last-symbol-en",
+          "ids_match": true,
+          "min_logit_margin": 0.1294555474427992,
+          "nll_abs_error": 3.896936187075539e-07
+        },
+        {
+          "answer_targets": 2,
+          "decisions": 3,
+          "decode_match": true,
+          "id": "ch39-packet-destination-ar",
+          "ids_match": true,
+          "min_logit_margin": 0.14866060871212428,
+          "nll_abs_error": 2.462653689860872e-07
+        },
+        {
+          "answer_targets": 2,
+          "decisions": 3,
+          "decode_match": true,
+          "id": "ch39-packet-destination-en",
+          "ids_match": true,
+          "min_logit_margin": 0.09185009251237997,
+          "nll_abs_error": 2.0749592088975533e-07
+        },
+        {
+          "answer_targets": 2,
+          "decisions": 2,
+          "decode_match": true,
+          "id": "ch39-remaining-items-ar",
+          "ids_match": true,
+          "min_logit_margin": 1.1360832681677806,
+          "nll_abs_error": 7.402056878547114e-07
+        },
+        {
+          "answer_targets": 2,
+          "decisions": 72,
+          "decode_match": true,
+          "id": "ch39-remaining-items-en",
+          "ids_match": true,
+          "min_logit_margin": 0.003111575861294291,
+          "nll_abs_error": 3.3765936002794206e-07
+        },
+        {
+          "answer_targets": 3,
+          "decisions": 2,
+          "decode_match": true,
+          "id": "ch39-reverse-symbols-ar",
+          "ids_match": true,
+          "min_logit_margin": 0.07861274937565632,
+          "nll_abs_error": 7.050821713150413e-07
+        },
+        {
+          "answer_targets": 3,
+          "decisions": 38,
+          "decode_match": true,
+          "id": "ch39-reverse-symbols-en",
+          "ids_match": true,
+          "min_logit_margin": 0.002422255407149354,
+          "nll_abs_error": 3.133671100385982e-10
+        },
+        {
+          "answer_targets": 3,
+          "decisions": 2,
+          "decode_match": true,
+          "id": "ch39-row-seats-ar",
+          "ids_match": true,
+          "min_logit_margin": 0.7317164805578384,
+          "nll_abs_error": 6.479171101858583e-07
+        },
+        {
+          "answer_targets": 3,
+          "decisions": 72,
+          "decode_match": true,
+          "id": "ch39-row-seats-en",
+          "ids_match": true,
+          "min_logit_margin": 0.008916546760236788,
+          "nll_abs_error": 7.631011662567744e-07
+        },
+        {
+          "answer_targets": 2,
+          "decisions": 2,
+          "decode_match": true,
+          "id": "ch39-split-shares-ar",
+          "ids_match": true,
+          "min_logit_margin": 1.6148243468994554,
+          "nll_abs_error": 1.2138293836727598e-07
+        },
+        {
+          "answer_targets": 2,
+          "decisions": 26,
+          "decode_match": true,
+          "id": "ch39-split-shares-en",
+          "ids_match": true,
+          "min_logit_margin": 0.0026240896407352388,
+          "nll_abs_error": 2.621458179419278e-07
+        },
+        {
+          "answer_targets": 2,
+          "decisions": 3,
+          "decode_match": true,
+          "id": "ch39-weather-city-ar",
+          "ids_match": true,
+          "min_logit_margin": 0.12978449028509065,
+          "nll_abs_error": 1.0358227164886102e-07
+        },
+        {
+          "answer_targets": 2,
+          "decisions": 6,
+          "decode_match": true,
+          "id": "ch39-weather-city-en",
+          "ids_match": true,
+          "min_logit_margin": 0.10317944552613945,
+          "nll_abs_error": 1.1267238670953361e-06
+        }
+      ],
+      "greedy_decisions": 454,
+      "matching_decodes": 24,
+      "matching_sequences": 24,
+      "max_mean_nll_abs_error": 1.1267238670953361e-06,
+      "min_logit_margin": 0.002422255407149354,
+      "records": 24
+    },
+    "dpo": {
+      "answer_targets": 348,
+      "checks": [
+        {
+          "answer_targets": 2,
+          "decisions": 9,
+          "decode_match": true,
+          "id": "ch39-drawer-number-ar",
+          "ids_match": true,
+          "min_logit_margin": 0.39901430337678034,
+          "nll_abs_error": 2.446182829629606e-07
+        },
+        {
+          "answer_targets": 2,
+          "decisions": 8,
+          "decode_match": true,
+          "id": "ch39-drawer-number-en",
+          "ids_match": true,
+          "min_logit_margin": 0.1364558470579671,
+          "nll_abs_error": 5.544295618165052e-07
+        },
+        {
+          "answer_targets": 52,
+          "decisions": 72,
+          "decode_match": true,
+          "id": "ch39-eval-add-negative-ar",
+          "ids_match": true,
+          "min_logit_margin": 0.002937586657694613,
+          "nll_abs_error": 1.4076469234680644e-07
+        },
+        {
+          "answer_targets": 52,
+          "decisions": 60,
+          "decode_match": true,
+          "id": "ch39-eval-add-negative-en",
+          "ids_match": true,
+          "min_logit_margin": 0.0033505472294157457,
+          "nll_abs_error": 7.054142403539743e-08
+        },
+        {
+          "answer_targets": 50,
+          "decisions": 72,
+          "decode_match": true,
+          "id": "ch39-eval-mul-distinct-ar",
+          "ids_match": true,
+          "min_logit_margin": 0.02738218788841351,
+          "nll_abs_error": 1.1885695361257831e-07
+        },
+        {
+          "answer_targets": 50,
+          "decisions": 50,
+          "decode_match": true,
+          "id": "ch39-eval-mul-distinct-en",
+          "ids_match": true,
+          "min_logit_margin": 0.011515016027735747,
+          "nll_abs_error": 2.3617299627076704e-07
+        },
+        {
+          "answer_targets": 50,
+          "decisions": 72,
+          "decode_match": true,
+          "id": "ch39-eval-mul-negative-ar",
+          "ids_match": true,
+          "min_logit_margin": 0.03877664288477156,
+          "nll_abs_error": 1.9847949017659516e-07
+        },
+        {
+          "answer_targets": 50,
+          "decisions": 51,
+          "decode_match": true,
+          "id": "ch39-eval-mul-negative-en",
+          "ids_match": true,
+          "min_logit_margin": 0.03286764260844244,
+          "nll_abs_error": 9.893673658112334e-09
+        },
+        {
+          "answer_targets": 4,
+          "decisions": 6,
+          "decode_match": true,
+          "id": "ch39-format-dash-ar",
+          "ids_match": true,
+          "min_logit_margin": 0.005812682319053852,
+          "nll_abs_error": 6.1755853764111635e-09
+        },
+        {
+          "answer_targets": 4,
+          "decisions": 7,
+          "decode_match": true,
+          "id": "ch39-format-dash-en",
+          "ids_match": true,
+          "min_logit_margin": 0.3870105709334619,
+          "nll_abs_error": 6.715897571396567e-07
+        },
+        {
+          "answer_targets": 2,
+          "decisions": 8,
+          "decode_match": true,
+          "id": "ch39-last-symbol-ar",
+          "ids_match": true,
+          "min_logit_margin": 0.10111695408543442,
+          "nll_abs_error": 4.518791154595192e-07
+        },
+        {
+          "answer_targets": 2,
+          "decisions": 7,
+          "decode_match": true,
+          "id": "ch39-last-symbol-en",
+          "ids_match": true,
+          "min_logit_margin": 0.438529011676672,
+          "nll_abs_error": 1.754585543523035e-07
+        },
+        {
+          "answer_targets": 2,
+          "decisions": 7,
+          "decode_match": true,
+          "id": "ch39-packet-destination-ar",
+          "ids_match": true,
+          "min_logit_margin": 0.5111183658756362,
+          "nll_abs_error": 3.7688852572159703e-07
+        },
+        {
+          "answer_targets": 2,
+          "decisions": 6,
+          "decode_match": true,
+          "id": "ch39-packet-destination-en",
+          "ids_match": true,
+          "min_logit_margin": 0.4666700862337567,
+          "nll_abs_error": 2.2500217982113213e-06
+        },
+        {
+          "answer_targets": 2,
+          "decisions": 9,
+          "decode_match": true,
+          "id": "ch39-remaining-items-ar",
+          "ids_match": true,
+          "min_logit_margin": 0.9935752762353687,
+          "nll_abs_error": 8.351833287179034e-07
+        },
+        {
+          "answer_targets": 2,
+          "decisions": 9,
+          "decode_match": true,
+          "id": "ch39-remaining-items-en",
+          "ids_match": true,
+          "min_logit_margin": 0.20801116103771378,
+          "nll_abs_error": 9.613971734268034e-07
+        },
+        {
+          "answer_targets": 3,
+          "decisions": 7,
+          "decode_match": true,
+          "id": "ch39-reverse-symbols-ar",
+          "ids_match": true,
+          "min_logit_margin": 0.44697940400070024,
+          "nll_abs_error": 1.0763687363635199e-07
+        },
+        {
+          "answer_targets": 3,
+          "decisions": 6,
+          "decode_match": true,
+          "id": "ch39-reverse-symbols-en",
+          "ids_match": true,
+          "min_logit_margin": 0.538828437124518,
+          "nll_abs_error": 8.663908683814725e-07
+        },
+        {
+          "answer_targets": 3,
+          "decisions": 9,
+          "decode_match": true,
+          "id": "ch39-row-seats-ar",
+          "ids_match": true,
+          "min_logit_margin": 0.5773987001805079,
+          "nll_abs_error": 8.114660321467682e-08
+        },
+        {
+          "answer_targets": 3,
+          "decisions": 8,
+          "decode_match": true,
+          "id": "ch39-row-seats-en",
+          "ids_match": true,
+          "min_logit_margin": 0.46824460399433576,
+          "nll_abs_error": 5.373233440408853e-07
+        },
+        {
+          "answer_targets": 2,
+          "decisions": 8,
+          "decode_match": true,
+          "id": "ch39-split-shares-ar",
+          "ids_match": true,
+          "min_logit_margin": 0.37210364313344924,
+          "nll_abs_error": 6.790643540810493e-07
+        },
+        {
+          "answer_targets": 2,
+          "decisions": 24,
+          "decode_match": true,
+          "id": "ch39-split-shares-en",
+          "ids_match": true,
+          "min_logit_margin": 0.1791704342418301,
+          "nll_abs_error": 7.349998267791591e-06
+        },
+        {
+          "answer_targets": 2,
+          "decisions": 5,
+          "decode_match": true,
+          "id": "ch39-weather-city-ar",
+          "ids_match": true,
+          "min_logit_margin": 0.3065956702813031,
+          "nll_abs_error": 1.0090895283809687e-06
+        },
+        {
+          "answer_targets": 2,
+          "decisions": 8,
+          "decode_match": true,
+          "id": "ch39-weather-city-en",
+          "ids_match": true,
+          "min_logit_margin": 0.08192286982863894,
+          "nll_abs_error": 3.422061922719877e-07
+        }
+      ],
+      "greedy_decisions": 528,
+      "matching_decodes": 24,
+      "matching_sequences": 24,
+      "max_mean_nll_abs_error": 7.349998267791591e-06,
+      "min_logit_margin": 0.002937586657694613,
+      "records": 24
+    },
+    "sft": {
+      "answer_targets": 348,
+      "checks": [
+        {
+          "answer_targets": 2,
+          "decisions": 2,
+          "decode_match": true,
+          "id": "ch39-drawer-number-ar",
+          "ids_match": true,
+          "min_logit_margin": 0.4508345235283189,
+          "nll_abs_error": 8.50367902760496e-08
+        },
+        {
+          "answer_targets": 2,
+          "decisions": 2,
+          "decode_match": true,
+          "id": "ch39-drawer-number-en",
+          "ids_match": true,
+          "min_logit_margin": 0.0189507840910208,
+          "nll_abs_error": 8.642321169816114e-08
+        },
+        {
+          "answer_targets": 52,
+          "decisions": 50,
+          "decode_match": true,
+          "id": "ch39-eval-add-negative-ar",
+          "ids_match": true,
+          "min_logit_margin": 0.11153927677463482,
+          "nll_abs_error": 3.765093148366816e-08
+        },
+        {
+          "answer_targets": 52,
+          "decisions": 50,
+          "decode_match": true,
+          "id": "ch39-eval-add-negative-en",
+          "ids_match": true,
+          "min_logit_margin": 0.044959203488939004,
+          "nll_abs_error": 6.490723736263249e-08
+        },
+        {
+          "answer_targets": 50,
+          "decisions": 58,
+          "decode_match": true,
+          "id": "ch39-eval-mul-distinct-ar",
+          "ids_match": true,
+          "min_logit_margin": 0.02495422118911339,
+          "nll_abs_error": 1.4302023387813279e-07
+        },
+        {
+          "answer_targets": 50,
+          "decisions": 37,
+          "decode_match": true,
+          "id": "ch39-eval-mul-distinct-en",
+          "ids_match": true,
+          "min_logit_margin": 0.1523995417502073,
+          "nll_abs_error": 8.675391516277386e-09
+        },
+        {
+          "answer_targets": 50,
+          "decisions": 54,
+          "decode_match": true,
+          "id": "ch39-eval-mul-negative-ar",
+          "ids_match": true,
+          "min_logit_margin": 0.029949200177842528,
+          "nll_abs_error": 3.9519827188527756e-08
+        },
+        {
+          "answer_targets": 50,
+          "decisions": 48,
+          "decode_match": true,
+          "id": "ch39-eval-mul-negative-en",
+          "ids_match": true,
+          "min_logit_margin": 0.0741382633714025,
+          "nll_abs_error": 7.227009324317635e-08
+        },
+        {
+          "answer_targets": 4,
+          "decisions": 1,
+          "decode_match": true,
+          "id": "ch39-format-dash-ar",
+          "ids_match": true,
+          "min_logit_margin": 0.10848430337834314,
+          "nll_abs_error": 1.7881446456868844e-07
+        },
+        {
+          "answer_targets": 4,
+          "decisions": 2,
+          "decode_match": true,
+          "id": "ch39-format-dash-en",
+          "ids_match": true,
+          "min_logit_margin": 0.5208344708915433,
+          "nll_abs_error": 3.0567859354846405e-07
+        },
+        {
+          "answer_targets": 2,
+          "decisions": 2,
+          "decode_match": true,
+          "id": "ch39-last-symbol-ar",
+          "ids_match": true,
+          "min_logit_margin": 0.3062567617795229,
+          "nll_abs_error": 4.024538595714944e-07
+        },
+        {
+          "answer_targets": 2,
+          "decisions": 2,
+          "decode_match": true,
+          "id": "ch39-last-symbol-en",
+          "ids_match": true,
+          "min_logit_margin": 0.34589118583178946,
+          "nll_abs_error": 5.36037992659999e-07
+        },
+        {
+          "answer_targets": 2,
+          "decisions": 2,
+          "decode_match": true,
+          "id": "ch39-packet-destination-ar",
+          "ids_match": true,
+          "min_logit_margin": 0.23235412575145098,
+          "nll_abs_error": 2.979492070842582e-07
+        },
+        {
+          "answer_targets": 2,
+          "decisions": 2,
+          "decode_match": true,
+          "id": "ch39-packet-destination-en",
+          "ids_match": true,
+          "min_logit_margin": 0.07559430398990141,
+          "nll_abs_error": 2.1565871577422513e-07
+        },
+        {
+          "answer_targets": 2,
+          "decisions": 2,
+          "decode_match": true,
+          "id": "ch39-remaining-items-ar",
+          "ids_match": true,
+          "min_logit_margin": 0.40311271369042156,
+          "nll_abs_error": 2.1577074482692638e-06
+        },
+        {
+          "answer_targets": 2,
+          "decisions": 2,
+          "decode_match": true,
+          "id": "ch39-remaining-items-en",
+          "ids_match": true,
+          "min_logit_margin": 0.004998218419471456,
+          "nll_abs_error": 2.347234617339211e-06
+        },
+        {
+          "answer_targets": 3,
+          "decisions": 2,
+          "decode_match": true,
+          "id": "ch39-reverse-symbols-ar",
+          "ids_match": true,
+          "min_logit_margin": 0.21743616603934957,
+          "nll_abs_error": 2.625457620197835e-07
+        },
+        {
+          "answer_targets": 3,
+          "decisions": 2,
+          "decode_match": true,
+          "id": "ch39-reverse-symbols-en",
+          "ids_match": true,
+          "min_logit_margin": 0.4200936213448663,
+          "nll_abs_error": 2.859121934761788e-07
+        },
+        {
+          "answer_targets": 3,
+          "decisions": 3,
+          "decode_match": true,
+          "id": "ch39-row-seats-ar",
+          "ids_match": true,
+          "min_logit_margin": 0.2026460886218131,
+          "nll_abs_error": 1.0036239395105895e-08
+        },
+        {
+          "answer_targets": 3,
+          "decisions": 2,
+          "decode_match": true,
+          "id": "ch39-row-seats-en",
+          "ids_match": true,
+          "min_logit_margin": 0.028509900388722365,
+          "nll_abs_error": 1.4883624297468145e-06
+        },
+        {
+          "answer_targets": 2,
+          "decisions": 3,
+          "decode_match": true,
+          "id": "ch39-split-shares-ar",
+          "ids_match": true,
+          "min_logit_margin": 0.15861973716002709,
+          "nll_abs_error": 6.402255072757157e-07
+        },
+        {
+          "answer_targets": 2,
+          "decisions": 3,
+          "decode_match": true,
+          "id": "ch39-split-shares-en",
+          "ids_match": true,
+          "min_logit_margin": 0.014311768478277642,
+          "nll_abs_error": 2.318733720585442e-07
+        },
+        {
+          "answer_targets": 2,
+          "decisions": 2,
+          "decode_match": true,
+          "id": "ch39-weather-city-ar",
+          "ids_match": true,
+          "min_logit_margin": 0.23991332864500992,
+          "nll_abs_error": 1.0980281848205209e-06
+        },
+        {
+          "answer_targets": 2,
+          "decisions": 3,
+          "decode_match": true,
+          "id": "ch39-weather-city-en",
+          "ids_match": true,
+          "min_logit_margin": 0.13189710823868683,
+          "nll_abs_error": 4.980633150353242e-08
+        }
+      ],
+      "greedy_decisions": 336,
+      "matching_decodes": 24,
+      "matching_sequences": 24,
+      "max_mean_nll_abs_error": 2.347234617339211e-06,
+      "min_logit_margin": 0.004998218419471456,
+      "records": 24
+    }
+  },
+  "status": "PASS"
+}

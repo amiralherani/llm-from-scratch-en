@@ -1,0 +1,335 @@
+{
+  "cases": 36,
+  "chapter": 33,
+  "max_total_variation": "0",
+  "method": "exact Fraction whole-sequence enumeration; history-dependent p/q, EOS, budget, rejection/bonus",
+  "results": [
+    {
+      "budget": 1,
+      "fixture": "equal",
+      "gamma": 1,
+      "speculative_mass": "1",
+      "target_mass": "1",
+      "terminal_sequences": 3,
+      "total_variation": "0"
+    },
+    {
+      "budget": 1,
+      "fixture": "equal",
+      "gamma": 2,
+      "speculative_mass": "1",
+      "target_mass": "1",
+      "terminal_sequences": 3,
+      "total_variation": "0"
+    },
+    {
+      "budget": 1,
+      "fixture": "equal",
+      "gamma": 4,
+      "speculative_mass": "1",
+      "target_mass": "1",
+      "terminal_sequences": 3,
+      "total_variation": "0"
+    },
+    {
+      "budget": 3,
+      "fixture": "equal",
+      "gamma": 1,
+      "speculative_mass": "1",
+      "target_mass": "1",
+      "terminal_sequences": 15,
+      "total_variation": "0"
+    },
+    {
+      "budget": 3,
+      "fixture": "equal",
+      "gamma": 2,
+      "speculative_mass": "1",
+      "target_mass": "1",
+      "terminal_sequences": 15,
+      "total_variation": "0"
+    },
+    {
+      "budget": 3,
+      "fixture": "equal",
+      "gamma": 4,
+      "speculative_mass": "1",
+      "target_mass": "1",
+      "terminal_sequences": 15,
+      "total_variation": "0"
+    },
+    {
+      "budget": 4,
+      "fixture": "equal",
+      "gamma": 1,
+      "speculative_mass": "1",
+      "target_mass": "1",
+      "terminal_sequences": 31,
+      "total_variation": "0"
+    },
+    {
+      "budget": 4,
+      "fixture": "equal",
+      "gamma": 2,
+      "speculative_mass": "1",
+      "target_mass": "1",
+      "terminal_sequences": 31,
+      "total_variation": "0"
+    },
+    {
+      "budget": 4,
+      "fixture": "equal",
+      "gamma": 4,
+      "speculative_mass": "1",
+      "target_mass": "1",
+      "terminal_sequences": 31,
+      "total_variation": "0"
+    },
+    {
+      "budget": 1,
+      "fixture": "overlap",
+      "gamma": 1,
+      "speculative_mass": "1",
+      "target_mass": "1",
+      "terminal_sequences": 3,
+      "total_variation": "0"
+    },
+    {
+      "budget": 1,
+      "fixture": "overlap",
+      "gamma": 2,
+      "speculative_mass": "1",
+      "target_mass": "1",
+      "terminal_sequences": 3,
+      "total_variation": "0"
+    },
+    {
+      "budget": 1,
+      "fixture": "overlap",
+      "gamma": 4,
+      "speculative_mass": "1",
+      "target_mass": "1",
+      "terminal_sequences": 3,
+      "total_variation": "0"
+    },
+    {
+      "budget": 3,
+      "fixture": "overlap",
+      "gamma": 1,
+      "speculative_mass": "1",
+      "target_mass": "1",
+      "terminal_sequences": 15,
+      "total_variation": "0"
+    },
+    {
+      "budget": 3,
+      "fixture": "overlap",
+      "gamma": 2,
+      "speculative_mass": "1",
+      "target_mass": "1",
+      "terminal_sequences": 15,
+      "total_variation": "0"
+    },
+    {
+      "budget": 3,
+      "fixture": "overlap",
+      "gamma": 4,
+      "speculative_mass": "1",
+      "target_mass": "1",
+      "terminal_sequences": 15,
+      "total_variation": "0"
+    },
+    {
+      "budget": 4,
+      "fixture": "overlap",
+      "gamma": 1,
+      "speculative_mass": "1",
+      "target_mass": "1",
+      "terminal_sequences": 31,
+      "total_variation": "0"
+    },
+    {
+      "budget": 4,
+      "fixture": "overlap",
+      "gamma": 2,
+      "speculative_mass": "1",
+      "target_mass": "1",
+      "terminal_sequences": 31,
+      "total_variation": "0"
+    },
+    {
+      "budget": 4,
+      "fixture": "overlap",
+      "gamma": 4,
+      "speculative_mass": "1",
+      "target_mass": "1",
+      "terminal_sequences": 31,
+      "total_variation": "0"
+    },
+    {
+      "budget": 1,
+      "fixture": "disjoint",
+      "gamma": 1,
+      "speculative_mass": "1",
+      "target_mass": "1",
+      "terminal_sequences": 1,
+      "total_variation": "0"
+    },
+    {
+      "budget": 1,
+      "fixture": "disjoint",
+      "gamma": 2,
+      "speculative_mass": "1",
+      "target_mass": "1",
+      "terminal_sequences": 1,
+      "total_variation": "0"
+    },
+    {
+      "budget": 1,
+      "fixture": "disjoint",
+      "gamma": 4,
+      "speculative_mass": "1",
+      "target_mass": "1",
+      "terminal_sequences": 1,
+      "total_variation": "0"
+    },
+    {
+      "budget": 3,
+      "fixture": "disjoint",
+      "gamma": 1,
+      "speculative_mass": "1",
+      "target_mass": "1",
+      "terminal_sequences": 1,
+      "total_variation": "0"
+    },
+    {
+      "budget": 3,
+      "fixture": "disjoint",
+      "gamma": 2,
+      "speculative_mass": "1",
+      "target_mass": "1",
+      "terminal_sequences": 1,
+      "total_variation": "0"
+    },
+    {
+      "budget": 3,
+      "fixture": "disjoint",
+      "gamma": 4,
+      "speculative_mass": "1",
+      "target_mass": "1",
+      "terminal_sequences": 1,
+      "total_variation": "0"
+    },
+    {
+      "budget": 4,
+      "fixture": "disjoint",
+      "gamma": 1,
+      "speculative_mass": "1",
+      "target_mass": "1",
+      "terminal_sequences": 1,
+      "total_variation": "0"
+    },
+    {
+      "budget": 4,
+      "fixture": "disjoint",
+      "gamma": 2,
+      "speculative_mass": "1",
+      "target_mass": "1",
+      "terminal_sequences": 1,
+      "total_variation": "0"
+    },
+    {
+      "budget": 4,
+      "fixture": "disjoint",
+      "gamma": 4,
+      "speculative_mass": "1",
+      "target_mass": "1",
+      "terminal_sequences": 1,
+      "total_variation": "0"
+    },
+    {
+      "budget": 1,
+      "fixture": "draft_eos_bias",
+      "gamma": 1,
+      "speculative_mass": "1",
+      "target_mass": "1",
+      "terminal_sequences": 3,
+      "total_variation": "0"
+    },
+    {
+      "budget": 1,
+      "fixture": "draft_eos_bias",
+      "gamma": 2,
+      "speculative_mass": "1",
+      "target_mass": "1",
+      "terminal_sequences": 3,
+      "total_variation": "0"
+    },
+    {
+      "budget": 1,
+      "fixture": "draft_eos_bias",
+      "gamma": 4,
+      "speculative_mass": "1",
+      "target_mass": "1",
+      "terminal_sequences": 3,
+      "total_variation": "0"
+    },
+    {
+      "budget": 3,
+      "fixture": "draft_eos_bias",
+      "gamma": 1,
+      "speculative_mass": "1",
+      "target_mass": "1",
+      "terminal_sequences": 15,
+      "total_variation": "0"
+    },
+    {
+      "budget": 3,
+      "fixture": "draft_eos_bias",
+      "gamma": 2,
+      "speculative_mass": "1",
+      "target_mass": "1",
+      "terminal_sequences": 15,
+      "total_variation": "0"
+    },
+    {
+      "budget": 3,
+      "fixture": "draft_eos_bias",
+      "gamma": 4,
+      "speculative_mass": "1",
+      "target_mass": "1",
+      "terminal_sequences": 15,
+      "total_variation": "0"
+    },
+    {
+      "budget": 4,
+      "fixture": "draft_eos_bias",
+      "gamma": 1,
+      "speculative_mass": "1",
+      "target_mass": "1",
+      "terminal_sequences": 31,
+      "total_variation": "0"
+    },
+    {
+      "budget": 4,
+      "fixture": "draft_eos_bias",
+      "gamma": 2,
+      "speculative_mass": "1",
+      "target_mass": "1",
+      "terminal_sequences": 31,
+      "total_variation": "0"
+    },
+    {
+      "budget": 4,
+      "fixture": "draft_eos_bias",
+      "gamma": 4,
+      "speculative_mass": "1",
+      "target_mass": "1",
+      "terminal_sequences": 31,
+      "total_variation": "0"
+    }
+  ],
+  "scope": "Mathematical rational fixtures, not empirical LLM sampling or FP32 numerical equality.",
+  "status": "PASS",
+  "total_terminal_sequence_comparisons": 450
+}

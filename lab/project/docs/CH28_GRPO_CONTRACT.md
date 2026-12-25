@@ -1,0 +1,12 @@
+# The CH28 contract: GRPO v0.5.0
+- The protocol is pinned in configs/training/ch28.json before the experiment, with every reference's fingerprints checked.
+- 24 train tasks from CH27 only, for the bootstrap/GRPO; 8 val for the fixed descriptive evaluation; and 8 test for schema/hash only, without tokenizing, forward or scoring.
+- The control: the real zero-reward SFT/CH27 groups; no change to the rewards or correction of the answers.
+- The SFT bootstrap is a declared extra, train-only with a fixed end; its gain is not attributed to GRPO.
+- G=4 and temperature=1, no top-k, BOS/PAD forbidden, EOS a real action or a cut-off. One question per group, with traceable seeds.
+- The action mask links an action to the position of the previous prediction. An independent old snapshot for each round, and a frozen bootstrap ref. No gradients to them or to the rewards. Probabilities and the loss in FP64, parameters in FP32.
+- A clipped loss and a sampled KL, the mean over each completion, then over the mixed groups only; uniform batches are skipped completely before the optimizer or the schedule, despite AdamW and KL.
+- The evaluation has fixed seeds and is separate; no tuning on val, and no test before CH29.
+- A weights-only CH21 checkpoint with an independent GRPOBinding contract. No resuming and no pickle. The soundness and lineage of the weights prove no inference or generalization ability.
+- Internally, attempt increases even on a skip; successful increases only after a real update. A numeric failure in well-shaped values is told apart from a contract/shape error.
+- The exact match on the given CPU/PyTorch does not generalize to other machines or versions.

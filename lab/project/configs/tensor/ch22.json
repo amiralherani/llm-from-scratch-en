@@ -1,0 +1,48 @@
+{
+  "chapter": 22,
+  "format": "arabic_llm.ch22_pretrain_experiment",
+  "version": 1,
+  "profile": "configs/model/tiny_frozen.json",
+  "device": "cpu",
+  "backend": "sdpa_math",
+  "precision": "fp32",
+  "threads": 1,
+  "seeds": [2026, 2027],
+  "data_order_seed": 2026,
+  "epochs": 5,
+  "batching": {
+    "context_length": 128,
+    "chunk_length": 64,
+    "pack": true,
+    "max_slots": 512,
+    "max_batch_size": 8,
+    "num_workers": 0
+  },
+  "accumulation_steps": 4,
+  "max_grad_norm": 0.5,
+  "optimizer": {
+    "warmup_steps": 4,
+    "betas": [0.9, 0.999],
+    "eps": 1e-08,
+    "weight_decay": 0.01
+  },
+  "arms": {
+    "lr_low": {"peak_lr": 0.001, "min_lr": 0.0001},
+    "lr_high": {"peak_lr": 0.003, "min_lr": 0.0003}
+  },
+  "diagnosis": {"min_delta": 0.01, "patience": 2},
+  "representative": {"seed": 2026, "arm": "lr_high"},
+  "generation": {
+    "prompts": {"ar": "الذكاء الاصطناعي", "en": "Machine learning"},
+    "max_new_tokens": 16,
+    "sampling": {"temperature": 0.8, "top_k": 32, "seed": 202622}
+  },
+  "policies": {
+    "comparison": "Four scratch FP32 CPU runs: two paired seeds crossed with two peak LRs. Within a seed use identical initial parameters; all runs use the same fixed train order and training budget. Seeds vary initialization only.",
+    "budget": "Five complete epochs, including every short tail window. Fixed budgets, no early stopping, no checkpoint selection by validation; skipped windows are consumed and not retried.",
+    "evaluation": "Fixed non-shuffled train/val loaders; evaluate epoch zero and each complete epoch. Online loss is not the final-weight train loss. Test is not encoded or scored.",
+    "checkpoint": "Final weights of predeclared seed 2026 / lr_high run; no data-dependent selection. Full CH21 training checkpoint with terminal cursor and run-specific binding.",
+    "generation": "One predeclared run; before and after training, two fixed prompts with greedy and locally seeded top-k sampling. No language-quality claim.",
+    "scope": "Small authored bilingual corpus and tiny model. Paired descriptive outcomes only, no p-values, no universal LR recommendation."
+  }
+}

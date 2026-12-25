@@ -1,0 +1,89 @@
+{
+  "authoring": "original authored educational demonstrations; no examples copied from or developed using CH02/CH23 test content",
+  "context_budget": 128,
+  "files": {
+    "test": {
+      "fingerprint": "c274eed525f2ebda9f37fc3d106b4acbf5e590b8d35090b9b20d2589ecb1f7b1",
+      "path": "data/ch24/test.jsonl",
+      "sha256": "bc328718a4564680dccbc66e556f0fe6a4332a4fec9ef7cdab8ab1a0fd17ca2e"
+    },
+    "train": {
+      "fingerprint": "240946a2fa84b7ac82560f7596bbe72e348fe387f6884e54516487138977fa0f",
+      "path": "data/ch24/train.jsonl",
+      "sha256": "6c7aafb6548fefa13b6af82c0c7e6fa8ec36a7f31306be7bafcf3726c0f0cd38"
+    },
+    "val": {
+      "fingerprint": "ac1ea5f83662a490785f1cefa320b9ad173d44adbc721b4030f091fbc7837f02",
+      "path": "data/ch24/val.jsonl",
+      "sha256": "ccdeac5289d9f76bdecd8195a538ac3c7514fda8ad0f772c9bc85dad48bca73d"
+    }
+  },
+  "format": "arabic_llm.instruction_data",
+  "policy": "explicit frozen group assignments; one Arabic and one English record per group; records ordered by group then language; no random split",
+  "split_ratio_percent": {
+    "test": 15,
+    "train": 70,
+    "val": 15
+  },
+  "tokenizer_sha256": "0da3c56f7b1f6990a00a3b5a0eb016caaca6052ccf47f273b4f6a087be7308a1",
+  "validation": {
+    "cross_split_group_overlap": 0,
+    "cross_split_normalized_user_overlap": 0,
+    "exact_conversation_overlap": 0,
+    "group_assignments": {
+      "ch24-g01-add-small": "train",
+      "ch24-g02-subtract-small": "train",
+      "ch24-g03-even-number": "train",
+      "ch24-g04-sort-numbers": "train",
+      "ch24-g05-antonym": "train",
+      "ch24-g06-reverse-symbols": "train",
+      "ch24-g07-list-count": "train",
+      "ch24-g08-translate-word": "train",
+      "ch24-g09-unit-conversion": "train",
+      "ch24-g10-triangle-definition": "train",
+      "ch24-g11-number-comparison": "train",
+      "ch24-g12-system-format": "train",
+      "ch24-g13-followup-apples": "train",
+      "ch24-g14-followup-color": "train",
+      "ch24-g15-add-unseen": "val",
+      "ch24-g16-reverse-sort": "val",
+      "ch24-g17-followup-books": "val",
+      "ch24-g18-multiply-unseen": "test",
+      "ch24-g19-classification": "test",
+      "ch24-g20-followup-name": "test"
+    },
+    "groups": 20,
+    "pretrain_corpus_sha256": "1a40039e1a063ccf1f7004a06e668cfb1def90c87551f24c2d5c14368024fccb",
+    "pretrain_metadata_checked": true,
+    "records": 40,
+    "splits": {
+      "test": {
+        "groups": 3,
+        "languages": {
+          "ar": 3,
+          "en": 3
+        },
+        "records": 6
+      },
+      "train": {
+        "groups": 14,
+        "languages": {
+          "ar": 14,
+          "en": 14
+        },
+        "records": 28
+      },
+      "val": {
+        "groups": 3,
+        "languages": {
+          "ar": 3,
+          "en": 3
+        },
+        "records": 6
+      }
+    },
+    "unique_exact_conversations": 40,
+    "unique_normalized_user_requests": 48
+  },
+  "version": 1
+}

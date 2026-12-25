@@ -1,0 +1,40 @@
+{
+  "artifact_sha256": {
+    "ch34_benchmark.json": "fa7ca4c1fc7cd0b51dc80ff20ff3bfdb950ea032ad8f3729587ad5cc0e43476d",
+    "ch34_full_prefix_oracle.json": "db428a709c6c168cdd8e4fcf37ede6590d3cc20d5c08bf7ec556ea2999f5ceb9",
+    "ch34_independent_audit.json": "f5b8253d0453b54149b130c1008aa6235dff5726f97d4807bdc0c2b3250cb032",
+    "ch34_report.json": "4c833ba840e4e1a3160d17b7b1b8dd54dceb4ced2bf3bec45ba39cdaf21bd77d",
+    "ch34_summary.csv": "53dbcfe8dc7aca27f85bae3864c4daa9c8646b6ff874c7cb19f88788dcec0295",
+    "ch34_task_runs.jsonl": "e4e188b8fd6e3ca1d184a192ea69c69c5684e87e3a73667e7a9c0e7dbd6fa3a3",
+    "ch34_text_runs.jsonl": "6066ae2666b5ce00831e43d35c17ccac84a8fa231af2478bdc1096bdecedbeb4"
+  },
+  "benchmark_signature_parity": "PASS",
+  "book_sanity_examples": "3/3 PASS",
+  "chapter": 34,
+  "data_freeze_before_predictions": true,
+  "date": "2026-12-23",
+  "engineering_status": "PASS",
+  "full_prefix_oracle": "PASS",
+  "historical_test_forwards": 0,
+  "independent_audit": "PASS",
+  "max_token_nll_abs_error": 2.163715784320175e-06,
+  "model_updates": 0,
+  "oracle_greedy_decisions": 247,
+  "oracle_nll_targets": 3294,
+  "previous_manifest_verified": 802,
+  "quality_qualification": "Tiny synthetic heldout; 0 correct does not establish general failure beyond these tasks. No model selection.",
+  "quality_status": "0_of_144_correct_no_selection",
+  "replay_byte_identical": [
+    "ch34_report.json",
+    "ch34_task_runs.jsonl",
+    "ch34_text_runs.jsonl",
+    "ch34_summary.csv"
+  ],
+  "unit_tests": {
+    "new": 80,
+    "passed": 1581,
+    "skip_reason": "CUDA unavailable",
+    "skipped": 1,
+    "total": 1582
+  }
+}

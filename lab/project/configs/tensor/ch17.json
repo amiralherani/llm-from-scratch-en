@@ -1,0 +1,83 @@
+{
+  "format": "arabic_llm.efficient_attention_experiment",
+  "version": 1,
+  "chapter": "CH17",
+  "seed": 2026,
+  "device": "cpu",
+  "torch_threads": 1,
+  "backends": [
+    "reference",
+    "sdpa_math",
+    "sdpa_auto",
+    "online"
+  ],
+  "lengths": [
+    32,
+    128,
+    512,
+    1024
+  ],
+  "attention_shape": {
+    "batch": 1,
+    "query_heads": 6,
+    "kv_heads": 2,
+    "head_dim": 64
+  },
+  "block_size": 64,
+  "masked_probe_shape": {
+    "batch": 2,
+    "query_heads": 6,
+    "kv_heads": 2,
+    "head_dim": 16,
+    "value_dim": 12,
+    "length": 33,
+    "block_size": 8
+  },
+  "attention_tolerances": {
+    "float32": {
+      "atol": 1e-05,
+      "rtol": 5e-05
+    },
+    "float64": {
+      "atol": 1e-11,
+      "rtol": 1e-10
+    }
+  },
+  "model_profile": "configs/model/tiny_frozen.json",
+  "model_profile_sha256": "6cf47ef05c427b2a49ad6734b1f523b30ae035d49e818bfae6d977903a93597c",
+  "tokenizer_sha256": "0da3c56f7b1f6990a00a3b5a0eb016caaca6052ccf47f273b4f6a087be7308a1",
+  "model_batch_size": 4,
+  "model_dtype": "float64",
+  "model_tolerance": {
+    "atol": 1e-10,
+    "rtol": 1e-09
+  },
+  "optimizer": {
+    "learning_rate": 0.001,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "weight_decay": 0.01
+  },
+  "benchmark": {
+    "warmups_per_method": 2,
+    "repeats_per_method": 7,
+    "order_seed": 17017,
+    "mode": "inference CPU, all tokens valid, functional attention only, includes validation and repeat-KV"
+  },
+  "scope": "CPU fp32 correctness at all synthetic lengths; masked fp32/fp64; real fp64 batch forward/backward and one AdamW diagnostic per backend; no checkpoint, no test scoring, no GPU profiling",
+  "reference_full_context_probe": {
+    "profile": "configs/model/reference_frozen.json",
+    "sha256": "2253d87f271ebb2b891de5ca0f5e552835d5c8cf931449962964cc8c11186c26",
+    "dtype": "float32",
+    "tolerance": {
+      "atol": 2e-05,
+      "rtol": 0.0001
+    },
+    "backend": "sdpa_auto",
+    "length": 1024,
+    "expected_parameters": 12884352
+  }
+}

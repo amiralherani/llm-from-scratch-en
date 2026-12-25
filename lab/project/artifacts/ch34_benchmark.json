@@ -1,0 +1,178 @@
+{
+  "chapter": 34,
+  "config_sha256": "0c1a4a9ec89dec18fccec2f86a1017be895825ff257a215f9692d47640b30689",
+  "environment": {
+    "cpu": "AMD EPYC 9V45 96-Core Processor",
+    "device": "cpu",
+    "dtype": "float32",
+    "python": "3.12.16",
+    "threads": 1,
+    "torch": "2.5.1+cpu"
+  },
+  "limitations": [
+    "Shared host; times not deterministic.",
+    "Identical prompts but potentially different lengths; no causal kernel speedup claim.",
+    "Dequantized INT8/INT4 execute FP32. KV bytes exclude allocator, weights, intermediates.",
+    "No GPU/serving benchmark; no quality scores or selection."
+  ],
+  "manifest_sha256": "f94df17084965390805de6868a810853a9bf8c507620348dcc059ce48e6745e9",
+  "methods": {
+    "base": {
+      "duration_ms_samples": [
+        89.791928,
+        99.241056,
+        88.208348,
+        93.806779,
+        90.954827,
+        105.787852,
+        118.954861,
+        108.495321,
+        118.387276
+      ],
+      "forward_calls": 21,
+      "forward_token_positions": 470,
+      "generated_tokens": 21,
+      "max_ms": 118.954861,
+      "median_ms": 99.241056,
+      "min_ms": 88.208348,
+      "peak_stored_kv_bytes": 43520,
+      "runtime_parameter_bytes": 591104,
+      "signature_sha256": "5404c6f6ab859eb0ebdc7863b1ea8332c6b2ac4adf90df66a8b919fe5340cca8",
+      "tokens_per_second_at_median": 211.60597081917388
+    },
+    "dpo": {
+      "duration_ms_samples": [
+        57.54525,
+        60.55424,
+        64.946335,
+        66.072646,
+        76.732534,
+        63.784459,
+        86.699658,
+        59.848012,
+        84.992855
+      ],
+      "forward_calls": 10,
+      "forward_token_positions": 459,
+      "generated_tokens": 10,
+      "max_ms": 86.699658,
+      "median_ms": 64.946335,
+      "min_ms": 57.54525,
+      "peak_stored_kv_bytes": 41984,
+      "runtime_parameter_bytes": 591104,
+      "signature_sha256": "0d7119e69e103e7b25229f66658123328999b1d4a71ebfd0eed8cbe64a009016",
+      "tokens_per_second_at_median": 153.9732765520949
+    },
+    "grpo": {
+      "duration_ms_samples": [
+        51.784245,
+        46.089473,
+        48.01474,
+        44.012986,
+        68.12398,
+        40.559012,
+        61.690395,
+        54.741025,
+        59.092054
+      ],
+      "forward_calls": 6,
+      "forward_token_positions": 455,
+      "generated_tokens": 6,
+      "max_ms": 68.12398,
+      "median_ms": 51.784245,
+      "min_ms": 40.559012,
+      "peak_stored_kv_bytes": 41472,
+      "runtime_parameter_bytes": 591104,
+      "signature_sha256": "ee9b5c5d355abc88c5b28d3d6035d7a6b7d3e1d1fb5595876693e735bb8dc6cb",
+      "tokens_per_second_at_median": 115.86535634535176
+    },
+    "int4": {
+      "duration_ms_samples": [
+        57.294574,
+        54.461356,
+        59.81514,
+        53.083433,
+        54.329999,
+        49.918725,
+        61.624788,
+        45.22109,
+        51.863732
+      ],
+      "forward_calls": 6,
+      "forward_token_positions": 455,
+      "generated_tokens": 6,
+      "max_ms": 61.624788,
+      "median_ms": 54.329999,
+      "min_ms": 45.22109,
+      "peak_stored_kv_bytes": 41472,
+      "runtime_parameter_bytes": 591104,
+      "signature_sha256": "ee9b5c5d355abc88c5b28d3d6035d7a6b7d3e1d1fb5595876693e735bb8dc6cb",
+      "tokens_per_second_at_median": 110.43622511386388
+    },
+    "int8": {
+      "duration_ms_samples": [
+        45.038952,
+        44.934132,
+        40.186312,
+        47.734171,
+        55.102165,
+        43.618026,
+        74.162664,
+        57.03046,
+        56.697809
+      ],
+      "forward_calls": 6,
+      "forward_token_positions": 455,
+      "generated_tokens": 6,
+      "max_ms": 74.162664,
+      "median_ms": 47.734171,
+      "min_ms": 40.186312,
+      "peak_stored_kv_bytes": 41472,
+      "runtime_parameter_bytes": 591104,
+      "signature_sha256": "ee9b5c5d355abc88c5b28d3d6035d7a6b7d3e1d1fb5595876693e735bb8dc6cb",
+      "tokens_per_second_at_median": 125.69611819591461
+    },
+    "sft": {
+      "duration_ms_samples": [
+        66.667352,
+        55.641425,
+        65.919433,
+        62.822163,
+        69.160596,
+        75.864339,
+        115.938082,
+        67.516239,
+        86.569807
+      ],
+      "forward_calls": 11,
+      "forward_token_positions": 460,
+      "generated_tokens": 11,
+      "max_ms": 115.938082,
+      "median_ms": 67.516239,
+      "min_ms": 55.641425,
+      "peak_stored_kv_bytes": 41984,
+      "runtime_parameter_bytes": 591104,
+      "signature_sha256": "ee5a744552ddf183a74725e63ab1c4898d3dce2a9783a690fe3c2a4c3343fe61",
+      "tokens_per_second_at_median": 162.9237671251208
+    }
+  },
+  "protocol": {
+    "clock": "perf_counter_ns",
+    "includes": "chat encoding, fresh KV, generation and decode",
+    "loading_excluded": true,
+    "repeats": 9,
+    "requests_per_batch": 6,
+    "rotating_order": true,
+    "warmups_excluded": 3
+  },
+  "request_ids": [
+    "ch34-task-01-ar",
+    "ch34-task-01-en",
+    "ch34-task-05-ar",
+    "ch34-task-05-en",
+    "ch34-task-09-ar",
+    "ch34-task-09-en"
+  ],
+  "selection": "min group_id per category, both languages; fixed before inference",
+  "status": "PASS"
+}

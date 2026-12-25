@@ -1,0 +1,354 @@
+{
+  "chapter": 18,
+  "expected_counts": {
+    "test": 1467,
+    "train": 11522,
+    "val": 1452
+  },
+  "ledger_cases": 30,
+  "ledgers": [
+    {
+      "batches": 58,
+      "chunk": 64,
+      "context": 64,
+      "digest": "830a93d6c965520d58bd57b77bb8906f7aac56faf6b9604f377cf0d01bc08787",
+      "packed": false,
+      "rows": 232,
+      "slots": 14752,
+      "split": "train",
+      "targets": 11522
+    },
+    {
+      "batches": 58,
+      "chunk": 64,
+      "context": 64,
+      "digest": "830a93d6c965520d58bd57b77bb8906f7aac56faf6b9604f377cf0d01bc08787",
+      "packed": true,
+      "rows": 232,
+      "slots": 14752,
+      "split": "train",
+      "targets": 11522
+    },
+    {
+      "batches": 58,
+      "chunk": 64,
+      "context": 128,
+      "digest": "830a93d6c965520d58bd57b77bb8906f7aac56faf6b9604f377cf0d01bc08787",
+      "packed": false,
+      "rows": 232,
+      "slots": 14752,
+      "split": "train",
+      "targets": 11522
+    },
+    {
+      "batches": 29,
+      "chunk": 64,
+      "context": 128,
+      "digest": "830a93d6c965520d58bd57b77bb8906f7aac56faf6b9604f377cf0d01bc08787",
+      "packed": true,
+      "rows": 116,
+      "slots": 12552,
+      "split": "train",
+      "targets": 11522
+    },
+    {
+      "batches": 105,
+      "chunk": 32,
+      "context": 128,
+      "digest": "830a93d6c965520d58bd57b77bb8906f7aac56faf6b9604f377cf0d01bc08787",
+      "packed": false,
+      "rows": 417,
+      "slots": 13344,
+      "split": "train",
+      "targets": 11522
+    },
+    {
+      "batches": 26,
+      "chunk": 32,
+      "context": 128,
+      "digest": "830a93d6c965520d58bd57b77bb8906f7aac56faf6b9604f377cf0d01bc08787",
+      "packed": true,
+      "rows": 104,
+      "slots": 12548,
+      "split": "train",
+      "targets": 11522
+    },
+    {
+      "batches": 29,
+      "chunk": 128,
+      "context": 128,
+      "digest": "830a93d6c965520d58bd57b77bb8906f7aac56faf6b9604f377cf0d01bc08787",
+      "packed": false,
+      "rows": 116,
+      "slots": 12552,
+      "split": "train",
+      "targets": 11522
+    },
+    {
+      "batches": 29,
+      "chunk": 128,
+      "context": 128,
+      "digest": "830a93d6c965520d58bd57b77bb8906f7aac56faf6b9604f377cf0d01bc08787",
+      "packed": true,
+      "rows": 116,
+      "slots": 12552,
+      "split": "train",
+      "targets": 11522
+    },
+    {
+      "batches": 29,
+      "chunk": 256,
+      "context": 256,
+      "digest": "830a93d6c965520d58bd57b77bb8906f7aac56faf6b9604f377cf0d01bc08787",
+      "packed": false,
+      "rows": 116,
+      "slots": 12552,
+      "split": "train",
+      "targets": 11522
+    },
+    {
+      "batches": 29,
+      "chunk": 256,
+      "context": 256,
+      "digest": "830a93d6c965520d58bd57b77bb8906f7aac56faf6b9604f377cf0d01bc08787",
+      "packed": true,
+      "rows": 58,
+      "slots": 11906,
+      "split": "train",
+      "targets": 11522
+    },
+    {
+      "batches": 7,
+      "chunk": 64,
+      "context": 64,
+      "digest": "91f3dfa9fce06d09cb8742bd23d1064f7b13d9b4344feea694642b1501722820",
+      "packed": false,
+      "rows": 28,
+      "slots": 1740,
+      "split": "val",
+      "targets": 1452
+    },
+    {
+      "batches": 7,
+      "chunk": 64,
+      "context": 64,
+      "digest": "91f3dfa9fce06d09cb8742bd23d1064f7b13d9b4344feea694642b1501722820",
+      "packed": true,
+      "rows": 28,
+      "slots": 1740,
+      "split": "val",
+      "targets": 1452
+    },
+    {
+      "batches": 7,
+      "chunk": 64,
+      "context": 128,
+      "digest": "91f3dfa9fce06d09cb8742bd23d1064f7b13d9b4344feea694642b1501722820",
+      "packed": false,
+      "rows": 28,
+      "slots": 1740,
+      "split": "val",
+      "targets": 1452
+    },
+    {
+      "batches": 4,
+      "chunk": 64,
+      "context": 128,
+      "digest": "91f3dfa9fce06d09cb8742bd23d1064f7b13d9b4344feea694642b1501722820",
+      "packed": true,
+      "rows": 14,
+      "slots": 1546,
+      "split": "val",
+      "targets": 1452
+    },
+    {
+      "batches": 14,
+      "chunk": 32,
+      "context": 128,
+      "digest": "91f3dfa9fce06d09cb8742bd23d1064f7b13d9b4344feea694642b1501722820",
+      "packed": false,
+      "rows": 54,
+      "slots": 1728,
+      "split": "val",
+      "targets": 1452
+    },
+    {
+      "batches": 4,
+      "chunk": 32,
+      "context": 128,
+      "digest": "91f3dfa9fce06d09cb8742bd23d1064f7b13d9b4344feea694642b1501722820",
+      "packed": true,
+      "rows": 14,
+      "slots": 1628,
+      "split": "val",
+      "targets": 1452
+    },
+    {
+      "batches": 4,
+      "chunk": 128,
+      "context": 128,
+      "digest": "91f3dfa9fce06d09cb8742bd23d1064f7b13d9b4344feea694642b1501722820",
+      "packed": false,
+      "rows": 14,
+      "slots": 1546,
+      "split": "val",
+      "targets": 1452
+    },
+    {
+      "batches": 4,
+      "chunk": 128,
+      "context": 128,
+      "digest": "91f3dfa9fce06d09cb8742bd23d1064f7b13d9b4344feea694642b1501722820",
+      "packed": true,
+      "rows": 14,
+      "slots": 1546,
+      "split": "val",
+      "targets": 1452
+    },
+    {
+      "batches": 4,
+      "chunk": 256,
+      "context": 256,
+      "digest": "91f3dfa9fce06d09cb8742bd23d1064f7b13d9b4344feea694642b1501722820",
+      "packed": false,
+      "rows": 14,
+      "slots": 1546,
+      "split": "val",
+      "targets": 1452
+    },
+    {
+      "batches": 4,
+      "chunk": 256,
+      "context": 256,
+      "digest": "91f3dfa9fce06d09cb8742bd23d1064f7b13d9b4344feea694642b1501722820",
+      "packed": true,
+      "rows": 7,
+      "slots": 1462,
+      "split": "val",
+      "targets": 1452
+    },
+    {
+      "batches": 7,
+      "chunk": 64,
+      "context": 64,
+      "digest": "903648c8ccc2d0805e9e75d0b2c127c72149104deb66c780f61c21c49ad01a8e",
+      "packed": false,
+      "rows": 28,
+      "slots": 1744,
+      "split": "test",
+      "targets": 1467
+    },
+    {
+      "batches": 7,
+      "chunk": 64,
+      "context": 64,
+      "digest": "903648c8ccc2d0805e9e75d0b2c127c72149104deb66c780f61c21c49ad01a8e",
+      "packed": true,
+      "rows": 28,
+      "slots": 1744,
+      "split": "test",
+      "targets": 1467
+    },
+    {
+      "batches": 7,
+      "chunk": 64,
+      "context": 128,
+      "digest": "903648c8ccc2d0805e9e75d0b2c127c72149104deb66c780f61c21c49ad01a8e",
+      "packed": false,
+      "rows": 28,
+      "slots": 1744,
+      "split": "test",
+      "targets": 1467
+    },
+    {
+      "batches": 4,
+      "chunk": 64,
+      "context": 128,
+      "digest": "903648c8ccc2d0805e9e75d0b2c127c72149104deb66c780f61c21c49ad01a8e",
+      "packed": true,
+      "rows": 14,
+      "slots": 1656,
+      "split": "test",
+      "targets": 1467
+    },
+    {
+      "batches": 14,
+      "chunk": 32,
+      "context": 128,
+      "digest": "903648c8ccc2d0805e9e75d0b2c127c72149104deb66c780f61c21c49ad01a8e",
+      "packed": false,
+      "rows": 53,
+      "slots": 1696,
+      "split": "test",
+      "targets": 1467
+    },
+    {
+      "batches": 4,
+      "chunk": 32,
+      "context": 128,
+      "digest": "903648c8ccc2d0805e9e75d0b2c127c72149104deb66c780f61c21c49ad01a8e",
+      "packed": true,
+      "rows": 13,
+      "slots": 1616,
+      "split": "test",
+      "targets": 1467
+    },
+    {
+      "batches": 4,
+      "chunk": 128,
+      "context": 128,
+      "digest": "903648c8ccc2d0805e9e75d0b2c127c72149104deb66c780f61c21c49ad01a8e",
+      "packed": false,
+      "rows": 14,
+      "slots": 1656,
+      "split": "test",
+      "targets": 1467
+    },
+    {
+      "batches": 4,
+      "chunk": 128,
+      "context": 128,
+      "digest": "903648c8ccc2d0805e9e75d0b2c127c72149104deb66c780f61c21c49ad01a8e",
+      "packed": true,
+      "rows": 14,
+      "slots": 1656,
+      "split": "test",
+      "targets": 1467
+    },
+    {
+      "batches": 4,
+      "chunk": 256,
+      "context": 256,
+      "digest": "903648c8ccc2d0805e9e75d0b2c127c72149104deb66c780f61c21c49ad01a8e",
+      "packed": false,
+      "rows": 14,
+      "slots": 1656,
+      "split": "test",
+      "targets": 1467
+    },
+    {
+      "batches": 4,
+      "chunk": 256,
+      "context": 256,
+      "digest": "903648c8ccc2d0805e9e75d0b2c127c72149104deb66c780f61c21c49ad01a8e",
+      "packed": true,
+      "rows": 7,
+      "slots": 1506,
+      "split": "test",
+      "targets": 1467
+    }
+  ],
+  "masks": {
+    "allowed_connections": 19,
+    "checked_connections": 98,
+    "shape": [
+      2,
+      1,
+      7,
+      7
+    ],
+    "status": "PASS"
+  },
+  "scope": "No model evaluation of test; test structural target provenance audit only.",
+  "status": "PASS"
+}

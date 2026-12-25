@@ -1,0 +1,82 @@
+{
+  "full_architectural_context_comparison": [
+    {
+      "adam_moments_bytes_fp32": 125881344,
+      "batch_size": 1,
+      "embedding_parameters": 3145728,
+      "gradients_bytes_fp32": 62940672,
+      "kv_bytes_per_position_fp32": 8192,
+      "logits_bytes_fp32": 33554432,
+      "max_stored_kv_bytes_fp32": 8388608,
+      "minimum_parameter_state_bytes_fp32": 251762688,
+      "one_attention_score_tensor_bytes_fp32": 25165824,
+      "per_layer_parameters": 1573632,
+      "profile": "reference",
+      "sequence_length": 1024,
+      "target_positions_per_batch_upper_bound": 1024,
+      "unique_parameters": 15735168,
+      "weight_bytes_fp32": 62940672
+    },
+    {
+      "adam_moments_bytes_fp32": 7349248,
+      "batch_size": 1,
+      "embedding_parameters": 131072,
+      "gradients_bytes_fp32": 3674624,
+      "kv_bytes_per_position_fp32": 2048,
+      "logits_bytes_fp32": 1048576,
+      "max_stored_kv_bytes_fp32": 524288,
+      "minimum_parameter_state_bytes_fp32": 14698496,
+      "one_attention_score_tensor_bytes_fp32": 1048576,
+      "per_layer_parameters": 196864,
+      "profile": "ch38_practical_cpu",
+      "sequence_length": 256,
+      "target_positions_per_batch_upper_bound": 256,
+      "unique_parameters": 918656,
+      "weight_bytes_fp32": 3674624
+    }
+  ],
+  "limitations": [
+    "excludes activations, optimizer counters, masks, temporary buffers, allocator overhead",
+    "one attention score tensor, not attention memory peak",
+    "KV is stored tensor content for a single sequence, not process RSS",
+    "context limit is architectural, not measured long-context quality"
+  ],
+  "reference_status": "design_only_not_trained",
+  "same_batch_comparison": [
+    {
+      "adam_moments_bytes_fp32": 125881344,
+      "batch_size": 2,
+      "embedding_parameters": 3145728,
+      "gradients_bytes_fp32": 62940672,
+      "kv_bytes_per_position_fp32": 8192,
+      "logits_bytes_fp32": 8388608,
+      "max_stored_kv_bytes_fp32": 8388608,
+      "minimum_parameter_state_bytes_fp32": 251762688,
+      "one_attention_score_tensor_bytes_fp32": 786432,
+      "per_layer_parameters": 1573632,
+      "profile": "reference",
+      "sequence_length": 128,
+      "target_positions_per_batch_upper_bound": 256,
+      "unique_parameters": 15735168,
+      "weight_bytes_fp32": 62940672
+    },
+    {
+      "adam_moments_bytes_fp32": 7349248,
+      "batch_size": 2,
+      "embedding_parameters": 131072,
+      "gradients_bytes_fp32": 3674624,
+      "kv_bytes_per_position_fp32": 2048,
+      "logits_bytes_fp32": 1048576,
+      "max_stored_kv_bytes_fp32": 524288,
+      "minimum_parameter_state_bytes_fp32": 14698496,
+      "one_attention_score_tensor_bytes_fp32": 524288,
+      "per_layer_parameters": 196864,
+      "profile": "ch38_practical_cpu",
+      "sequence_length": 128,
+      "target_positions_per_batch_upper_bound": 256,
+      "unique_parameters": 918656,
+      "weight_bytes_fp32": 3674624
+    }
+  ],
+  "scope": "theoretical FP32 sizes; no measured memory or throughput"
+}

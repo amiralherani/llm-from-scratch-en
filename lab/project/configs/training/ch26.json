@@ -1,0 +1,99 @@
+{
+  "backend": "sdpa_math",
+  "batching": {
+    "accumulation_steps": 2,
+    "batch_size": 4,
+    "context_length": 128
+  },
+  "beta": 0.2,
+  "budget": {
+    "micro_batches_per_epoch": 6,
+    "test_pairs": 8,
+    "total_attempted_windows": 48,
+    "total_train_pairs": 384,
+    "train_pairs": 24,
+    "val_pairs": 8,
+    "windows_per_epoch": 3
+  },
+  "chapter": 26,
+  "data_order_seed": 202626,
+  "device": "cpu",
+  "epochs": 16,
+  "format": "arabic_llm.ch26_dpo",
+  "generation": {
+    "max_new_tokens": 16,
+    "record_ids": [
+      "ch26-13-ar",
+      "ch26-13-en"
+    ],
+    "sampling": {
+      "seed": 202626,
+      "temperature": 0.8,
+      "top_k": 32
+    },
+    "split": "val"
+  },
+  "lr": {
+    "min_lr": 5e-05,
+    "peak_lr": 0.0005
+  },
+  "max_grad_norm": 0.5,
+  "optimizer": {
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "fresh_state": true,
+    "name": "ReferenceAdamW",
+    "warmup_steps": 4,
+    "weight_decay": 0.01
+  },
+  "policies": {
+    "checkpoint": "Start exactly selected CH25 SFT; use new optimizer; save policy weights only and selection metadata; no training resumption.",
+    "evaluation": "Fixed-order train and val at epoch 0 and every completed epoch; pair loss and relative reward accuracy.",
+    "objective": "Mean across pairs of -logsigmoid(beta*((policy_chosen_logp-policy_rejected_logp)-(reference_chosen_logp-reference_rejected_logp))); logp sums assistant content and EOS, no length normalization; reward accuracy = (positive margins + 0.5*exact ties)/pairs.",
+    "protocol_frozen_before_training": true,
+    "reference": "Separate immutable copy of the same selected CH25 SFT weights, eval and frozen; excluded from optimizer.",
+    "scope": "Tiny Frozen educational preference experiment; no instruction-following or deployment claim. Generation diagnostics not used for selection.",
+    "shuffle": "Python random.Random(data_order_seed + epoch) one-based epoch; each pair occurs once per epoch.",
+    "test": "CH26 preference test schema/hash validation only; no encoding/forward/scoring/generation. Prior instruction and pretraining test likewise untouched."
+  },
+  "precision": "fp32",
+  "references": {
+    "dataset_manifest": {
+      "path": "data/ch26/manifest.json",
+      "sha256": "a10f871a97a48b994b9b8aa26283d6d273427646b390940cd0e0873053f268cc"
+    },
+    "sft_checkpoint": {
+      "path": "artifacts/ch25_sft.ckpt",
+      "sha256": "769b811fd31b7d02ff1bafd10818974789ef82e837778694fcb032c7f0eeb3d0"
+    },
+    "sft_config": {
+      "path": "configs/training/ch25.json",
+      "sha256": "b23c31603a5e33ac75aad198f039c8082abe1542124d6b9b276a10fe085e154b"
+    },
+    "sft_report": {
+      "path": "artifacts/ch25_report.json",
+      "sha256": "74cf2cd6ba682d64925b480bdd1b1d6148e604e1cca21a7596dbfe19d7aaf881"
+    },
+    "template": {
+      "path": "artifacts/ch24_chat_template.json",
+      "sha256": "e8feb105232563cf5565e773c33bd188e83817b077cf9c1ff8f58bbdc304ca36"
+    },
+    "tokenizer": {
+      "path": "artifacts/tokenizer_ch02.json",
+      "sha256": "0da3c56f7b1f6990a00a3b5a0eb016caaca6052ccf47f273b4f6a087be7308a1"
+    }
+  },
+  "seed": 202626,
+  "selection": {
+    "direction": "min",
+    "early_stopping": false,
+    "eligible_epochs": "1..16",
+    "metric": "val_mean_loss",
+    "ties": "earliest"
+  },
+  "threads": 1,
+  "version": 1
+}

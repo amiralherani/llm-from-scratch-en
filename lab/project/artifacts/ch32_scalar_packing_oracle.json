@@ -1,0 +1,35 @@
+{
+  "chapter": 32,
+  "method": "stdlib struct and scalar nearest-even, independent of PyTorch implementation",
+  "source_model_sha256": "a6b0647be7ce7ef6c3bb426f076d626252180bcc3e5a4cfa0436eae4fd730ab5",
+  "source_sha256": "b45c65dcfa22110d801929eb63f02fe7384491b38f3845737f7c94271ab3e1a5",
+  "status": "PASS",
+  "variants": [
+    {
+      "bits": 8,
+      "codes_bytes_verified": 147456,
+      "file_sha256": "186f65852594d30ca05edc920b01096f5de2991273e8f61e2b9368fc1af5a21a",
+      "groups": 4608,
+      "max_abs_weight_error": 0.0021488741040229797,
+      "passthrough_bytes_verified": 1280,
+      "reconstructed_model_sha256": "01c02c83216baab56ef406a8866c6b6d0bd0f9a5dcd5e1425bd2043491b12e5d",
+      "scale_bytes_verified": 18432,
+      "source_parameters": 147776,
+      "status": "PASS",
+      "weight_rmse_all_parameters": 0.0005580807500150074
+    },
+    {
+      "bits": 4,
+      "codes_bytes_verified": 73728,
+      "file_sha256": "d5fbaee845d8cab2b72ccb8ce29cf6c1bc7b66ff8fad7ab92f84925c61644e2c",
+      "groups": 4608,
+      "max_abs_weight_error": 0.03911779448390007,
+      "passthrough_bytes_verified": 1280,
+      "reconstructed_model_sha256": "3d4408e7a443e63278811102f6af20322083b99f3c1753b3969e87f4735743d7",
+      "scale_bytes_verified": 18432,
+      "source_parameters": 147776,
+      "status": "PASS",
+      "weight_rmse_all_parameters": 0.010157029784944996
+    }
+  ]
+}

@@ -1,0 +1,832 @@
+{
+  "checks": [
+    {
+      "abs_error": 0.0,
+      "autograd": 0.0,
+      "finite_difference": 0.0,
+      "index": [
+        0,
+        0,
+        0
+      ],
+      "tensor": "q"
+    },
+    {
+      "abs_error": 0.0,
+      "autograd": 0.0,
+      "finite_difference": 0.0,
+      "index": [
+        0,
+        0,
+        1
+      ],
+      "tensor": "q"
+    },
+    {
+      "abs_error": 0.0,
+      "autograd": 0.0,
+      "finite_difference": 0.0,
+      "index": [
+        0,
+        1,
+        0
+      ],
+      "tensor": "q"
+    },
+    {
+      "abs_error": 0.0,
+      "autograd": 0.0,
+      "finite_difference": 0.0,
+      "index": [
+        0,
+        1,
+        1
+      ],
+      "tensor": "q"
+    },
+    {
+      "abs_error": 1.6281298531595212e-10,
+      "autograd": -0.027270846188641618,
+      "finite_difference": -0.027270846025828632,
+      "index": [
+        0,
+        2,
+        0
+      ],
+      "tensor": "q"
+    },
+    {
+      "abs_error": 7.25104976062596e-10,
+      "autograd": -0.22494419765415719,
+      "finite_difference": -0.22494419837926216,
+      "index": [
+        0,
+        2,
+        1
+      ],
+      "tensor": "q"
+    },
+    {
+      "abs_error": 8.702187304088227e-10,
+      "autograd": -0.21364913484609077,
+      "finite_difference": -0.2136491357163095,
+      "index": [
+        0,
+        3,
+        0
+      ],
+      "tensor": "q"
+    },
+    {
+      "abs_error": 9.070633133489991e-10,
+      "autograd": -0.4694352346656827,
+      "finite_difference": -0.469435235572746,
+      "index": [
+        0,
+        3,
+        1
+      ],
+      "tensor": "q"
+    },
+    {
+      "abs_error": 0.0,
+      "autograd": 0.0,
+      "finite_difference": 0.0,
+      "index": [
+        1,
+        0,
+        0
+      ],
+      "tensor": "q"
+    },
+    {
+      "abs_error": 0.0,
+      "autograd": 0.0,
+      "finite_difference": 0.0,
+      "index": [
+        1,
+        0,
+        1
+      ],
+      "tensor": "q"
+    },
+    {
+      "abs_error": 0.0,
+      "autograd": 0.0,
+      "finite_difference": 0.0,
+      "index": [
+        1,
+        1,
+        0
+      ],
+      "tensor": "q"
+    },
+    {
+      "abs_error": 0.0,
+      "autograd": 0.0,
+      "finite_difference": 0.0,
+      "index": [
+        1,
+        1,
+        1
+      ],
+      "tensor": "q"
+    },
+    {
+      "abs_error": 1.6398726820909815e-10,
+      "autograd": -0.02828851092517115,
+      "finite_difference": -0.02828851108915842,
+      "index": [
+        1,
+        2,
+        0
+      ],
+      "tensor": "q"
+    },
+    {
+      "abs_error": 1.021662754396857e-10,
+      "autograd": -0.2333384284769222,
+      "finite_difference": -0.23333842857908849,
+      "index": [
+        1,
+        2,
+        1
+      ],
+      "tensor": "q"
+    },
+    {
+      "abs_error": 3.862470343563018e-10,
+      "autograd": -0.1888062341447454,
+      "finite_difference": -0.18880623375849837,
+      "index": [
+        1,
+        3,
+        0
+      ],
+      "tensor": "q"
+    },
+    {
+      "abs_error": 1.218833367566674e-10,
+      "autograd": -0.3971704610858748,
+      "finite_difference": -0.39717046096399145,
+      "index": [
+        1,
+        3,
+        1
+      ],
+      "tensor": "q"
+    },
+    {
+      "abs_error": 0.0,
+      "autograd": 0.0,
+      "finite_difference": 0.0,
+      "index": [
+        2,
+        0,
+        0
+      ],
+      "tensor": "q"
+    },
+    {
+      "abs_error": 0.0,
+      "autograd": 0.0,
+      "finite_difference": 0.0,
+      "index": [
+        2,
+        0,
+        1
+      ],
+      "tensor": "q"
+    },
+    {
+      "abs_error": 0.0,
+      "autograd": 0.0,
+      "finite_difference": 0.0,
+      "index": [
+        2,
+        1,
+        0
+      ],
+      "tensor": "q"
+    },
+    {
+      "abs_error": 0.0,
+      "autograd": 0.0,
+      "finite_difference": 0.0,
+      "index": [
+        2,
+        1,
+        1
+      ],
+      "tensor": "q"
+    },
+    {
+      "abs_error": 7.316258154865807e-10,
+      "autograd": -0.2430858499591237,
+      "finite_difference": -0.24308584922749787,
+      "index": [
+        2,
+        2,
+        0
+      ],
+      "tensor": "q"
+    },
+    {
+      "abs_error": 3.420521643704433e-10,
+      "autograd": -0.39321539747404843,
+      "finite_difference": -0.39321539713199627,
+      "index": [
+        2,
+        2,
+        1
+      ],
+      "tensor": "q"
+    },
+    {
+      "abs_error": 2.2322749204661818e-10,
+      "autograd": -0.2877687672609602,
+      "finite_difference": -0.2877687670377327,
+      "index": [
+        2,
+        3,
+        0
+      ],
+      "tensor": "q"
+    },
+    {
+      "abs_error": 5.98821547903583e-11,
+      "autograd": -0.3922081538943611,
+      "finite_difference": -0.39220815395424324,
+      "index": [
+        2,
+        3,
+        1
+      ],
+      "tensor": "q"
+    },
+    {
+      "abs_error": 0.0,
+      "autograd": 0.0,
+      "finite_difference": 0.0,
+      "index": [
+        3,
+        0,
+        0
+      ],
+      "tensor": "q"
+    },
+    {
+      "abs_error": 0.0,
+      "autograd": 0.0,
+      "finite_difference": 0.0,
+      "index": [
+        3,
+        0,
+        1
+      ],
+      "tensor": "q"
+    },
+    {
+      "abs_error": 0.0,
+      "autograd": 0.0,
+      "finite_difference": 0.0,
+      "index": [
+        3,
+        1,
+        0
+      ],
+      "tensor": "q"
+    },
+    {
+      "abs_error": 0.0,
+      "autograd": 0.0,
+      "finite_difference": 0.0,
+      "index": [
+        3,
+        1,
+        1
+      ],
+      "tensor": "q"
+    },
+    {
+      "abs_error": 2.796295972551377e-10,
+      "autograd": -0.19598659644973987,
+      "finite_difference": -0.19598659672936947,
+      "index": [
+        3,
+        2,
+        0
+      ],
+      "tensor": "q"
+    },
+    {
+      "abs_error": 5.465389252279351e-10,
+      "autograd": -0.3170276979739023,
+      "finite_difference": -0.31702769742736336,
+      "index": [
+        3,
+        2,
+        1
+      ],
+      "tensor": "q"
+    },
+    {
+      "abs_error": 2.0125119626346333e-10,
+      "autograd": -0.08460067155854452,
+      "finite_difference": -0.08460067135729332,
+      "index": [
+        3,
+        3,
+        0
+      ],
+      "tensor": "q"
+    },
+    {
+      "abs_error": 5.3998250315601126e-11,
+      "autograd": -0.11262719118292053,
+      "finite_difference": -0.11262719112892228,
+      "index": [
+        3,
+        3,
+        1
+      ],
+      "tensor": "q"
+    },
+    {
+      "abs_error": 1.2031158291847532e-09,
+      "autograd": -2.2820371065227825,
+      "finite_difference": -2.2820371077258983,
+      "index": [
+        0,
+        0,
+        0
+      ],
+      "tensor": "k"
+    },
+    {
+      "abs_error": 1.9874768497629702e-11,
+      "autograd": -2.031953785694875,
+      "finite_difference": -2.0319537856750003,
+      "index": [
+        0,
+        0,
+        1
+      ],
+      "tensor": "k"
+    },
+    {
+      "abs_error": 0.0,
+      "autograd": 0.0,
+      "finite_difference": 0.0,
+      "index": [
+        0,
+        1,
+        0
+      ],
+      "tensor": "k"
+    },
+    {
+      "abs_error": 0.0,
+      "autograd": 0.0,
+      "finite_difference": 0.0,
+      "index": [
+        0,
+        1,
+        1
+      ],
+      "tensor": "k"
+    },
+    {
+      "abs_error": 4.054210300807881e-10,
+      "autograd": 1.6843997667383657,
+      "finite_difference": 1.6843997663329446,
+      "index": [
+        0,
+        2,
+        0
+      ],
+      "tensor": "k"
+    },
+    {
+      "abs_error": 2.561246770227399e-10,
+      "autograd": 1.5603420117852356,
+      "finite_difference": 1.5603420120413602,
+      "index": [
+        0,
+        2,
+        1
+      ],
+      "tensor": "k"
+    },
+    {
+      "abs_error": 1.678199801347091e-10,
+      "autograd": 0.5976373397844168,
+      "finite_difference": 0.5976373396165968,
+      "index": [
+        0,
+        3,
+        0
+      ],
+      "tensor": "k"
+    },
+    {
+      "abs_error": 2.759995010315208e-10,
+      "autograd": 0.47161177390963954,
+      "finite_difference": 0.47161177363364004,
+      "index": [
+        0,
+        3,
+        1
+      ],
+      "tensor": "k"
+    },
+    {
+      "abs_error": 4.1953884810652653e-10,
+      "autograd": -0.9235443134937438,
+      "finite_difference": -0.9235443139132826,
+      "index": [
+        1,
+        0,
+        0
+      ],
+      "tensor": "k"
+    },
+    {
+      "abs_error": 2.7607038877164314e-10,
+      "autograd": -0.6020776235889503,
+      "finite_difference": -0.60207762331288,
+      "index": [
+        1,
+        0,
+        1
+      ],
+      "tensor": "k"
+    },
+    {
+      "abs_error": 0.0,
+      "autograd": 0.0,
+      "finite_difference": 0.0,
+      "index": [
+        1,
+        1,
+        0
+      ],
+      "tensor": "k"
+    },
+    {
+      "abs_error": 0.0,
+      "autograd": 0.0,
+      "finite_difference": 0.0,
+      "index": [
+        1,
+        1,
+        1
+      ],
+      "tensor": "k"
+    },
+    {
+      "abs_error": 4.5336290277475655e-11,
+      "autograd": 0.819039445109265,
+      "finite_difference": 0.8190394451546013,
+      "index": [
+        1,
+        2,
+        0
+      ],
+      "tensor": "k"
+    },
+    {
+      "abs_error": 9.986866889022394e-11,
+      "autograd": 0.5766509528659133,
+      "finite_difference": 0.5766509527660446,
+      "index": [
+        1,
+        2,
+        1
+      ],
+      "tensor": "k"
+    },
+    {
+      "abs_error": 3.7420265497356553e-10,
+      "autograd": 0.10450486838447871,
+      "finite_difference": 0.10450486875868137,
+      "index": [
+        1,
+        3,
+        0
+      ],
+      "tensor": "k"
+    },
+    {
+      "abs_error": 7.119767622687512e-10,
+      "autograd": 0.025426670723036997,
+      "finite_difference": 0.02542667143501376,
+      "index": [
+        1,
+        3,
+        1
+      ],
+      "tensor": "k"
+    },
+    {
+      "abs_error": 2.6422841692408383e-10,
+      "autograd": -1.9748903022231932,
+      "finite_difference": -1.9748903019589648,
+      "index": [
+        0,
+        0,
+        0
+      ],
+      "tensor": "v"
+    },
+    {
+      "abs_error": 2.8757352055208685e-10,
+      "autograd": -2.479817828128202,
+      "finite_difference": -2.4798178284157757,
+      "index": [
+        0,
+        0,
+        1
+      ],
+      "tensor": "v"
+    },
+    {
+      "abs_error": 5.850373518967444e-10,
+      "autograd": -2.7776501901589037,
+      "finite_difference": -2.777650190743941,
+      "index": [
+        0,
+        0,
+        2
+      ],
+      "tensor": "v"
+    },
+    {
+      "abs_error": 0.0,
+      "autograd": 0.0,
+      "finite_difference": 0.0,
+      "index": [
+        0,
+        1,
+        0
+      ],
+      "tensor": "v"
+    },
+    {
+      "abs_error": 0.0,
+      "autograd": 0.0,
+      "finite_difference": 0.0,
+      "index": [
+        0,
+        1,
+        1
+      ],
+      "tensor": "v"
+    },
+    {
+      "abs_error": 0.0,
+      "autograd": 0.0,
+      "finite_difference": 0.0,
+      "index": [
+        0,
+        1,
+        2
+      ],
+      "tensor": "v"
+    },
+    {
+      "abs_error": 4.453433177786792e-10,
+      "autograd": -1.4767994467325458,
+      "finite_difference": -1.4767994462872025,
+      "index": [
+        0,
+        2,
+        0
+      ],
+      "tensor": "v"
+    },
+    {
+      "abs_error": 5.145543990892065e-10,
+      "autograd": -1.4281518222064242,
+      "finite_difference": -1.4281518216918698,
+      "index": [
+        0,
+        2,
+        1
+      ],
+      "tensor": "v"
+    },
+    {
+      "abs_error": 4.850628787522737e-10,
+      "autograd": -1.2602360271306632,
+      "finite_difference": -1.2602360266456003,
+      "index": [
+        0,
+        2,
+        2
+      ],
+      "tensor": "v"
+    },
+    {
+      "abs_error": 6.184283640742194e-10,
+      "autograd": -0.38388905183265404,
+      "finite_difference": -0.3838890512142257,
+      "index": [
+        0,
+        3,
+        0
+      ],
+      "tensor": "v"
+    },
+    {
+      "abs_error": 6.127549578849312e-10,
+      "autograd": -0.3316282913258022,
+      "finite_difference": -0.33162829193855714,
+      "index": [
+        0,
+        3,
+        1
+      ],
+      "tensor": "v"
+    },
+    {
+      "abs_error": 4.402394004898724e-10,
+      "autograd": -0.2516725063867269,
+      "finite_difference": -0.2516725059464875,
+      "index": [
+        0,
+        3,
+        2
+      ],
+      "tensor": "v"
+    },
+    {
+      "abs_error": 2.5610136233922276e-10,
+      "autograd": -2.8979509420704868,
+      "finite_difference": -2.897950942326588,
+      "index": [
+        1,
+        0,
+        0
+      ],
+      "tensor": "v"
+    },
+    {
+      "abs_error": 1.0483347523404518e-10,
+      "autograd": -2.853724454182,
+      "finite_difference": -2.8537244540771667,
+      "index": [
+        1,
+        0,
+        1
+      ],
+      "tensor": "v"
+    },
+    {
+      "abs_error": 5.680238501781787e-10,
+      "autograd": -2.5711770191709444,
+      "finite_difference": -2.5711770197389683,
+      "index": [
+        1,
+        0,
+        2
+      ],
+      "tensor": "v"
+    },
+    {
+      "abs_error": 0.0,
+      "autograd": 0.0,
+      "finite_difference": 0.0,
+      "index": [
+        1,
+        1,
+        0
+      ],
+      "tensor": "v"
+    },
+    {
+      "abs_error": 0.0,
+      "autograd": 0.0,
+      "finite_difference": 0.0,
+      "index": [
+        1,
+        1,
+        1
+      ],
+      "tensor": "v"
+    },
+    {
+      "abs_error": 0.0,
+      "autograd": 0.0,
+      "finite_difference": 0.0,
+      "index": [
+        1,
+        1,
+        2
+      ],
+      "tensor": "v"
+    },
+    {
+      "abs_error": 9.62876445242955e-11,
+      "autograd": -0.9821176850518845,
+      "finite_difference": -0.9821176849555968,
+      "index": [
+        1,
+        2,
+        0
+      ],
+      "tensor": "v"
+    },
+    {
+      "abs_error": 3.8048264539014554e-10,
+      "autograd": -0.6900198266738174,
+      "finite_difference": -0.6900198270543001,
+      "index": [
+        1,
+        2,
+        1
+      ],
+      "tensor": "v"
+    },
+    {
+      "abs_error": 1.791513604132433e-10,
+      "autograd": -0.34029686073315224,
+      "finite_difference": -0.3402968609123036,
+      "index": [
+        1,
+        2,
+        2
+      ],
+      "tensor": "v"
+    },
+    {
+      "abs_error": 2.2711277303244515e-10,
+      "autograd": -0.2827423462076928,
+      "finite_difference": -0.28274234598058,
+      "index": [
+        1,
+        3,
+        0
+      ],
+      "tensor": "v"
+    },
+    {
+      "abs_error": 7.519990186111158e-11,
+      "autograd": -0.12231780381040774,
+      "finite_difference": -0.12231780388560765,
+      "index": [
+        1,
+        3,
+        1
+      ],
+      "tensor": "v"
+    },
+    {
+      "abs_error": 6.648861392011263e-10,
+      "autograd": 0.04832177347271905,
+      "finite_difference": 0.04832177413760519,
+      "index": [
+        1,
+        3,
+        2
+      ],
+      "tensor": "v"
+    }
+  ],
+  "dtype": "float64",
+  "finite_difference_elements": 72,
+  "finite_difference_step": 1e-06,
+  "k_shape": [
+    1,
+    2,
+    4,
+    2
+  ],
+  "max_errors": {
+    "context": 5.551115123125783e-17,
+    "k_gradient": 4.440892098500626e-16,
+    "q_gradient": 2.220446049250313e-16,
+    "v_gradient": 1.1102230246251565e-16,
+    "weights": 5.551115123125783e-17
+  },
+  "max_finite_difference_abs_error": 1.2031158291847532e-09,
+  "q_shape": [
+    1,
+    4,
+    4,
+    2
+  ],
+  "status": "PASS",
+  "v_shape": [
+    1,
+    2,
+    4,
+    3
+  ],
+  "valid": [
+    true,
+    false,
+    true,
+    true
+  ]
+}

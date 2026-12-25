@@ -1,0 +1,19 @@
+{
+  "profile": "reference_planned",
+  "vocab_size": 8192,
+  "context_length": 1024,
+  "d_model": 384,
+  "n_layers": 8,
+  "n_q_heads": 6,
+  "n_kv_heads": 2,
+  "head_dim": 64,
+  "ffn_hidden_dim": 1024,
+  "norm": "pre_rmsnorm_with_final_rmsnorm",
+  "position": "rope",
+  "attention": "causal_gqa",
+  "activation": "swiglu",
+  "tie_embeddings": true,
+  "linear_bias": false,
+  "binding_mode": "design_only",
+  "tokenizer_sha256": null
+}

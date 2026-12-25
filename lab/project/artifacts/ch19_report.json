@@ -1,0 +1,723 @@
+{
+  "chapter": 19,
+  "config": {
+    "batching": {
+      "chunk_length": 64,
+      "context_length": 128,
+      "max_batch_size": 8,
+      "max_slots": 512,
+      "num_workers": 0,
+      "pack": true
+    },
+    "chapter": 19,
+    "device": "cpu",
+    "format": "arabic_llm.ch19_experiment",
+    "fp32_runs": {
+      "epochs": 2,
+      "seeds": [
+        2026,
+        2027
+      ],
+      "warmup_steps": 8
+    },
+    "fp64_probe": {
+      "seed": 2028,
+      "steps": 4,
+      "warmup_steps": 2
+    },
+    "optimizer": {
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "eps": 1e-08,
+      "min_lr": 0.0001,
+      "peak_lr": 0.001,
+      "weight_decay": 0.01
+    },
+    "policies": {
+      "paired_arms": "Identical initial PackedDecoderLM weights, train batches and learning-rate schedule. ReferenceAdamW vs torch.optim.AdamW foreach=False fused=False. All parameters decay, one update per batch, no clipping, accumulation or AMP.",
+      "precision": "FP32 main paired runs; additional FP64 four-update probe on the same frozen train stream with shorter schedule. Tolerances are scoped to this diagnostic trajectory, not universal correctness bounds.",
+      "scope": "Diagnostic only, no model selection, no checkpoint, no claim of language quality or wall-clock speed.",
+      "test": "Metadata and byte hash checks only via load_frozen_data, never tokenize or score test.",
+      "val": "Full frozen val measured in eval mode before training and after each full epoch; fixed-order weighting by valid targets only."
+    },
+    "profile": "configs/model/tiny_frozen.json",
+    "threads": 1,
+    "tolerances": {
+      "fp32": {
+        "gradient_atol": 5e-06,
+        "mean_nll_atol": 5e-05,
+        "moment1_atol": 5e-06,
+        "moment2_atol": 5e-08,
+        "parameter_atol": 5e-05,
+        "rtol": 0.0003
+      },
+      "fp64": {
+        "gradient_atol": 1e-10,
+        "mean_nll_atol": 1e-10,
+        "moment1_atol": 1e-10,
+        "moment2_atol": 1e-12,
+        "parameter_atol": 1e-09,
+        "rtol": 1e-08
+      }
+    },
+    "version": 1
+  },
+  "config_sha256": "3b54d45034e9fffeeda9c11441e12891e6356191756886996de09460d886eaea",
+  "environment": {
+    "backend": "sdpa_math",
+    "device": "cpu",
+    "python": "3.12.16",
+    "torch": "2.5.1+cpu",
+    "torch_interop_threads": 1,
+    "torch_threads": 1
+  },
+  "fp32_runs": [
+    {
+      "all_parameter_gradient_moments_within_tolerance": true,
+      "complete_data_epochs": 2,
+      "dtype": "fp32",
+      "epochs": [
+        {
+          "complete_epoch": true,
+          "epoch": 0,
+          "first_update": 1,
+          "last_update": 29,
+          "ordered_batches_sha256": "7dcada0e6166f79e9d11f8c7f78766ad3e4b3a3f324179ec7eeaddf6e4c907ba",
+          "reference_online_mean_nll": 6.528479251818532,
+          "reference_online_sum_nll": 75221.13793945312,
+          "row_order_sha256": "b0ec6d02cb67ce40ebecd6aa7583c292a46f1a389a03ac78a9c505bf973e3217",
+          "rows_visited": 116,
+          "steps": 29,
+          "target_count": 11522,
+          "torch_online_mean_nll": 6.528479251818532,
+          "torch_online_sum_nll": 75221.13793945312
+        },
+        {
+          "complete_epoch": true,
+          "epoch": 1,
+          "first_update": 30,
+          "last_update": 58,
+          "ordered_batches_sha256": "f4f8a072ea3bedad979436422c4afe4bdb11036a16d5a3e4b6755bfe74f81173",
+          "reference_online_mean_nll": 6.158255350794607,
+          "reference_online_sum_nll": 70955.41815185547,
+          "row_order_sha256": "be9c2875f817f394e4289ff94119aa6128183c7f1c1f49cbfb57a37815ea6a15",
+          "rows_visited": 116,
+          "steps": 29,
+          "target_count": 11522,
+          "torch_online_mean_nll": 6.158255350794607,
+          "torch_online_sum_nll": 70955.41815185547
+        }
+      ],
+      "evaluations": [
+        {
+          "independent": {
+            "batch_target_counts": [
+              420,
+              400,
+              417,
+              215
+            ],
+            "incorrect_unweighted_batch_mean_nll": 6.652667939320208,
+            "mean_nll": 6.653668027935606,
+            "sum_nll": 9661.1259765625,
+            "target_count": 1452
+          },
+          "independent_mean_nll_abs_error": 0.0,
+          "label": "before",
+          "mean_nll_abs_error": 0.0,
+          "reference": {
+            "batches": 4,
+            "mean_nll": 6.653668027935606,
+            "perplexity": 775.6241250774484,
+            "sum_nll": 9661.1259765625,
+            "target_count": 1452
+          },
+          "torch_adamw": {
+            "batches": 4,
+            "mean_nll": 6.653668027935606,
+            "perplexity": 775.6241250774484,
+            "sum_nll": 9661.1259765625,
+            "target_count": 1452
+          }
+        },
+        {
+          "independent": {
+            "batch_target_counts": [
+              420,
+              400,
+              417,
+              215
+            ],
+            "incorrect_unweighted_batch_mean_nll": 6.275740679970493,
+            "mean_nll": 6.265429452102703,
+            "sum_nll": 9097.403564453125,
+            "target_count": 1452
+          },
+          "independent_mean_nll_abs_error": 1.68140926071203e-07,
+          "label": "after_epoch_0",
+          "mean_nll_abs_error": 0.0,
+          "reference": {
+            "batches": 4,
+            "mean_nll": 6.265429620243629,
+            "perplexity": 526.0675466847713,
+            "sum_nll": 9097.40380859375,
+            "target_count": 1452
+          },
+          "torch_adamw": {
+            "batches": 4,
+            "mean_nll": 6.265429620243629,
+            "perplexity": 526.0675466847713,
+            "sum_nll": 9097.40380859375,
+            "target_count": 1452
+          }
+        },
+        {
+          "independent": {
+            "batch_target_counts": [
+              420,
+              400,
+              417,
+              215
+            ],
+            "incorrect_unweighted_batch_mean_nll": 6.083413908160565,
+            "mean_nll": 6.071798865788567,
+            "sum_nll": 8816.251953125,
+            "target_count": 1452
+          },
+          "independent_mean_nll_abs_error": 5.044227791017875e-07,
+          "label": "after_epoch_1",
+          "mean_nll_abs_error": 0.0,
+          "reference": {
+            "batches": 4,
+            "mean_nll": 6.071799370211346,
+            "perplexity": 433.4599351765345,
+            "sum_nll": 8816.252685546875,
+            "target_count": 1452
+          },
+          "torch_adamw": {
+            "batches": 4,
+            "mean_nll": 6.071799370211346,
+            "perplexity": 433.4599351765345,
+            "sum_nll": 8816.252685546875,
+            "target_count": 1452
+          }
+        }
+      ],
+      "exact_lr_trace_match": true,
+      "final_state_bit_equal": true,
+      "final_state_sha256": {
+        "reference": "11d10185f97f0c933752b8df3979a34c97d1d4463559fb432613c3d572a9ebdb",
+        "torch_adamw": "11d10185f97f0c933752b8df3979a34c97d1d4463559fb432613c3d572a9ebdb"
+      },
+      "independent_storage": true,
+      "initial_state_bit_equal": true,
+      "initial_state_sha256": "95e290f4fa31a3b1418fb582d4d3410a64cd9f153b03b4a4610cffeab6e8f09e",
+      "lr_trace": [
+        0.000125,
+        0.00025,
+        0.000375,
+        0.0005,
+        0.000625,
+        0.00075,
+        0.000875,
+        0.001,
+        0.0009991120277927223,
+        0.000996451615591515,
+        0.00099202926282791,
+        0.000985862422507884,
+        0.0009779754323328191,
+        0.0009683994186497131,
+        0.0009571721736097088,
+        0.0009443380060197386,
+        0.0009299475664759069,
+        0.0009140576474687263,
+        0.0008967309592491052,
+        0.0008780358823396353,
+        0.0008580461976679099,
+        0.0008368407953869105,
+        0.000814503363531613,
+        0.0007911220577405485,
+        0.0007667891533457719,
+        0.0007416006812042827,
+        0.0007156560487081052,
+        0.0006890576474687264,
+        0.0006619104492241848,
+        0.0006343215915635762,
+        0.000606399955103937,
+        0.0005782557337881911,
+        0.00055,
+        0.000521744266211809,
+        0.0004936000448960631,
+        0.0004656784084364238,
+        0.0004380895507758154,
+        0.0004109423525312737,
+        0.0003843439512918949,
+        0.0003583993187957173,
+        0.0003332108466542281,
+        0.0003088779422594514,
+        0.00028549663646838715,
+        0.0002631592046130896,
+        0.00024195380233209008,
+        0.0002219641176603649,
+        0.00020326904075089488,
+        0.00018594235253127368,
+        0.00017005243352409332,
+        0.0001556619939802615,
+        0.0001428278263902913,
+        0.0001316005813502869,
+        0.00012202456766718092,
+        0.00011413757749211603,
+        0.00010797073717209013,
+        0.00010354838440848502,
+        0.0001008879722072778,
+        0.0001
+      ],
+      "max_abs_errors": {
+        "grad_norm_abs_error": 0.0,
+        "gradient_max_abs_error": 0.0,
+        "mean_nll_abs_error": 0.0,
+        "moment1_max_abs_error": 0.0,
+        "moment2_max_abs_error": 0.0,
+        "parameter_max_abs_error": 0.0
+      },
+      "optimizer_state_tensors_checked_each_update": 20,
+      "parameter_count": 147776,
+      "seed": 2026,
+      "state_dict_keys": 20,
+      "steps": 58,
+      "target_count_per_arm": 23044,
+      "tolerances": {
+        "gradient_atol": 5e-06,
+        "mean_nll_atol": 5e-05,
+        "moment1_atol": 5e-06,
+        "moment2_atol": 5e-08,
+        "parameter_atol": 5e-05,
+        "rtol": 0.0003
+      },
+      "unique_parameter_tensors": 20,
+      "warmup_steps": 8,
+      "weights_tied": true
+    },
+    {
+      "all_parameter_gradient_moments_within_tolerance": true,
+      "complete_data_epochs": 2,
+      "dtype": "fp32",
+      "epochs": [
+        {
+          "complete_epoch": true,
+          "epoch": 0,
+          "first_update": 1,
+          "last_update": 29,
+          "ordered_batches_sha256": "86df3455b2f0e0ca3d3fc95bf7af32eed2970721c6cf24d4eb0b1f626a384cb6",
+          "reference_online_mean_nll": 6.490964487264852,
+          "reference_online_sum_nll": 74788.89282226562,
+          "row_order_sha256": "1f5f62a7a7cd11c72538b46d97de10cc0dac1a8d5ff9aecfbc63b0b78df40e91",
+          "rows_visited": 116,
+          "steps": 29,
+          "target_count": 11522,
+          "torch_online_mean_nll": 6.490964487264852,
+          "torch_online_sum_nll": 74788.89282226562
+        },
+        {
+          "complete_epoch": true,
+          "epoch": 1,
+          "first_update": 30,
+          "last_update": 58,
+          "ordered_batches_sha256": "c6bb89fbd308be78aef9f50d3377d4fb3a59137a24d5b2c5ff5564662c3ce25e",
+          "reference_online_mean_nll": 6.124240890473795,
+          "reference_online_sum_nll": 70563.50354003906,
+          "row_order_sha256": "196d1ace97820f9442892083e25f85f3be90ce57376878c51778482f2677b5be",
+          "rows_visited": 116,
+          "steps": 29,
+          "target_count": 11522,
+          "torch_online_mean_nll": 6.124240890473795,
+          "torch_online_sum_nll": 70563.50354003906
+        }
+      ],
+      "evaluations": [
+        {
+          "independent": {
+            "batch_target_counts": [
+              420,
+              400,
+              417,
+              215
+            ],
+            "incorrect_unweighted_batch_mean_nll": 6.6501423450596615,
+            "mean_nll": 6.6496300395198435,
+            "sum_nll": 9655.262817382812,
+            "target_count": 1452
+          },
+          "independent_mean_nll_abs_error": 5.044227791017875e-07,
+          "label": "before",
+          "mean_nll_abs_error": 0.0,
+          "reference": {
+            "batches": 4,
+            "mean_nll": 6.649630543942623,
+            "perplexity": 772.4988684202116,
+            "sum_nll": 9655.263549804688,
+            "target_count": 1452
+          },
+          "torch_adamw": {
+            "batches": 4,
+            "mean_nll": 6.649630543942623,
+            "perplexity": 772.4988684202116,
+            "sum_nll": 9655.263549804688,
+            "target_count": 1452
+          }
+        },
+        {
+          "independent": {
+            "batch_target_counts": [
+              420,
+              400,
+              417,
+              215
+            ],
+            "incorrect_unweighted_batch_mean_nll": 6.209957735686548,
+            "mean_nll": 6.1996557482674755,
+            "sum_nll": 9001.900146484375,
+            "target_count": 1452
+          },
+          "independent_mean_nll_abs_error": 3.36281852142406e-07,
+          "label": "after_epoch_0",
+          "mean_nll_abs_error": 0.0,
+          "reference": {
+            "batches": 4,
+            "mean_nll": 6.199655411985623,
+            "perplexity": 492.57927493097213,
+            "sum_nll": 9001.899658203125,
+            "target_count": 1452
+          },
+          "torch_adamw": {
+            "batches": 4,
+            "mean_nll": 6.199655411985623,
+            "perplexity": 492.57927493097213,
+            "sum_nll": 9001.899658203125,
+            "target_count": 1452
+          }
+        },
+        {
+          "independent": {
+            "batch_target_counts": [
+              420,
+              400,
+              417,
+              215
+            ],
+            "incorrect_unweighted_batch_mean_nll": 6.04412424830773,
+            "mean_nll": 6.033794140355974,
+            "sum_nll": 8761.069091796875,
+            "target_count": 1452
+          },
+          "independent_mean_nll_abs_error": 1.6814092695938143e-07,
+          "label": "after_epoch_1",
+          "mean_nll_abs_error": 0.0,
+          "reference": {
+            "batches": 4,
+            "mean_nll": 6.033794308496901,
+            "perplexity": 417.2953767169282,
+            "sum_nll": 8761.0693359375,
+            "target_count": 1452
+          },
+          "torch_adamw": {
+            "batches": 4,
+            "mean_nll": 6.033794308496901,
+            "perplexity": 417.2953767169282,
+            "sum_nll": 8761.0693359375,
+            "target_count": 1452
+          }
+        }
+      ],
+      "exact_lr_trace_match": true,
+      "final_state_bit_equal": true,
+      "final_state_sha256": {
+        "reference": "e7a4dec1e7ac0ffc54c09079dc5be2593a754f5b00b690db81e698b49a78b709",
+        "torch_adamw": "e7a4dec1e7ac0ffc54c09079dc5be2593a754f5b00b690db81e698b49a78b709"
+      },
+      "independent_storage": true,
+      "initial_state_bit_equal": true,
+      "initial_state_sha256": "62d08a4dd65c40c7743a3b016b5af56f1a3dd9f32e4ac9dde8b5686ccdcea5c8",
+      "lr_trace": [
+        0.000125,
+        0.00025,
+        0.000375,
+        0.0005,
+        0.000625,
+        0.00075,
+        0.000875,
+        0.001,
+        0.0009991120277927223,
+        0.000996451615591515,
+        0.00099202926282791,
+        0.000985862422507884,
+        0.0009779754323328191,
+        0.0009683994186497131,
+        0.0009571721736097088,
+        0.0009443380060197386,
+        0.0009299475664759069,
+        0.0009140576474687263,
+        0.0008967309592491052,
+        0.0008780358823396353,
+        0.0008580461976679099,
+        0.0008368407953869105,
+        0.000814503363531613,
+        0.0007911220577405485,
+        0.0007667891533457719,
+        0.0007416006812042827,
+        0.0007156560487081052,
+        0.0006890576474687264,
+        0.0006619104492241848,
+        0.0006343215915635762,
+        0.000606399955103937,
+        0.0005782557337881911,
+        0.00055,
+        0.000521744266211809,
+        0.0004936000448960631,
+        0.0004656784084364238,
+        0.0004380895507758154,
+        0.0004109423525312737,
+        0.0003843439512918949,
+        0.0003583993187957173,
+        0.0003332108466542281,
+        0.0003088779422594514,
+        0.00028549663646838715,
+        0.0002631592046130896,
+        0.00024195380233209008,
+        0.0002219641176603649,
+        0.00020326904075089488,
+        0.00018594235253127368,
+        0.00017005243352409332,
+        0.0001556619939802615,
+        0.0001428278263902913,
+        0.0001316005813502869,
+        0.00012202456766718092,
+        0.00011413757749211603,
+        0.00010797073717209013,
+        0.00010354838440848502,
+        0.0001008879722072778,
+        0.0001
+      ],
+      "max_abs_errors": {
+        "grad_norm_abs_error": 0.0,
+        "gradient_max_abs_error": 0.0,
+        "mean_nll_abs_error": 0.0,
+        "moment1_max_abs_error": 0.0,
+        "moment2_max_abs_error": 0.0,
+        "parameter_max_abs_error": 0.0
+      },
+      "optimizer_state_tensors_checked_each_update": 20,
+      "parameter_count": 147776,
+      "seed": 2027,
+      "state_dict_keys": 20,
+      "steps": 58,
+      "target_count_per_arm": 23044,
+      "tolerances": {
+        "gradient_atol": 5e-06,
+        "mean_nll_atol": 5e-05,
+        "moment1_atol": 5e-06,
+        "moment2_atol": 5e-08,
+        "parameter_atol": 5e-05,
+        "rtol": 0.0003
+      },
+      "unique_parameter_tensors": 20,
+      "warmup_steps": 8,
+      "weights_tied": true
+    }
+  ],
+  "fp64_probe": {
+    "all_parameter_gradient_moments_within_tolerance": true,
+    "complete_data_epochs": 0,
+    "dtype": "fp64",
+    "epochs": [
+      {
+        "complete_epoch": false,
+        "epoch": 0,
+        "first_update": 1,
+        "last_update": 4,
+        "ordered_batches_sha256": "03132b9fc64f832e6ddea3e80373484ebb6028b5a90af4cca384248b74fdaafb",
+        "reference_online_mean_nll": 6.644527680925393,
+        "reference_online_sum_nll": 10943.537090484122,
+        "row_order_sha256": "e6ff6f800e37550e6ca5f3b33f4d0e142351355b62fb1c68f500260f378dd320",
+        "rows_visited": 17,
+        "steps": 4,
+        "target_count": 1647,
+        "torch_online_mean_nll": 6.644527680925393,
+        "torch_online_sum_nll": 10943.537090484122
+      }
+    ],
+    "evaluations": [
+      {
+        "independent": {
+          "batch_target_counts": [
+            420,
+            400,
+            417,
+            215
+          ],
+          "incorrect_unweighted_batch_mean_nll": 6.649966393318443,
+          "mean_nll": 6.650952752779218,
+          "sum_nll": 9657.183397035424,
+          "target_count": 1452
+        },
+        "independent_mean_nll_abs_error": 0.0,
+        "label": "before",
+        "mean_nll_abs_error": 0.0,
+        "reference": {
+          "batches": 4,
+          "mean_nll": 6.650952752779218,
+          "perplexity": 773.5209488032506,
+          "sum_nll": 9657.183397035424,
+          "target_count": 1452
+        },
+        "torch_adamw": {
+          "batches": 4,
+          "mean_nll": 6.650952752779218,
+          "perplexity": 773.5209488032506,
+          "sum_nll": 9657.183397035424,
+          "target_count": 1452
+        }
+      },
+      {
+        "independent": {
+          "batch_target_counts": [
+            420,
+            400,
+            417,
+            215
+          ],
+          "incorrect_unweighted_batch_mean_nll": 6.632225649182272,
+          "mean_nll": 6.633474872590496,
+          "sum_nll": 9631.8055150014,
+          "target_count": 1452
+        },
+        "independent_mean_nll_abs_error": 1.7763568394002505e-15,
+        "label": "after_probe",
+        "mean_nll_abs_error": 0.0,
+        "reference": {
+          "batches": 4,
+          "mean_nll": 6.633474872590495,
+          "perplexity": 760.1189031760125,
+          "sum_nll": 9631.805515001399,
+          "target_count": 1452
+        },
+        "torch_adamw": {
+          "batches": 4,
+          "mean_nll": 6.633474872590495,
+          "perplexity": 760.1189031760125,
+          "sum_nll": 9631.805515001399,
+          "target_count": 1452
+        }
+      }
+    ],
+    "exact_lr_trace_match": true,
+    "final_state_bit_equal": true,
+    "final_state_sha256": {
+      "reference": "031802375c4ab39948d376186aa278fbe8be91af2bcf6f3bbcc3b83964324b7b",
+      "torch_adamw": "031802375c4ab39948d376186aa278fbe8be91af2bcf6f3bbcc3b83964324b7b"
+    },
+    "independent_storage": true,
+    "initial_state_bit_equal": true,
+    "initial_state_sha256": "3ffa05138a96c8cebd72c375202aa15bbd5c97e9084bf50d91e79fe920114e23",
+    "lr_trace": [
+      0.0005,
+      0.001,
+      0.00055,
+      0.0001
+    ],
+    "max_abs_errors": {
+      "grad_norm_abs_error": 0.0,
+      "gradient_max_abs_error": 0.0,
+      "mean_nll_abs_error": 0.0,
+      "moment1_max_abs_error": 0.0,
+      "moment2_max_abs_error": 0.0,
+      "parameter_max_abs_error": 0.0
+    },
+    "optimizer_state_tensors_checked_each_update": 20,
+    "parameter_count": 147776,
+    "seed": 2028,
+    "state_dict_keys": 20,
+    "steps": 4,
+    "target_count_per_arm": 1647,
+    "tolerances": {
+      "gradient_atol": 1e-10,
+      "mean_nll_atol": 1e-10,
+      "moment1_atol": 1e-10,
+      "moment2_atol": 1e-12,
+      "parameter_atol": 1e-09,
+      "rtol": 1e-08
+    },
+    "unique_parameter_tensors": 20,
+    "warmup_steps": 2,
+    "weights_tied": true
+  },
+  "frozen_data": {
+    "artifact_hashes": {
+      "artifacts/tokenizer_ch02.json": "0da3c56f7b1f6990a00a3b5a0eb016caaca6052ccf47f273b4f6a087be7308a1",
+      "data/ch02/corpus.jsonl": "1a40039e1a063ccf1f7004a06e668cfb1def90c87551f24c2d5c14368024fccb",
+      "data/ch02/prepared/manifest.json": "ef02978d8668f2e988bf76cb0816730594377a7bde6e2f1c3ad8ae0c9d095f22",
+      "data/ch02/prepared/test.jsonl": "9d46ed17212f8502582576a8a882f2b18f73de9dddf6697d125abe51414eda88",
+      "data/ch02/prepared/train.jsonl": "1c13ae907d5fddf900b63cc1eec81563329bb20108e20aebb9968e0917733f31",
+      "data/ch02/prepared/val.jsonl": "e9b80d955e7d387aaad4ff95f0dc167f7a44d8b44266bcfd657ce4a0ee6c7d3b"
+    },
+    "contract_sha256": "c2ec6bf14083aa42b80bb01e0a058d51bc1cd44249d4617506fb09e5ce2953a7",
+    "disjoint_document_and_group_ids": true,
+    "packed_train_rows": 116,
+    "packed_val_rows": 14,
+    "split_document_counts": {
+      "test": 14,
+      "train": 116,
+      "val": 14
+    },
+    "split_group_counts": {
+      "test": 14,
+      "train": 116,
+      "val": 14
+    },
+    "split_id_sha256": {
+      "test": "6e50cd1a1014b0077bb8eee08b9ad67428dcc1d4502ff6961339ab2edf18254e",
+      "train": "2da81cde4a08e06aa8d8e83cf1d8070a6d95a4999c71b973aecd0c20e5816bb5",
+      "val": "98b4ac5161aa68bc6b2b1bffe1028f627824e2cf29669d8049b887c3d0cbc874"
+    },
+    "test_model_evaluations": 0,
+    "test_policy": "Metadata and byte hash checks only via load_frozen_data, never tokenize or score test.",
+    "training_targets_per_epoch": 11522,
+    "validation_targets_per_pass": 1452
+  },
+  "history": {
+    "filename": "ch19_history.csv",
+    "rows": 120,
+    "sha256": "8c17c402cb00390ce056bcd7ae6888521ffb4cedb53245e6c214157fb05b7ca1"
+  },
+  "model": {
+    "activation": "swiglu",
+    "attention": "causal_gqa",
+    "binding_mode": "frozen",
+    "context_length": 128,
+    "d_model": 64,
+    "ffn_hidden_dim": 192,
+    "head_dim": 16,
+    "linear_bias": false,
+    "n_kv_heads": 2,
+    "n_layers": 2,
+    "n_q_heads": 4,
+    "norm": "pre_rmsnorm_with_final_rmsnorm",
+    "position": "rope",
+    "profile": "tiny_frozen",
+    "tie_embeddings": true,
+    "tokenizer_sha256": "0da3c56f7b1f6990a00a3b5a0eb016caaca6052ccf47f273b4f6a087be7308a1",
+    "vocab_size": 768
+  },
+  "model_profile_sha256": "6cf47ef05c427b2a49ad6734b1f523b30ae035d49e818bfae6d977903a93597c",
+  "notes": [
+    "One CSV row = one paired optimizer update (not one update total across both arms).",
+    "Train epoch NLL is online, measured BEFORE each update with changing weights.",
+    "Val NLL is a fixed-weight, target-weighted measurement over all val batches.",
+    "FP64 is a four-update partial-epoch diagnostic, not a complete data epoch.",
+    "Tensor agreement is bounded by tolerances, not required to be bit-identical.",
+    "No test tokenization, scoring, checkpoint, selected model or speed/quality claims."
+  ],
+  "status": "PASS"
+}

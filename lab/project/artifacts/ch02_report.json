@@ -1,0 +1,401 @@
+{
+  "chapter": "CH02",
+  "corpus": {
+    "documents_by_split": {
+      "test": 14,
+      "train": 116,
+      "val": 14
+    },
+    "manifest_file_sha256": "ef02978d8668f2e988bf76cb0816730594377a7bde6e2f1c3ad8ae0c9d095f22",
+    "ratios": [
+      80,
+      10,
+      10
+    ],
+    "seed": 2026,
+    "source_file_name": "corpus.jsonl",
+    "source_sha256": "1a40039e1a063ccf1f7004a06e668cfb1def90c87551f24c2d5c14368024fccb",
+    "split_file_sha256": {
+      "test": "9d46ed17212f8502582576a8a882f2b18f73de9dddf6697d125abe51414eda88",
+      "train": "1c13ae907d5fddf900b63cc1eec81563329bb20108e20aebb9968e0917733f31",
+      "val": "e9b80d955e7d387aaad4ff95f0dc167f7a44d8b44266bcfd657ce4a0ee6c7d3b"
+    },
+    "split_policy": "group_stratified_hash_rank"
+  },
+  "implementation_sha256": {
+    "corpus.py": "d0565e9e48f4a59da5aad2599ef95f0fce33fecc8250b8142a353c30dcc24c47",
+    "run_ch02.py": "9290d19b4dcf5d7696f44f1d546149c12b78721347caaf7d603defdea77f24fe",
+    "tokenizer.py": "1e0fde8bd07fbce1bb1beac345aab61b781c09e42c7a21be2bda60f6949955cf",
+    "tokenizer_eval.py": "6b12fd89baeb85b36c1f644abcee2208e76d92ef635f6cf655dc6788f2a3f8ef"
+  },
+  "limitations": [
+    "The small authored sample is not representative of Arabic or English.",
+    "Metrics measure token fragmentation, not understanding, model quality or real workload cost.",
+    "Compression-only selection with ranked BPE tends to favor the largest effective cap; it does not establish an optimal model vocabulary.",
+    "Corpus split/group and exact-duplicate checks do not establish semantic non-contamination.",
+    "The frozen tokenizer is a teaching artifact, not an optimized production tokenizer."
+  ],
+  "metrics_csv_sha256": "5c272a8a403ea1483c7dac02ce101d73226704ae02508464e9a407c8b7ecd8f8",
+  "protocol": {
+    "chapter": "CH02",
+    "fit_split": "train",
+    "languages": [
+      "ar",
+      "en"
+    ],
+    "min_frequency": 2,
+    "min_heldout_docs_per_language": 5,
+    "objective": "minimize unweighted mean of per-language content_tokens/utf8_bytes on val",
+    "purpose": "educational_fragmentation_experiment",
+    "ratio_undefined": "null (CSV empty)",
+    "seed": 2026,
+    "selection_split": "val",
+    "split_policy": "group_stratified_hash_rank",
+    "split_ratios": [
+      80,
+      10,
+      10
+    ],
+    "test_use": "baseline and frozen selected only; no test-based selection",
+    "tie_break": [
+      "smaller actual_vocab_size",
+      "smaller vocab_cap"
+    ],
+    "token_counting": "content token IDs only; no BOS/EOS/PAD",
+    "vocab_caps": [
+      259,
+      320,
+      512,
+      768
+    ]
+  },
+  "protocol_config_sha256": "755ad969fd164443c0d36ed336eb5a63e5f7df33bc5818827a4cb613fe4c7765",
+  "schema_version": 1,
+  "selected": {
+    "actual_vocab_size": 768,
+    "file_name": "tokenizer_ch02.json",
+    "learned_merges": 509,
+    "macro_tokens_per_byte": {
+      "decimal": 0.379524952619565,
+      "denominator": 2477816,
+      "numerator": 940393
+    },
+    "sha256": "0da3c56f7b1f6990a00a3b5a0eb016caaca6052ccf47f273b4f6a087be7308a1",
+    "vocab_cap": 768
+  },
+  "test_final": [
+    {
+      "actual_vocab_size": 259,
+      "metrics": {
+        "by_language": {
+          "ar": {
+            "all_roundtrips_exact": true,
+            "bytes_per_token": 1.0,
+            "codepoints": 1262,
+            "content_tokens": 2296,
+            "documents": 7,
+            "exact_roundtrips": 7,
+            "tokens_per_byte": 1.0,
+            "tokens_per_codepoint": 1.8193343898573693,
+            "utf8_bytes": 2296
+          },
+          "en": {
+            "all_roundtrips_exact": true,
+            "bytes_per_token": 1.0,
+            "codepoints": 1644,
+            "content_tokens": 1645,
+            "documents": 7,
+            "exact_roundtrips": 7,
+            "tokens_per_byte": 1.0,
+            "tokens_per_codepoint": 1.0006082725060828,
+            "utf8_bytes": 1645
+          }
+        },
+        "overall": {
+          "all_roundtrips_exact": true,
+          "bytes_per_token": 1.0,
+          "codepoints": 2906,
+          "content_tokens": 3941,
+          "documents": 14,
+          "exact_roundtrips": 14,
+          "tokens_per_byte": 1.0,
+          "tokens_per_codepoint": 1.3561596696490021,
+          "utf8_bytes": 3941
+        }
+      },
+      "vocab_cap": 259
+    },
+    {
+      "actual_vocab_size": 768,
+      "metrics": {
+        "by_language": {
+          "ar": {
+            "all_roundtrips_exact": true,
+            "bytes_per_token": 3.23836389280677,
+            "codepoints": 1262,
+            "content_tokens": 709,
+            "documents": 7,
+            "exact_roundtrips": 7,
+            "tokens_per_byte": 0.3087979094076655,
+            "tokens_per_codepoint": 0.5618066561014263,
+            "utf8_bytes": 2296
+          },
+          "en": {
+            "all_roundtrips_exact": true,
+            "bytes_per_token": 2.211021505376344,
+            "codepoints": 1644,
+            "content_tokens": 744,
+            "documents": 7,
+            "exact_roundtrips": 7,
+            "tokens_per_byte": 0.4522796352583587,
+            "tokens_per_codepoint": 0.45255474452554745,
+            "utf8_bytes": 1645
+          }
+        },
+        "overall": {
+          "all_roundtrips_exact": true,
+          "bytes_per_token": 2.7123193392980043,
+          "codepoints": 2906,
+          "content_tokens": 1453,
+          "documents": 14,
+          "exact_roundtrips": 14,
+          "tokens_per_byte": 0.3686881502156813,
+          "tokens_per_codepoint": 0.5,
+          "utf8_bytes": 3941
+        }
+      },
+      "vocab_cap": 768
+    }
+  ],
+  "train_selected": {
+    "actual_vocab_size": 768,
+    "metrics": {
+      "by_language": {
+        "ar": {
+          "all_roundtrips_exact": true,
+          "bytes_per_token": 3.4060444444444444,
+          "codepoints": 10562,
+          "content_tokens": 5625,
+          "documents": 58,
+          "exact_roundtrips": 58,
+          "tokens_per_byte": 0.2935956991492249,
+          "tokens_per_codepoint": 0.5325695890929748,
+          "utf8_bytes": 19159
+        },
+        "en": {
+          "all_roundtrips_exact": true,
+          "bytes_per_token": 2.341117453727729,
+          "codepoints": 13530,
+          "content_tokens": 5781,
+          "documents": 58,
+          "exact_roundtrips": 58,
+          "tokens_per_byte": 0.4271464459878824,
+          "tokens_per_codepoint": 0.42727272727272725,
+          "utf8_bytes": 13534
+        }
+      },
+      "overall": {
+        "all_roundtrips_exact": true,
+        "bytes_per_token": 2.86629843941785,
+        "codepoints": 24092,
+        "content_tokens": 11406,
+        "documents": 116,
+        "exact_roundtrips": 116,
+        "tokens_per_byte": 0.34888202367479276,
+        "tokens_per_codepoint": 0.4734351652000664,
+        "utf8_bytes": 32693
+      }
+    },
+    "vocab_cap": 768
+  },
+  "validation_candidates": [
+    {
+      "actual_vocab_size": 259,
+      "learned_merges": 0,
+      "macro_tokens_per_byte": {
+        "decimal": 1.0,
+        "denominator": 1,
+        "numerator": 1
+      },
+      "metrics": {
+        "by_language": {
+          "ar": {
+            "all_roundtrips_exact": true,
+            "bytes_per_token": 1.0,
+            "codepoints": 1259,
+            "content_tokens": 2283,
+            "documents": 7,
+            "exact_roundtrips": 7,
+            "tokens_per_byte": 1.0,
+            "tokens_per_codepoint": 1.8133439237490072,
+            "utf8_bytes": 2283
+          },
+          "en": {
+            "all_roundtrips_exact": true,
+            "bytes_per_token": 1.0,
+            "codepoints": 1628,
+            "content_tokens": 1628,
+            "documents": 7,
+            "exact_roundtrips": 7,
+            "tokens_per_byte": 1.0,
+            "tokens_per_codepoint": 1.0,
+            "utf8_bytes": 1628
+          }
+        },
+        "overall": {
+          "all_roundtrips_exact": true,
+          "bytes_per_token": 1.0,
+          "codepoints": 2887,
+          "content_tokens": 3911,
+          "documents": 14,
+          "exact_roundtrips": 14,
+          "tokens_per_byte": 1.0,
+          "tokens_per_codepoint": 1.3546934534118462,
+          "utf8_bytes": 3911
+        }
+      },
+      "vocab_cap": 259
+    },
+    {
+      "actual_vocab_size": 320,
+      "learned_merges": 61,
+      "macro_tokens_per_byte": {
+        "decimal": 0.6116541072191533,
+        "denominator": 7433448,
+        "numerator": 4546699
+      },
+      "metrics": {
+        "by_language": {
+          "ar": {
+            "all_roundtrips_exact": true,
+            "bytes_per_token": 2.0698096101541252,
+            "codepoints": 1259,
+            "content_tokens": 1103,
+            "documents": 7,
+            "exact_roundtrips": 7,
+            "tokens_per_byte": 0.48313622426631625,
+            "tokens_per_codepoint": 0.8760921366163622,
+            "utf8_bytes": 2283
+          },
+          "en": {
+            "all_roundtrips_exact": true,
+            "bytes_per_token": 1.3510373443983403,
+            "codepoints": 1628,
+            "content_tokens": 1205,
+            "documents": 7,
+            "exact_roundtrips": 7,
+            "tokens_per_byte": 0.7401719901719902,
+            "tokens_per_codepoint": 0.7401719901719902,
+            "utf8_bytes": 1628
+          }
+        },
+        "overall": {
+          "all_roundtrips_exact": true,
+          "bytes_per_token": 1.6945407279029463,
+          "codepoints": 2887,
+          "content_tokens": 2308,
+          "documents": 14,
+          "exact_roundtrips": 14,
+          "tokens_per_byte": 0.5901304014318589,
+          "tokens_per_codepoint": 0.799445791479044,
+          "utf8_bytes": 3911
+        }
+      },
+      "vocab_cap": 320
+    },
+    {
+      "actual_vocab_size": 512,
+      "learned_merges": 253,
+      "macro_tokens_per_byte": {
+        "decimal": 0.4450830893012233,
+        "denominator": 1238908,
+        "numerator": 551417
+      },
+      "metrics": {
+        "by_language": {
+          "ar": {
+            "all_roundtrips_exact": true,
+            "bytes_per_token": 2.850187265917603,
+            "codepoints": 1259,
+            "content_tokens": 801,
+            "documents": 7,
+            "exact_roundtrips": 7,
+            "tokens_per_byte": 0.3508541392904074,
+            "tokens_per_codepoint": 0.636219221604448,
+            "utf8_bytes": 2283
+          },
+          "en": {
+            "all_roundtrips_exact": true,
+            "bytes_per_token": 1.8542141230068336,
+            "codepoints": 1628,
+            "content_tokens": 878,
+            "documents": 7,
+            "exact_roundtrips": 7,
+            "tokens_per_byte": 0.5393120393120393,
+            "tokens_per_codepoint": 0.5393120393120393,
+            "utf8_bytes": 1628
+          }
+        },
+        "overall": {
+          "all_roundtrips_exact": true,
+          "bytes_per_token": 2.329362715902323,
+          "codepoints": 2887,
+          "content_tokens": 1679,
+          "documents": 14,
+          "exact_roundtrips": 14,
+          "tokens_per_byte": 0.42930196880593197,
+          "tokens_per_codepoint": 0.5815725666782127,
+          "utf8_bytes": 3911
+        }
+      },
+      "vocab_cap": 512
+    },
+    {
+      "actual_vocab_size": 768,
+      "learned_merges": 509,
+      "macro_tokens_per_byte": {
+        "decimal": 0.379524952619565,
+        "denominator": 2477816,
+        "numerator": 940393
+      },
+      "metrics": {
+        "by_language": {
+          "ar": {
+            "all_roundtrips_exact": true,
+            "bytes_per_token": 3.2382978723404254,
+            "codepoints": 1259,
+            "content_tokens": 705,
+            "documents": 7,
+            "exact_roundtrips": 7,
+            "tokens_per_byte": 0.3088042049934297,
+            "tokens_per_codepoint": 0.5599682287529786,
+            "utf8_bytes": 2283
+          },
+          "en": {
+            "all_roundtrips_exact": true,
+            "bytes_per_token": 2.2210095497953617,
+            "codepoints": 1628,
+            "content_tokens": 733,
+            "documents": 7,
+            "exact_roundtrips": 7,
+            "tokens_per_byte": 0.45024570024570026,
+            "tokens_per_codepoint": 0.45024570024570026,
+            "utf8_bytes": 1628
+          }
+        },
+        "overall": {
+          "all_roundtrips_exact": true,
+          "bytes_per_token": 2.719749652294854,
+          "codepoints": 2887,
+          "content_tokens": 1438,
+          "documents": 14,
+          "exact_roundtrips": 14,
+          "tokens_per_byte": 0.3676809000255689,
+          "tokens_per_codepoint": 0.4980949082092137,
+          "utf8_bytes": 3911
+        }
+      },
+      "vocab_cap": 768
+    }
+  ]
+}

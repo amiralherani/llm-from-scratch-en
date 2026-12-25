@@ -1,0 +1,144 @@
+{
+  "chapter": 36,
+  "note": "Per-run wall observations, not benchmarks; startup includes verified lineage load and process launch. prefill/decode time only the cache.forward calls; generation_s includes entire request IPC roundtrip.",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.12.16",
+  "real_requests": [
+    {
+      "decode_s": 0.009732491998875048,
+      "end_to_end_s": 5.466820816000109,
+      "generation_s": 0.0642699089985399,
+      "id": "normal-01-ar",
+      "prefill_s": 0.03017354400071781,
+      "queue_s": 0.00012837600297643803,
+      "startup_s": 5.39859471499949,
+      "tokenization_s": 0.0004345859997556545,
+      "worker_pid": 12
+    },
+    {
+      "decode_s": 0.005362649004382547,
+      "end_to_end_s": 0.02933903400116833,
+      "generation_s": 0.027807970000139903,
+      "id": "normal-01-en",
+      "prefill_s": 0.0037032300024293363,
+      "queue_s": 0.00011818499842775054,
+      "startup_s": 0.0,
+      "tokenization_s": 0.00010246300007565878,
+      "worker_pid": 12
+    },
+    {
+      "decode_s": 0.004184286000963766,
+      "end_to_end_s": 0.03987978900113376,
+      "generation_s": 0.03601884700037772,
+      "id": "normal-02-ar",
+      "prefill_s": 0.005718779000744689,
+      "queue_s": 0.00012982699990971014,
+      "startup_s": 0.0,
+      "tokenization_s": 0.0003049829974770546,
+      "worker_pid": 12
+    },
+    {
+      "decode_s": 0.004679451998526929,
+      "end_to_end_s": 0.03227663500001654,
+      "generation_s": 0.03043696600070689,
+      "id": "normal-02-en",
+      "prefill_s": 0.005015102000470506,
+      "queue_s": 7.563899998785928e-05,
+      "startup_s": 0.0,
+      "tokenization_s": 0.00013488100012182258,
+      "worker_pid": 12
+    },
+    {
+      "decode_s": 0.0028530839990708046,
+      "end_to_end_s": 0.029298146997462027,
+      "generation_s": 0.027500126998347696,
+      "id": "normal-03-ar",
+      "prefill_s": 0.004313828001613729,
+      "queue_s": 6.838300032541156e-05,
+      "startup_s": 0.0,
+      "tokenization_s": 0.00021478000053321011,
+      "worker_pid": 12
+    },
+    {
+      "decode_s": 0.004258526001649443,
+      "end_to_end_s": 0.034192759998404654,
+      "generation_s": 0.03139789600027143,
+      "id": "normal-03-en",
+      "prefill_s": 0.004783115997270215,
+      "queue_s": 4.341000021668151e-05,
+      "startup_s": 0.0,
+      "tokenization_s": 0.00013818599836668,
+      "worker_pid": 12
+    },
+    {
+      "decode_s": 0.0,
+      "end_to_end_s": 0.031152030001976527,
+      "generation_s": 0.028173046997835627,
+      "id": "boundary-exact",
+      "prefill_s": 0.008057929000642616,
+      "queue_s": 0.0016342259987141006,
+      "startup_s": 0.0,
+      "tokenization_s": 0.0002100729980156757,
+      "worker_pid": 12
+    },
+    {
+      "decode_s": null,
+      "end_to_end_s": 0.012077479997969931,
+      "generation_s": 0.009744848000991624,
+      "id": "reject-reserve",
+      "prefill_s": null,
+      "queue_s": 6.29700007266365e-05,
+      "startup_s": 0.0,
+      "tokenization_s": null,
+      "worker_pid": 12
+    },
+    {
+      "decode_s": null,
+      "end_to_end_s": 0.008812612999463454,
+      "generation_s": 0.007517685000493657,
+      "id": "reject-prompt",
+      "prefill_s": null,
+      "queue_s": 4.2652998672565445e-05,
+      "startup_s": 0.0,
+      "tokenization_s": null,
+      "worker_pid": 12
+    },
+    {
+      "decode_s": 0.007431246998748975,
+      "end_to_end_s": 0.031722589999844786,
+      "generation_s": 0.030411456998990616,
+      "id": "repeat-01-ar",
+      "prefill_s": 0.004410752000694629,
+      "queue_s": 4.082699888385832e-05,
+      "startup_s": 0.0,
+      "tokenization_s": 0.00012596699889400043,
+      "worker_pid": 12
+    }
+  ],
+  "timeout_fixture": [
+    {
+      "end_to_end_s": 0.07961539800089668,
+      "generation_s": 0.0011520030020619743,
+      "id": "fixture-0",
+      "queue_s": 3.926700082956813e-05,
+      "startup_s": 0.0772089780002716,
+      "worker_pid": 44
+    },
+    {
+      "end_to_end_s": 0.25325044599958346,
+      "generation_s": 0.2518877229995269,
+      "id": "fixture-1",
+      "queue_s": 4.269399869372137e-05,
+      "startup_s": 0.0,
+      "worker_pid": 44
+    },
+    {
+      "end_to_end_s": 0.10157611900285701,
+      "generation_s": 0.0005864819977432489,
+      "id": "fixture-2",
+      "queue_s": 5.283000064082444e-05,
+      "startup_s": 0.09941851700205007,
+      "worker_pid": 50
+    }
+  ]
+}

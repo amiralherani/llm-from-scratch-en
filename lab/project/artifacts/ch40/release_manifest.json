@@ -1,0 +1,305 @@
+{
+  "chapter": 40,
+  "chapter_count": 40,
+  "chapters": [
+    {
+      "path": "book/CH01_AR.md",
+      "sha256": "09c4ba7e3354a4c47ac62b056f37cbcb4ee44f0ffdd532f4323f042d9241d482"
+    },
+    {
+      "path": "book/CH02_AR.md",
+      "sha256": "7e34775d89cfcf2be7860fccfad8b448a457d80870607e41ad40d93e6deebb4f"
+    },
+    {
+      "path": "book/CH03_AR.md",
+      "sha256": "b1579cbcd15ef0e0dce33f2fe7ed936525853573e19a60ed742558e929e5e747"
+    },
+    {
+      "path": "book/CH04_AR.md",
+      "sha256": "12e1d3a10eef115f554b2c8bf17680c352eb7b759b92729a57516e20d919420a"
+    },
+    {
+      "path": "book/CH05_AR.md",
+      "sha256": "bdf8698bcb430f1608c71ad59837b15c506bacfb7aa04a217a72129063513e9e"
+    },
+    {
+      "path": "book/CH06_AR.md",
+      "sha256": "97f40dc94d791a4309bc848afcb628d517c5c47f1bca5b9b64cdcd1debc5c855"
+    },
+    {
+      "path": "book/CH07_AR.md",
+      "sha256": "dd126007f3e5a49ad2dccfcfaa3513e2b10100fab1e603e65cb1ce86d65b438d"
+    },
+    {
+      "path": "book/CH08_AR.md",
+      "sha256": "0dca4484b887d41681809211e13249dd4fc6b1a1c3aca657ba60f198d17c8737"
+    },
+    {
+      "path": "book/CH09_AR.md",
+      "sha256": "067050731fa3f608e3227e8dfa7397520e90ef0ad44a6c1fbea1d55d678ee356"
+    },
+    {
+      "path": "book/CH10_AR.md",
+      "sha256": "fcd8eecefd923e722c9b7fb6d6526a3f9eba807b25a8d4f53897e5952146b5b9"
+    },
+    {
+      "path": "book/CH11_AR.md",
+      "sha256": "730ee838d2f60207a208ebf75e7fb14a1bbfdec41bcf65cc3c4e573c7ba2a41b"
+    },
+    {
+      "path": "book/CH12_AR.md",
+      "sha256": "8bd93d3c0bb44cc4bafee7dafe72ef7c494d6516be53972f725c7a925a07d7a0"
+    },
+    {
+      "path": "book/CH13_AR.md",
+      "sha256": "c235d1cda95b35073e58bd8e0bc98fd62a150dd0ac30d8913f971b5e50d5b2fa"
+    },
+    {
+      "path": "book/CH14_AR.md",
+      "sha256": "6e69a52494b16e6af0383947c78e31622638ee75ab63ae9aeff6b65019866524"
+    },
+    {
+      "path": "book/CH15_AR.md",
+      "sha256": "da2513f9dd9025807daf8dac7d07f836060e76aabef17beb03998267a30bdbfa"
+    },
+    {
+      "path": "book/CH16_AR.md",
+      "sha256": "06c12afb2b93b96b9f5368a88b3b258bba9b2561f4464086c53afe336d7c93fa"
+    },
+    {
+      "path": "book/CH17_AR.md",
+      "sha256": "fb65ab8e9705de21e44f0a2eebb1114e850253ccf919dd8988b93e3f87074207"
+    },
+    {
+      "path": "book/CH18_AR.md",
+      "sha256": "d496f8eaaa14264623f1f0e46ec91a6a296ed3c340060463471d4b779f3a8fa0"
+    },
+    {
+      "path": "book/CH19_AR.md",
+      "sha256": "3b1ead45b2d3b7987a004cb27fb9bf06c4c9054ffb3453d48953561206708264"
+    },
+    {
+      "path": "book/CH20_AR.md",
+      "sha256": "06de34aafe49bb61aa8367d32d6e5a872ce8096b510306ede84dc42f9e09e979"
+    },
+    {
+      "path": "book/CH21_AR.md",
+      "sha256": "1ced2ee4e1567f8ace8ad2a371dbf40c3d2707ed2ee4b0132e876b03e2234aae"
+    },
+    {
+      "path": "book/CH22_AR.md",
+      "sha256": "acd3985856032848fc6ea1c99a1ebdb239bd6b195c1cabd5cb2b503c7a610930"
+    },
+    {
+      "path": "book/CH23_AR.md",
+      "sha256": "d76e12479e706783a621488870b939ac3cc0c2d721cacafa71dadc19d5ced5d8"
+    },
+    {
+      "path": "book/CH24_AR.md",
+      "sha256": "6b4ce26ae1db98648f4144816308df4bb41640fcebe4aa1750c6018bb4cad05d"
+    },
+    {
+      "path": "book/CH25_AR.md",
+      "sha256": "a367d539bfa37d5a1433c07c3666331009e85319eafafb1b3c37f22ce0c6c6a6"
+    },
+    {
+      "path": "book/CH26_AR.md",
+      "sha256": "f35a6fde8c879e01a375206af49632d37a57f6a7692d4eb77df8d08ccab28e54"
+    },
+    {
+      "path": "book/CH27_AR.md",
+      "sha256": "9a523a01233c8a72dac0959a2dffcfd8646371af50fb9ce606945b7c4106f3d5"
+    },
+    {
+      "path": "book/CH28_AR.md",
+      "sha256": "664c7109e54150452d1178bc5966bb800b49ccf8c087e695c9f2c21590f94c0a"
+    },
+    {
+      "path": "book/CH29_AR.md",
+      "sha256": "74d2df4b6c7dc427ad13e4bb983baaa02a29fab7489040a097fc8c40d8b8f421"
+    },
+    {
+      "path": "book/CH30_AR.md",
+      "sha256": "21120c7740b70432327b7425dee799bf14da200bb2afa7f259deaffe119749f6"
+    },
+    {
+      "path": "book/CH31_AR.md",
+      "sha256": "34eff4bcf7cafcf710a97a982b5eda01611a67f81e174d8e9b5f08908a89f98a"
+    },
+    {
+      "path": "book/CH32_AR.md",
+      "sha256": "18a926ff91dcf4a11b3a60a26f7a0c4e74da80ec46ee0c02e951ae103467cdb1"
+    },
+    {
+      "path": "book/CH33_AR.md",
+      "sha256": "0f11442d8891aca1b130908cf43d83cbc115ad574783e25b1442bce035d109ae"
+    },
+    {
+      "path": "book/CH34_AR.md",
+      "sha256": "0cde9124fdc394642b34c53d4bf28fedc51c26bb37b7e9ea52d5d51878eb1891"
+    },
+    {
+      "path": "book/CH35_AR.md",
+      "sha256": "5c80d305580c97696742baef857b2722346284b25ce54962aff4bdeda00cf02e"
+    },
+    {
+      "path": "book/CH36_AR.md",
+      "sha256": "e671922d483ddd183b126eaa21ea7f550521dda9b0a770b639dd8dfc615bd456"
+    },
+    {
+      "path": "book/CH37_AR.md",
+      "sha256": "d2bb880ce319a318fceed15fa3fbc4ef4848244ae7f5eca2d2c5edbd000124e6"
+    },
+    {
+      "path": "book/CH38_AR.md",
+      "sha256": "9b6b6fceabb6c35e8f15f3cd1faa99914224a7c1376165f32794dee60652332c"
+    },
+    {
+      "path": "book/CH39_AR.md",
+      "sha256": "ca28da472be4b8fb1f9f6291a7a3f6985211cdf3270d60e1b975f83d716dea50"
+    },
+    {
+      "path": "book/CH40_AR.md",
+      "sha256": "2bdccd070e4ac69727dfddfddea02fe1ebf09ef762e1946eec7908ce3d09b170"
+    }
+  ],
+  "evaluation_config": {
+    "path": "configs/capstone/ch39_evaluation.json",
+    "sha256": "de2256f96602f26a4aad288a52df4a89ec24f75b32f8c8e6d41bc405f5ad04de"
+  },
+  "model_config": {
+    "geometry": {
+      "activation": "swiglu",
+      "attention": "causal_gqa",
+      "binding_mode": "frozen",
+      "context_length": 256,
+      "d_model": 128,
+      "ffn_hidden_dim": 384,
+      "head_dim": 32,
+      "linear_bias": false,
+      "n_kv_heads": 2,
+      "n_layers": 4,
+      "n_q_heads": 4,
+      "norm": "pre_rmsnorm_with_final_rmsnorm",
+      "position": "rope",
+      "profile": "ch38_practical_cpu",
+      "tie_embeddings": true,
+      "tokenizer_sha256": "fa29e9afd886a669a9576c88a9c6cc5c82b1d93d2720b35f4f14318824b3df4c",
+      "vocab_size": 1024
+    },
+    "path": "artifacts/ch38/model_config.json",
+    "sha256": "70eb31554ef859f90671436335f4234e27a9742ff9c2d9a4959d9838a1783500"
+  },
+  "parent": {
+    "archive": "Arabic_LLM_S07_CH39_v0.3.0.zip",
+    "archive_sha256": "ee95b6351509269b3414bd4a03328c50f36c50bc2f1fd116e84ca8cac84fc124",
+    "immutable_verified_files": 1020,
+    "inventory": "artifacts/ch40/parent_SHA256SUMS.txt",
+    "inventory_sha256": "a383fe9aacdf6d41cabb37b5ea09693fad0ca91cf4c6d80172aa527d67c2e8cf",
+    "mutable_documentation_paths": [
+      "CHANGELOG.md",
+      "README.md"
+    ],
+    "parent_inventory_files": 1022
+  },
+  "policy": {
+    "checkpoint_scope": "bundled pinned artifacts only",
+    "default_stage": null,
+    "digest_scope": "identity/integrity, not cryptographic publisher signature",
+    "explicit_stage_selection": true,
+    "model_output_tool_execution": false,
+    "new_training_in_release": false,
+    "pickle_loading": false,
+    "production_ready": false,
+    "weights_frozen": true
+  },
+  "quality": {
+    "by_stage": {
+      "base": {
+        "evaluation_sha256": "b09b640eff32191601c796b38115e38ed8abec0bc727629249abfec9a9a3498b",
+        "exact_attempts": 24,
+        "exact_correct": 0,
+        "reserved_plain_nll": 5.698154665139959,
+        "reserved_plain_targets": 2160,
+        "teacher_forced_nll": 7.904077500558128,
+        "teacher_forced_targets": 348,
+        "tool_attempts": 6,
+        "valid_tool_schema": 0
+      },
+      "dpo": {
+        "evaluation_sha256": "4af587092379298026c25c434d00715ee2e39c58fa9722b27c9d33ef284a62e4",
+        "exact_attempts": 24,
+        "exact_correct": 0,
+        "reserved_plain_nll": 6.960649327913558,
+        "reserved_plain_targets": 2160,
+        "teacher_forced_nll": 2.4091898807728627,
+        "teacher_forced_targets": 348,
+        "tool_attempts": 6,
+        "valid_tool_schema": 0
+      },
+      "sft": {
+        "evaluation_sha256": "1c827bb2c7036ec454ff73a4e8edfebe1c2d500cbde2cd9a4635682bddde3d8a",
+        "exact_attempts": 24,
+        "exact_correct": 0,
+        "reserved_plain_nll": 7.135811446549215,
+        "reserved_plain_targets": 2160,
+        "teacher_forced_nll": 1.7583352466974065,
+        "teacher_forced_targets": 348,
+        "tool_attempts": 6,
+        "valid_tool_schema": 0
+      }
+    },
+    "new_quality_evaluation": false,
+    "note": "0/24 exact in every stage; teacher-forced NLL is not answer accuracy.",
+    "promoted_stage": null,
+    "quality_gate": "not_demonstrated",
+    "source": "artifacts/ch39/comparison.json",
+    "source_sha256": "d9917d4479d197cc03b95314e7399a9fe76f42a8c79fd2d7a088de7463501ce9",
+    "visible_authored_grouped_tasks_not_blind": true
+  },
+  "release_scope": "educational_reference_not_production",
+  "schema": "arabic_llm.ch40_release_manifest.v1",
+  "stages": {
+    "base": {
+      "checkpoint": "artifacts/ch38/terminal.ckpt",
+      "checkpoint_bytes": 11077640,
+      "checkpoint_sha256": "32c5643f9d0b965ec8e85c1750f2140887e9b67f1db750c0f810fee287104a02",
+      "evaluation": "artifacts/ch39/baseline_evaluation.json",
+      "ledger_kind": "pretraining_checkpoint_with_optimizer_rng",
+      "model_sha256": "02785319faa3a3d2f5d65a3b2912e81f4f97f2caf373db4dae379efe6f13525d",
+      "model_tensor_count": 38,
+      "parameters": 918656,
+      "parent_stage": null
+    },
+    "dpo": {
+      "checkpoint": "artifacts/ch39/dpo.ckpt",
+      "checkpoint_bytes": 3688176,
+      "checkpoint_sha256": "776e9a9069ebe6a4c2025eed58be698a8460a995f12d31b989c1346523873061",
+      "evaluation": "artifacts/ch39/dpo_evaluation.json",
+      "ledger_kind": "weights_only_not_training_resume",
+      "model_sha256": "663c9f10e6cb704f1eb92c758986a96b6b45c8291fd9eba2300edc55868b2bb7",
+      "model_tensor_count": 38,
+      "parameters": 918656,
+      "parent_stage": "sft"
+    },
+    "sft": {
+      "checkpoint": "artifacts/ch39/sft.ckpt",
+      "checkpoint_bytes": 3688072,
+      "checkpoint_sha256": "bf39df5858eaae76ac1dc72b5823ad03772d988e58a070ac4f132080dca63a04",
+      "evaluation": "artifacts/ch39/sft_evaluation.json",
+      "ledger_kind": "weights_only_not_training_resume",
+      "model_sha256": "bc468a7200370c0cecd5fcae90da7f47543e76c5cd854967dacb843a7b702da8",
+      "model_tensor_count": 38,
+      "parameters": 918656,
+      "parent_stage": "base"
+    }
+  },
+  "tokenizer": {
+    "path": "artifacts/ch38/tokenizer.json",
+    "sha256": "fa29e9afd886a669a9576c88a9c6cc5c82b1d93d2720b35f4f14318824b3df4c"
+  },
+  "training_config": {
+    "path": "configs/capstone/ch39_training.json",
+    "sha256": "be2d36977d80921525af7f2b29cdd6f5494d858cb6a63803b54daa5c6c646138"
+  }
+}

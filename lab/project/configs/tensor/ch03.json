@@ -1,0 +1,22 @@
+{
+  "chapter": "CH03",
+  "purpose": "educational_tensor_and_embedding_only_probe",
+  "tokenizer_file": "artifacts/tokenizer_ch02.json",
+  "tokenizer_sha256": "0da3c56f7b1f6990a00a3b5a0eb016caaca6052ccf47f273b4f6a087be7308a1",
+  "actual_vocab_size": 768,
+  "embedding_dim": 64,
+  "max_context": 128,
+  "dtype": "float32",
+  "device": "cpu",
+  "seed": 2026,
+  "init_std": 0.02,
+  "probe": {
+    "source_split": "train",
+    "documents": "first lexicographic id per language ar/en",
+    "training_objective": "synthetic deterministic vector target per unique valid input id; half squared L2 averaged over unique rows",
+    "optimizer": "SGD",
+    "learning_rate": 4.0,
+    "steps": 40
+  },
+  "train_split_sha256": "1c13ae907d5fddf900b63cc1eec81563329bb20108e20aebb9968e0917733f31"
+}

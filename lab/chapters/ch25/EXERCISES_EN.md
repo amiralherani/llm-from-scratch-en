@@ -1,0 +1,35 @@
+# Chapter 25 Exercises: Supervised Fine-Tuning
+
+*From the book LLM from Scratch, second edition*
+
+Eight exercises on three levels, with their answers at the end of the file. The programmatic solutions to the practice and challenge exercises are in `solutions.py` in this folder: `python solutions.py` from the `lab/chapters/ch25` folder. The numbers in the answers were measured on two machines, and may differ slightly on yours.
+
+## For understanding
+
+1. Why do we start with a new optimizer instead of the pretraining optimizer's state? Think about m and v after four thousand steps on web text, then about the first fine-tuning step.
+2. The reply loss fell from 5.7 to 1.7, and the model answered only half the validation questions. How does the loss fall so much without the answers being correct? Think about EOS, and about the reply "9" to a question whose answer is 11.
+3. We compute the loss as a mean over the tokens. If a batch had a reply of one token and a reply of ten tokens, what is the weight of each? What changes if we computed each conversation's mean first, then the mean of the conversations?
+
+## For practice
+
+4. Compute the correct answers on validation for each language alone. Does the model answer in Arabic as it answers in English?
+5. Ask the model about the larger of two numbers with numbers from 20 to 99, the like of which it did not see in fine-tuning. Does it compare, or choose by a simpler rule? Try: does it always choose the second number? Or the longer?
+6. Add to every fine-tuning step a batch of web text, with its loss alongside the reply loss. Does forgetting decrease? What happens to the reply loss?
+
+## For challenge
+
+7. Fine-tune the model on copying alone: the copying conversations in training, and a thousand other words from web text. Sixty epochs, at a rate of 0.001. How many training words does it copy, and how many validation words? At which epoch was the best validation loss?
+8. Repeat the experiment of the rates 0.0003 and 0.001 with three seeds each. Is the difference between the two rates in the reply loss larger than the difference between the seeds?
+
+## Answers
+
+The numbers may differ on your machine, as we saw in Section 25.4. The code is in `lab/chapters/ch25/solutions.py`.
+
+1. After four thousand steps, m is the mean of the web text's gradients, and v the mean of their squares. The first fine-tuning step will move in the direction of the old m more than the direction of the new conversation gradient, because m changes slowly: 10% of the new gradient at each step. Dividing by the root of the old v gives each weight a step the size of its gradients on the web, not on the conversations. We start with steps in a direction unrelated to fine-tuning, until the old is forgotten after dozens of steps. A new optimizer starts from zero, and warmup and bias correction fix its start, as in Chapter 19.
+2. Because the loss is a mean over all the reply's tokens, and EOS is one of them. The base model gave EOS after the reply a very small probability, and its loss on it was large. When it learned that EOS comes after a number or a word, this loss fell to near zero, and the mean fell a great deal. Likewise the first token of the reply: the model came to know that it is a number, so it gives all the numbers a large probability, and the correct one a larger probability than it had. So if it gives "11" a probability of 0.2 and "9" a probability of 0.3, the loss on "11" is about 1.6 instead of 7, and the reply "9" is wrong.
+3. With the mean over the tokens, every token has a weight of 1/11: the short reply is 1/11 of the batch's loss, and the long one 10/11. With each conversation's mean first, each of them gets a half, so the weight of each token in the short reply grows tenfold. The first rewards the model for long replies more, and the second gives every conversation the same weight however long it is. In our data nearly all replies are a token or two and then EOS, so the difference is small. But it is large in real data, where a reply of a hundred tokens sits beside a one-word reply.
+4. 28 of 55 in each language on our machine, and 29 and 30 on the Windows machine: about equally. The questions in the two languages are in the same groups, and the answers are numbers and short words whose difficulty does not differ between the two languages. The model treats the Arabic and the English question as if they were the same question: in 27 groups of 31, the group's conversations were all correct in both languages, or all wrong.
+5. It did not answer a single question of sixty correctly on our machine, and did not choose the second number even once. It wrote "14" in most of them: the largest answer it saw in fine-tuning, because the numbers in it are from 0 to 14. What it learned is not "choose the larger", but a small table: for every pair it saw, or a pair resembling it from 0 to 14, its answer. When it sees numbers outside it, it writes the largest answer in its table. This explains its success on validation and test: their numbers are from the same range. So validation and test from the same distribution measure what it learned in that distribution, and say nothing about what lies beyond it.
+6. With mixing in web text, on our machine: the best epoch 18, the reply loss 1.684, and the web loss 4.09. Without it: 1.679 and 4.89. On the Windows machine: 1.606 and 4.09 with mixing, and 1.610 and 4.91 without it. Forgetting nearly disappeared, and it was 4.02 before fine-tuning. The reply loss hardly changed, because the model has room for both: the web text keeps the weights from moving far from where they were, and the conversations teach it the format. The price is twice the computation at every step.
+7. 1100 copying conversations for training. It copied 41 of the first 200 training words on our machine, and 18 on the Windows machine, and zero of the fourteen validation words on both machines. The best validation loss was at the fourth epoch, and the third on Windows, then it rose until sixty. The model memorized some training words, each word on its own, and did not learn to transfer. Memorizing only 41 of 200, after sixty epochs, means that memorization itself is hard for it: for each word it has to link the question to the answer, not to copy.
+8. On our machine, 0.0003: 1.679, 1.676 and 1.693 with the three seeds. 0.001: 1.700, 1.709 and 1.784. The smaller rate is better with every seed, and steadier: its range across the seeds is 0.017, and the larger's range 0.084. On the Windows machine, 0.0003: 1.610, 1.589 and 1.597, and 0.001: 1.591, 1.600 and 1.681. The larger wins with one seed, by the difference we saw in Section 25.4, and loses on average, and its range is 0.090 against 0.021. The difference between their means is about 0.05 on our machine and 0.03 on the Windows machine, that is, less than the range of the larger's seeds, and less than the difference between the machines. We cannot say with confidence that 0.0003 is better in the reply loss than a single seed. But the three seeds say that it is steadier, and forgetting says that it does less harm. This is what our rule said.

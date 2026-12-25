@@ -1,0 +1,206 @@
+{
+  "chapter": 20,
+  "clipping": [
+    {
+      "after": [
+        1.5,
+        2.0,
+        6.0
+      ],
+      "after_independent": [
+        1.5,
+        2.0,
+        6.0
+      ],
+      "after_norm": 6.5,
+      "input": [
+        3.0,
+        4.0,
+        12.0
+      ],
+      "norm": 13.0,
+      "norm_independent": 13.0,
+      "threshold": 6.5
+    },
+    {
+      "after": [
+        7.535117522024916e+199,
+        -1.5070235044049831e+200,
+        2.2605352566074746e+199
+      ],
+      "after_independent": [
+        7.5351175220249166e+199,
+        -1.5070235044049833e+200,
+        2.260535256607475e+199
+      ],
+      "after_norm": 1.7e+200,
+      "input": [
+        1e+200,
+        -2e+200,
+        3e+199
+      ],
+      "norm": 2.2561028345356955e+200,
+      "norm_independent": 2.2561028345356955e+200,
+      "threshold": 1.7e+200
+    },
+    {
+      "after": [
+        7.427813527082075e-201,
+        -5.5708601453115564e-201,
+        3.7139067635410374e-201
+      ],
+      "after_independent": [
+        7.427813527082075e-201,
+        -5.570860145311556e-201,
+        3.7139067635410374e-201
+      ],
+      "after_norm": 1e-200,
+      "input": [
+        4e-200,
+        -3e-200,
+        2e-200
+      ],
+      "norm": 5.385164807134504e-200,
+      "norm_independent": 5.385164807134504e-200,
+      "threshold": 1e-200
+    },
+    {
+      "after": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "after_independent": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "after_norm": 0.0,
+      "input": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "norm": 0.0,
+      "norm_independent": 0.0,
+      "threshold": 1.0
+    },
+    {
+      "after": [
+        0.05,
+        -0.01,
+        0.03
+      ],
+      "after_independent": [
+        0.05,
+        -0.01,
+        0.03
+      ],
+      "after_norm": 0.05916079783099616,
+      "input": [
+        0.05,
+        -0.01,
+        0.03
+      ],
+      "norm": 0.05916079783099616,
+      "norm_independent": 0.05916079783099616,
+      "threshold": 1.0
+    }
+  ],
+  "independent_accumulation": {
+    "clipping": 0.05539198117896419,
+    "counts": [
+      4,
+      8,
+      8
+    ],
+    "initial_mean_nll": 6.589080378057697,
+    "max_abs_gradient_error": 2.168404344971009e-17,
+    "max_abs_weight_error": 2.5923707624997405e-14,
+    "norm": 3.610630920634999,
+    "threshold": 0.2,
+    "total": 20
+  },
+  "precision_scalar": "Decimal 80 digits",
+  "scale_events": [
+    {
+      "after": 8.0,
+      "before": 8.0,
+      "overflow": false,
+      "tracker": 1
+    },
+    {
+      "after": 16.0,
+      "before": 8.0,
+      "overflow": false,
+      "tracker": 0
+    },
+    {
+      "after": 8.0,
+      "before": 16.0,
+      "overflow": true,
+      "tracker": 0
+    },
+    {
+      "after": 8.0,
+      "before": 8.0,
+      "overflow": false,
+      "tracker": 1
+    },
+    {
+      "after": 16.0,
+      "before": 8.0,
+      "overflow": false,
+      "tracker": 0
+    },
+    {
+      "after": 16.0,
+      "before": 16.0,
+      "overflow": false,
+      "tracker": 1
+    },
+    {
+      "after": 32.0,
+      "before": 16.0,
+      "overflow": false,
+      "tracker": 0
+    },
+    {
+      "after": 16.0,
+      "before": 32.0,
+      "overflow": true,
+      "tracker": 0
+    },
+    {
+      "after": 8.0,
+      "before": 16.0,
+      "overflow": true,
+      "tracker": 0
+    },
+    {
+      "after": 4.0,
+      "before": 8.0,
+      "overflow": true,
+      "tracker": 0
+    },
+    {
+      "after": 2.0,
+      "before": 4.0,
+      "overflow": true,
+      "tracker": 0
+    },
+    {
+      "after": 1.0,
+      "before": 2.0,
+      "overflow": true,
+      "tracker": 0
+    },
+    {
+      "after": 1.0,
+      "before": 1.0,
+      "overflow": false,
+      "tracker": 1
+    }
+  ],
+  "status": "PASS"
+}

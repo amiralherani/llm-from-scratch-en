@@ -1,0 +1,329 @@
+{
+  "boundary": {
+    "bytes": 1808181,
+    "checkpoint_filename": "ch21_resume.ckpt",
+    "input_checkpoint_unchanged": true,
+    "loader_cursor": "next unapplied window, zero-based; attempted skip consumes window",
+    "resumed_from_file_only_in_subprocess": true,
+    "rng_restored_from_different_start": true,
+    "saved_after_attempt": 6,
+    "sha256": "e771e9d0f92f2f85755e24083a72ad08580bf262379f4da7ea45b5cf8bdd0973",
+    "snapshot": {
+      "attempted_windows": 6,
+      "completed_updates": 5,
+      "cursor": {
+        "epoch": 0,
+        "next_window": 6
+      },
+      "group_lrs": [
+        0.0009484552115439444
+      ],
+      "growth_tracker": 3,
+      "model_sha256": "e8a56545aac293026b8f5c5ce7b14da7e5107243fbd8e32e43b93726fe88e65a",
+      "model_training": true,
+      "optimizer_sha256": "8f19f892b052087cdf3ebdb5198de3968eeaa39cd2d60a410f9bab518c7ddaae",
+      "optimizer_state_tensors": 40,
+      "rng": {
+        "python_sha256": "4bc088746f630af18c6e76996cb85640b4fc401b7974137dec1bc56e10e2cd1f",
+        "torch_cpu_sha256": "59c2cbefdf6469127052b4107db6773049dd3f959ff6283d411e60ff03bc75fa"
+      },
+      "scale": 4.0,
+      "schedule": {
+        "min_lr": 0.0001,
+        "peak_lr": 0.001,
+        "total_steps": 16,
+        "warmup_steps": 3
+      },
+      "step_numbers": [
+        5
+      ],
+      "weights_tied": true
+    }
+  },
+  "chapter": 21,
+  "config": {
+    "accumulation_steps": 4,
+    "batching": {
+      "chunk_length": 64,
+      "context_length": 128,
+      "max_batch_size": 8,
+      "max_slots": 512,
+      "num_workers": 0,
+      "pack": true
+    },
+    "chapter": 21,
+    "checkpoint_after_attempt": 6,
+    "device": "cpu",
+    "epochs": 2,
+    "fault_attempt": 3,
+    "format": "arabic_llm.ch21_resume_experiment",
+    "loss_scaler": {
+      "backoff_factor": 0.5,
+      "growth_factor": 2.0,
+      "growth_interval": 4,
+      "init_scale": 8.0,
+      "max_scale": 256.0,
+      "min_scale": 1.0
+    },
+    "max_grad_norm": 0.5,
+    "optimizer": {
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "eps": 1e-08,
+      "min_lr": 0.0001,
+      "peak_lr": 0.001,
+      "warmup_steps": 3,
+      "weight_decay": 0.01
+    },
+    "policies": {
+      "comparison": "Two FP32 CPU trajectories from identical initial state and planned windows. One continuous; the other saves after a complete attempted window and restores in a new Python subprocess. Compare every loss/RNG/LR trace and final state bytes.",
+      "fault": "One synthetic infinite gradient injected into a selected parameter during attempt 3 in both arms. Its window is consumed, not retried. Failed update does not advance the schedule.",
+      "rng": "Pre-materialize frozen windows using locally seeded loader. Probe Python and CPU Torch RNG once per window; draws also choose injection parameter. No dropout is claimed.",
+      "scope": "Same CPU runtime, single thread, deterministic mode, window-boundary resumption with diagnostic loss scaling in FP32. No GPU or CUDA/FP16 claim.",
+      "test": "Verify frozen test file hashes/metadata only; do not encode, train or evaluate test."
+    },
+    "profile": "configs/model/tiny_frozen.json",
+    "rng_seed": 2181,
+    "seed": 2026,
+    "threads": 1,
+    "version": 1
+  },
+  "config_sha256": "6d6c4b0cc389101ef22e8d0a5af2efde1012fef83dbc612fec99537e1c67f202",
+  "data_plan": {
+    "epochs": [
+      {
+        "epoch": 0,
+        "micro_batches": 29,
+        "planned_windows": 8,
+        "tail_micro_batches": 1,
+        "tail_targets": 100,
+        "targets": 11522,
+        "trace_sha256": "903b50681e240d86ba71463a80fcc86dcb39b803ef857dc1edaeb599db45cffd"
+      },
+      {
+        "epoch": 1,
+        "micro_batches": 29,
+        "planned_windows": 8,
+        "tail_micro_batches": 1,
+        "tail_targets": 115,
+        "targets": 11522,
+        "trace_sha256": "0645044bb7d8480d43d5cddbc09b58b0a7f63b9b344182c4ee1c66c3f4bc0a9a"
+      }
+    ],
+    "ordered_window_sha256": "463e1ed3c2c747adf7b853fab5f3fe6e24dcebdc481f74f5a7d620c8fdd64df1",
+    "planned_windows": 16,
+    "skipped_targets": 1570,
+    "successful_updates": 15,
+    "total_attempted_targets": 23044,
+    "unused_scheduler_steps": 1,
+    "updated_targets": 21474,
+    "windows_per_epoch": [
+      8,
+      8
+    ]
+  },
+  "environment": {
+    "backend": "sdpa_math",
+    "deterministic": true,
+    "device": "cpu",
+    "inter_op_threads": 1,
+    "python": "3.12.16",
+    "threads": 1,
+    "torch": "2.5.1+cpu"
+  },
+  "final_comparison": {
+    "files_byte_identical": true,
+    "final_checkpoint_bytes": 1808204,
+    "final_checkpoint_sha256": "f94b6e16d13f09832ea50b1bf77a8122662e5a71a5a20eec2312987a76868bf4",
+    "floating_tensor_max_abs_difference": 0.0,
+    "metadata_equal": true,
+    "tensor_count": 61,
+    "tensor_elements_equal": true
+  },
+  "final_snapshot": {
+    "attempted_windows": 16,
+    "completed_updates": 15,
+    "cursor": {
+      "epoch": 2,
+      "next_window": 0
+    },
+    "group_lrs": [
+      0.0001130761821582766
+    ],
+    "growth_tracker": 1,
+    "model_sha256": "b29f3e693683944b10bc9590a701cb396966084294c3a509fb4fa8974fc74d6e",
+    "model_training": true,
+    "optimizer_sha256": "4de7a910df214809d4d7bcf2072f327f87f27d8ce1dbe8ef20e820c9f5cbac28",
+    "optimizer_state_tensors": 40,
+    "rng": {
+      "python_sha256": "180639ffa342eadf3dbfc3bdd2e5c0da2f39c06d918e6eebfe90dd3d4398c3f1",
+      "torch_cpu_sha256": "10fcafd6d09c550abe06f2620877de056357b866153f5c36482da6bad73dcf9c"
+    },
+    "scale": 32.0,
+    "schedule": {
+      "min_lr": 0.0001,
+      "peak_lr": 0.001,
+      "total_steps": 16,
+      "warmup_steps": 3
+    },
+    "step_numbers": [
+      15
+    ],
+    "weights_tied": true
+  },
+  "frozen_data": {
+    "artifact_hashes": {
+      "artifacts/tokenizer_ch02.json": "0da3c56f7b1f6990a00a3b5a0eb016caaca6052ccf47f273b4f6a087be7308a1",
+      "data/ch02/corpus.jsonl": "1a40039e1a063ccf1f7004a06e668cfb1def90c87551f24c2d5c14368024fccb",
+      "data/ch02/prepared/manifest.json": "ef02978d8668f2e988bf76cb0816730594377a7bde6e2f1c3ad8ae0c9d095f22",
+      "data/ch02/prepared/test.jsonl": "9d46ed17212f8502582576a8a882f2b18f73de9dddf6697d125abe51414eda88",
+      "data/ch02/prepared/train.jsonl": "1c13ae907d5fddf900b63cc1eec81563329bb20108e20aebb9968e0917733f31",
+      "data/ch02/prepared/val.jsonl": "e9b80d955e7d387aaad4ff95f0dc167f7a44d8b44266bcfd657ce4a0ee6c7d3b"
+    },
+    "contract_sha256": "c2ec6bf14083aa42b80bb01e0a058d51bc1cd44249d4617506fb09e5ce2953a7",
+    "disjoint_document_and_group_ids": true,
+    "split_document_counts": {
+      "test": 14,
+      "train": 116,
+      "val": 14
+    },
+    "split_id_sha256": {
+      "test": "6e50cd1a1014b0077bb8eee08b9ad67428dcc1d4502ff6961339ab2edf18254e",
+      "train": "2da81cde4a08e06aa8d8e83cf1d8070a6d95a4999c71b973aecd0c20e5816bb5",
+      "val": "98b4ac5161aa68bc6b2b1bffe1028f627824e2cf29669d8049b887c3d0cbc874"
+    },
+    "test_model_evaluations": 0,
+    "test_policy": "Verify frozen test file hashes/metadata only; do not encode, train or evaluate test.",
+    "train_rows": 116,
+    "train_targets_per_epoch": 11522,
+    "val_rows": 14,
+    "val_targets_per_pass": 1452
+  },
+  "history": {
+    "filename": "ch21_history.csv",
+    "rows": 16,
+    "sha256": "5d570f9e5929becc7656164bacc2cb04492dff0a403f85cfc37f549d799d856a"
+  },
+  "initial_snapshot": {
+    "attempted_windows": 0,
+    "completed_updates": 0,
+    "cursor": {
+      "epoch": 0,
+      "next_window": 0
+    },
+    "group_lrs": [
+      0.001
+    ],
+    "growth_tracker": 0,
+    "model_sha256": "86ed4b66e36a55baa6da8ccbbd1e6703d0d4cbec45deac673f345a31380f41d8",
+    "model_training": true,
+    "optimizer_sha256": "e6f3f56eef162d1be19238c8cb026c616b03637d45fb798a163baf3b55c62a58",
+    "optimizer_state_tensors": 0,
+    "rng": {
+      "python_sha256": "2f41be51325c4882483f74b06cfdb7557b9fe7e7f1b5f86dbbd9131060732c36",
+      "torch_cpu_sha256": "fc816670be7efc622bb21553d85c91ec74586d07ab59520e2121edae4a0559fa"
+    },
+    "scale": 8.0,
+    "schedule": {
+      "min_lr": 0.0001,
+      "peak_lr": 0.001,
+      "total_steps": 16,
+      "warmup_steps": 3
+    },
+    "step_numbers": [],
+    "weights_tied": true
+  },
+  "model": {
+    "activation": "swiglu",
+    "attention": "causal_gqa",
+    "binding_mode": "frozen",
+    "context_length": 128,
+    "d_model": 64,
+    "ffn_hidden_dim": 192,
+    "head_dim": 16,
+    "linear_bias": false,
+    "n_kv_heads": 2,
+    "n_layers": 2,
+    "n_q_heads": 4,
+    "norm": "pre_rmsnorm_with_final_rmsnorm",
+    "position": "rope",
+    "profile": "tiny_frozen",
+    "tie_embeddings": true,
+    "tokenizer_sha256": "0da3c56f7b1f6990a00a3b5a0eb016caaca6052ccf47f273b4f6a087be7308a1",
+    "vocab_size": 768
+  },
+  "notes": [
+    "The emitted checkpoint is at the declared window boundary, not at a mid-backward point.",
+    "The injected overflow uses a diagnostic LossScaler in CPU FP32, not actual FP16.",
+    "A skipped window advances data cursor but not successful update, AdamW step or committed LR.",
+    "Python and Torch RNG draws are traced, and choose the injected fault parameter; the model has no dropout.",
+    "Both arms use identical frozen data order in the same CPU runtime. Bitwise equality is not a cross-device guarantee.",
+    "No test scoring; no claim of production checkpoint scale, GPU correctness or language quality."
+  ],
+  "profile_sha256": "6cf47ef05c427b2a49ad6734b1f523b30ae035d49e818bfae6d977903a93597c",
+  "status": "PASS",
+  "trace_comparison": {
+    "after_restart_exact": true,
+    "after_restart_windows": 10,
+    "before_checkpoint_exact": true,
+    "before_checkpoint_windows": 6,
+    "fault": {
+      "attempt": 3,
+      "attempted_windows": 3,
+      "clipped_grad_norm": null,
+      "completed_updates": 2,
+      "epoch": 0,
+      "fault_hook_calls": 4,
+      "fault_parameter": "blocks.0.ffn.up_weight",
+      "grad_norm": null,
+      "growth_tracker": 0,
+      "lr": 0.001,
+      "mean_nll": 6.652753968451433,
+      "micro_batches": 4,
+      "micro_target_counts": "393;393;380;404",
+      "next_epoch": 0,
+      "next_window": 3,
+      "processed_micro_batches": 4,
+      "python_draw": 0.5920145513664667,
+      "rng_after_sha256": "cdd8b12a44340e5eddd20b446d86d28bdfc0633f0f78448193c0c796d9164ab5",
+      "scale_after": 4.0,
+      "scale_before": 8.0,
+      "skip_reason": "unscale/gradient validation: nonfinite scaled or unscaled gradient",
+      "skipped": true,
+      "sum_nll": 10444.82373046875,
+      "tail": false,
+      "target_count": 1570,
+      "torch_draw": 0.7665928602218628,
+      "update": null,
+      "window": 2,
+      "window_sha256": "04573f18e051bd2f4a8d6dbcd5127474889e7556fc3f34d5284c773e2fea7b06"
+    },
+    "full_loss_and_lr_and_rng_trace_exact": true
+  },
+  "validation": {
+    "before": {
+      "batches": 4,
+      "mean_nll": 6.653668027935606,
+      "perplexity": 775.6241250774484,
+      "sum_nll": 9661.1259765625,
+      "target_count": 1452
+    },
+    "final_exact": true,
+    "restarted_final": {
+      "batches": 4,
+      "mean_nll": 6.499198135922435,
+      "perplexity": 664.6084936435642,
+      "sum_nll": 9436.835693359375,
+      "target_count": 1452
+    },
+    "uninterrupted_final": {
+      "batches": 4,
+      "mean_nll": 6.499198135922435,
+      "perplexity": 664.6084936435642,
+      "sum_nll": 9436.835693359375,
+      "target_count": 1452
+    }
+  }
+}
