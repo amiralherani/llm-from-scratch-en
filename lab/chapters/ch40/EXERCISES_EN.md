@@ -19,7 +19,7 @@ Eight exercises on three levels, with their answers at the end of the file. The 
 ## For challenge
 
 7. Write `ask_with_tool`: if the question is an addition, let the host compute it as in Chapter 35, and otherwise ask the model. How many addition questions of the frozen set does the release get right now?
-8. Write a sixth item for the release checklist: that every file in `card.json` under `lineage` still has the hash in the run folder that was written. Then change one of these files, and see whether the item reveals it before you rerun the pipeline.
+8. Write a seventh item for the release checklist: that every file in `card.json` under `lineage` still has the hash in the run folder that was written. Then change one of these files, and see whether the item reveals it before you rerun the pipeline.
 
 ## Answers
 
