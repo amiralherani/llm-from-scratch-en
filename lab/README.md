@@ -21,7 +21,7 @@ Then choose what suits you:
 - **The experiment on real text:** `python chapters/ch01/real_text.py`.
 - **The notebook:** `chapters/ch01/ch01_lab.ipynb` in Jupyter or Google Colab.
 
-Every chapter from 1 to 40 has the same three things: its experiment script, `solutions.py` for its exercises, and the notebook `chNN_lab.ipynb`. From Chapter 3 on they need PyTorch, and the CPU is enough. The times below are from our machine.
+Every chapter from 1 to 42, and Appendix B, has the same three things: its experiment script, `solutions.py` for its exercises, and the notebook `chNN_lab.ipynb`. From Chapter 3 on they need PyTorch, and the CPU is enough. The times below are from our machine.
 
 | Chapter | Run | What it does |
 |---|---|---|
@@ -64,6 +64,9 @@ Every chapter from 1 to 40 has the same three things: its experiment script, `so
 | 38 | `python chapters/ch38/final.py` (about ten minutes, after the pipeline) | The pilot and the full training of a 1.25 million parameter model; `solutions.py` takes about a quarter of an hour |
 | 39 | `python chapters/ch39/align.py` (about five minutes, after Chapter 38) | Tunes both models with three seeds each and measures the six on the frozen set |
 | 40 | `python chapters/ch40/release.py` (seconds, after Chapter 39) | Writes the release in `data/pipeline/run/release`: the model, its tokenizer, config, card and fingerprints, then loads it after checking them and asks it |
+| 41 | `python chapters/ch41/scaling.py` (about forty minutes; resumes where it stopped) | Trains the scaling-law grid, freezes the prediction, tests it, then trains two models with Chapter 38's compute |
+| 42 | `python chapters/ch42/distributed.py` (a few minutes) | Processes exchanging numbers with gloo: the ring all-reduce, data parallelism, optimizer state sharding, the DistributedDataParallel check, and tensor parallelism |
+| B | `python chapters/appb/open_model.py` (downloads about 1.5 GB once) | Downloads the Qwen3-0.6B weights (Apache 2.0) to `data/qwen3-0.6b`, loads them into the Chapter 16 model, and asks it. The weights are not from this book and are not part of this repository |
 
 Ask the released model your own question:
 
@@ -73,7 +76,7 @@ python chapters/ch40/release.py "Write this word again: house"
 
 ## The exercises
 
-Each chapter from 1 to 40 has a `chapters/chNN/EXERCISES_EN.md` file: eight exercises on three levels, for understanding, for practice and for challenge, with full answers at its end. The programmatic solutions of the practice and challenge exercises are in `chapters/chNN/solutions.py`. The numbers in the answers were measured on two machines, and may differ a little on yours.
+Each chapter from 1 to 42, and Appendix B, has a `chapters/chNN/EXERCISES_EN.md` file: eight exercises on three levels, for understanding, for practice and for challenge, with full answers at its end. The programmatic solutions of the practice and challenge exercises are in `chapters/chNN/solutions.py`. The numbers in the answers were measured on two machines, and may differ a little on yours.
 
 ## Arabic text in the terminal
 

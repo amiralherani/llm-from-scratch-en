@@ -18,6 +18,8 @@ This is the lab of the English edition. Its code, comments and messages are in E
 | 24 to 29 | Post-training | A model that answers, and a way to tell whether it improved |
 | 30 to 36 | Generation and serving | An engine that generates fast and serves many requests |
 | 37 to 40 | The full pipeline | A released final model, rebuilt by one command |
+| 41 to 42 | Toward real scale | Scaling laws you measure yourself, and distributed training you build by hand |
+| Appendix B | Your code on an open model | The Qwen3-0.6B weights in the book's own architecture, downloaded from their official page, not stored here |
 
 ## What is in the repository
 
